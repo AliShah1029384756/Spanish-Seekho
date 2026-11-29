@@ -2,7 +2,7 @@
 
 **Roadmap version:** 1.0  
 **Prepared:** 29 November 2026  
-**Current stage:** Phase 5 complete; Phase 6 is the next authorized stage  
+**Current stage:** Phase 5 complete; Phase 6.0 source inventory in progress (29 November 2026)  
 **Repository:** https://github.com/AliShah1029384756/Spanish-Seekho  
 **Primary planning register:** `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`  
 **Curriculum authority:** `docs/CURRICULUM-MASTER-PLAN.md`  
@@ -40,7 +40,7 @@ The project is **not** a full rewrite. Work must be evidence-led, minimal, incre
 | 3 | Content, language and assessment audit consolidation | Retain detailed findings on accuracy, Spain usage, pronunciation, quizzes and pedagogy. | Complete — see master audit |
 | 4 | Cross-level curriculum analysis | Analyse A1–C2 as one connected progression and document cross-level risks. | Complete — Phase 4 report |
 | 5 | Master implementation & repair tracker | Consolidate findings, IDs, severity, dependencies, batches, preservation and verification criteria. | Complete — tracker created and fetched back |
-| 6 | Baseline, critical corrections and structural consistency | Freeze current reality; verify outstanding release gates; correct evidenced factual, index, count and status inconsistencies. | Pending — next |
+| 6 | Baseline, critical corrections and structural consistency | Freeze current reality; verify outstanding release gates; correct evidenced factual, index, count and status inconsistencies. | In progress — Phase 6.0 source inventory captured; runtime/deployment checks pending |
 | 7 | Grammar prerequisites and CEFR progression | Repair teach-before-use gaps and make progression coherent across adjacent levels. | Pending |
 | 8 | Quiz, assessment and productive-skill quality | Improve question validity, distractors, answer-key integrity, feedback, rubrics and skill assessment. | Pending |
 | 9 | Multilingual support, pronunciation, Spain content and learning experience | Improve Roman Urdu/Urdu/English consistency, Spain-specific naturalness, deliberate repetition and task variety. | Pending |
@@ -57,6 +57,8 @@ The project is **not** a full rewrite. Work must be evidence-led, minimal, incre
 ### Work sequence
 
 **6.0 — Baseline inventory and evidence freeze (Tracker Batch 0)**
+
+Interim source evidence is recorded in [PHASE6-BASELINE-INVENTORY.md](PHASE6-BASELINE-INVENTORY.md). It is not a completed release baseline; browser/device, deployed-site, progress-persistence and offline checks remain open.
 
 - Enumerate actual files for A1, A2, B1, B2, C1 and C2, including core lessons and separate closing modules.
 - Compare lesson files against level indexes, homepage directory, README, curriculum master plan, progress denominators and service-worker precache.
