@@ -48,6 +48,16 @@ The project is **not** a full rewrite. Work must be evidence-led, minimal, incre
 
 **Phase numbering note:** This is the agreed programme roadmap, not a claim that Phases 1–5 were five identical technical sprints. The first five are audit and planning stages; the remaining five are controlled execution and release stages.
 
+
+
+## 2A. Parallel product-experience track — UX & Visual Design
+
+The owner approved a separate pre-release UX track on 29 November 2026: **Modern + Friendly**, with **visual design as the first priority**. Spanish Seekho must feel like a coherent, app-like Spanish-learning platform, not merely a collection of web pages. The first-visit experience should make the product purpose, starting level, learning action, lesson flow and progress understandable without verbal coaching.
+
+This is proactive design work while the product is still under development. Do not describe it as validated feedback from the final launched user population. The detailed scope, UX-0 to UX-5 workstreams, acceptance criteria and preservation rules are in [UX-VISUAL-DESIGN-PLAN.md](UX-VISUAL-DESIGN-PLAN.md).
+
+The UX track runs **in parallel** with, and does not renumber or replace, the agreed ten-phase curriculum/engineering roadmap. Continue the current Phase 6 checkpoint; coordinate UX findings with the relevant structural, learning-experience and final regression work. Use the same batch rule: audit, fix, test, document, commit, deploy and verify before moving to the next batch.
+
 ---
 
 ## 3. Phase 6 — Baseline, critical corrections and structural consistency
