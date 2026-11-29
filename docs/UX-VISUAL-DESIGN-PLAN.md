@@ -1,11 +1,15 @@
 # Spanish Seekho — UX & Visual Design Improvement Plan
 
-**Status:** Approved direction; audit and implementation not yet started  
+**Status:** Approved direction; UX-0 initial source audit recorded, full audit in progress  
 **Approved:** 29 November 2026  
 **Design direction:** Modern + Friendly  
 **First priority:** Visual design  
 **Product framing:** A dedicated Spanish-learning platform, not merely a collection of web pages  
 **Primary audience:** Pakistani learners, including first-time and mobile-first learners
+
+## 0. Current audit checkpoint
+
+The initial source inspection is recorded in [UX-AUDIT-BASELINE.md](UX-AUDIT-BASELINE.md). It covers the homepage, shared styles/scripts, A1 index and representative A1 lesson. It is not a rendered-browser or device QA report. UX-0 remains open until all page families and responsive behavior are inventoried.
 
 ## 1. Product experience goal
 
