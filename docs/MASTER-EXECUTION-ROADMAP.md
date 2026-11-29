@@ -356,3 +356,20 @@ Spanish Seekho's improvement programme is complete only when:
 - No unsupported claim of official CEFR accreditation, certification or guaranteed proficiency is made.
 
 **Guiding principle:** Improve what exists; do not rebuild what already works. Protect learner trust, learning progress and the project's original mission while making each change measurable, testable and reversible.
+
+
+---
+
+## 12. Parallel UX & visual improvement track
+
+The owner approved a parallel UX workstream on 29 November 2026 after user feedback that some first-time visitors do not understand what Spanish Seekho is or how to use it.
+
+**Approved direction:** Modern + Friendly.  
+**First priority:** Visual design and overall appearance.  
+**Required outcome:** The product must also be self-explanatory and easy for a beginner to navigate.
+
+The detailed plan is [UX-IMPROVEMENT-PLAN.md](UX-IMPROVEMENT-PLAN.md). It defines UX-0 through UX-7: baseline evidence capture, visual design system, homepage redesign, level-index clarity, lesson-template consistency, help/onboarding, responsive/accessibility regression, and controlled rollout.
+
+**Current status:** Plan approved; UX-0 baseline audit is next. No UX source changes are claimed. UX work must coordinate with Phase 6 baseline corrections and preserve existing URLs, lesson IDs, localStorage learner progress, language preference, free access, static HTML/CSS/vanilla-JS architecture and service-worker behavior. Visual priority does not override clarity, accessibility or evidence-based verification.
+
+Each UX batch follows the project execution rule: audit → implement → verify → document → commit → deploy → verify deployed behavior where browser access is available. A batch is not complete until its applicable checks and deployment evidence are recorded.
