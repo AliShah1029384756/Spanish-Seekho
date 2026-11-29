@@ -204,3 +204,44 @@ After UX-0's shared patterns and baseline dependencies are reconciled, start wit
 ## 8. Revised UX-0 completion status
 
 The cross-level source review is now broader, but UX-0 is **not complete**. Remaining work includes inspecting the remaining Spain Life/tool pages and full responsive/navigation behavior; checking all six indexes and lesson templates systematically rather than relying only on representative samples; reviewing full shared homepage navigation logic; and obtaining rendered mobile/desktop screenshots or device evidence. No browser/device verification is claimed.
+
+
+## 9. Homepage, Spain Life and PWA source review
+
+**Additional files inspected:** root `index.html`, root `app.js`, `sw.js`, and Spain Life pages `a1/spain-transport.html`, `a1/spain-healthcare.html`, `a1/spain-airport.html`.
+
+### UX0-19 — Homepage mobile navigation sends users to A1-specific destinations
+
+**Evidence:** Root `app.js` injects Home, Learn, Practice, Progress and Language. Learn points to `a1/index.html`, Practice points to the homepage's first-lesson anchor, and Progress points to `a1/index.html#progressText`. The separate `a1/app-shell.js` navigation points Practice to the A1 practice page and Progress to the A1 index. The two navigation implementations therefore use different Practice destinations and neither provides a level-aware destination for the other course levels.
+
+**Design response:** Define one navigation contract and page-context rules before restyling. Decide whether Practice means the homepage sample, the A1 practice tool or a cross-level practice hub. Make Progress route to a meaningful learner progress view rather than a hard-coded A1 anchor when broader progress is available.
+
+**Priority:** High.
+
+### UX0-20 — Spain Life pages share lesson-like content but use a separate contextual navigation pattern
+
+**Evidence:** Inspected Spain Life pages use the course stylesheet and lesson-wrap/learning-box structure, but their bottom navigation is topic-specific (for example, Transport → Practice or Healthcare → A1 course). They do not show the same app-shell script inclusion visible on A1/B1/C2 lesson samples. Their quiz completion writes Spain Life IDs into the A1 completion key. This is a real implementation relationship that must be preserved or deliberately redesigned, not assumed to be a separate course.
+
+**Design response:** Decide how Spain Life belongs in the information architecture (supporting practical resource within Learn, or a distinct destination). Keep topic-to-topic navigation predictable and ensure any shared mobile navigation retains the user's Spain Life context. Preserve the existing completion storage semantics until the progress model is audited.
+
+**Priority:** Medium–High.
+
+### UX0-21 — PWA cache strategy is versioned, but offline experience needs a route-level audit
+
+**Evidence:** `sw.js` uses a versioned cache name (`spanish-seekho-v108`), precaches a defined file list during install, removes old cache names on activation, and uses cache-first behavior with network fallback and homepage fallback. This confirms an offline strategy exists in source, but it does not prove all course lessons, closing modules, Spain Life pages or tool assets are available offline.
+
+**Design response:** Build a route/asset coverage matrix for core learner journeys before changing navigation or page architecture. Any future source-asset change must update the cache version and verify the intended offline routes; do not claim offline coverage from the presence of a service worker alone.
+
+**Priority:** High for release QA; requires browser/device testing.
+
+### UX0-22 — Homepage and shared shell use separate language-picker implementations
+
+**Evidence:** Root `app.js` and `a1/app-shell.js` both build a language dialog and persist `ss-language`, but the copy and implementation differ. Word Explorer has its own explanation-language select, rather than visibly using the same app-shell language control. This may be intentional because it controls explanation language, but the relationship is not obvious from the UI source.
+
+**Design response:** Define one consistent global language preference experience while retaining feature-specific language controls where they serve a distinct purpose. Clearly distinguish interface/support language from a tool's result/explanation language. Preserve `ss-language` and test Urdu RTL on each page family.
+
+**Priority:** Medium–High.
+
+## 10. UX-0 remaining gaps
+
+The source audit now covers all six level indexes, three representative lesson templates, shared shell/CSS, homepage, A1 practice, Word Explorer, three Spain Life pages and the service worker. It remains a **source-level audit, not a complete UX-0 sign-off**. Remaining gaps: inspect all remaining lesson templates and Spain Life pages systematically; inspect every tool's loading/error/empty states; check all relative navigation paths; inspect all responsive breakpoints and touch-target rules; and obtain real rendered screenshots/device walkthroughs for mobile and desktop. No runtime, keyboard, screen-reader, RTL or offline test is claimed.
