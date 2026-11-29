@@ -12,6 +12,12 @@ _Updated: 26 November 2026_
 
 Free, practical, mobile-first Spanish learning for Pakistani learners. Roman Urdu is the default teaching language, with Urdu-script and English support according to the existing interface. Teach contemporary standard Spanish from Spain (Castilian). Pronunciation spellings in Roman Urdu/Urdu are approximations and must be labelled. The product is intended to be genuinely useful, including for learners preparing for life in Spain; it is not merely a vocabulary list or portfolio demo.
 
+## Approved UX and visual direction (29 November 2026)
+
+The owner approved a **Modern + Friendly** visual direction, with visual design as the first priority. Spanish Seekho should feel like a dedicated, app-like learning platform rather than a conventional website. A first-time visitor should quickly understand the platform's purpose, where to start, how a lesson works and how to continue. The project is still under development, so this is proactive pre-release product design—not a claim that the final launched user population has supplied validated feedback.
+
+Follow [UX-VISUAL-DESIGN-PLAN.md](UX-VISUAL-DESIGN-PLAN.md) for the UX-0 to UX-5 workstreams and acceptance criteria. This track runs alongside the ten-phase curriculum/engineering roadmap; do not replace or renumber it. Keep each UX batch complete through audit, fix, test, documentation, commit, deployment and verification before moving on.
+
 ## Initial curriculum audit (24 November 2026)
 
 An initial repository inventory and topic-to-curriculum mapping has been completed for A1 lessons 01–25, A2 lessons 01–20 and B1 Lesson 01. See [CURRICULUM-TRACKER.md](CURRICULUM-TRACKER.md) for page-by-page candidate mappings, initial gaps, overlaps, evidence limits and next actions.
