@@ -131,3 +131,76 @@ After UX-0's shared patterns and baseline dependencies are reconciled, start wit
 - No browser screenshot or live rendered page was available in this source inspection.
 - No Android, desktop, keyboard, screen-reader, RTL, TTS, installability or offline runtime test is claimed.
 - The source observations are confirmed; the stated user impacts are design hypotheses to validate during usability walkthroughs.
+
+
+## 7. Cross-level and shared-shell audit continuation (29 November 2026)
+
+**Additional source files inspected:** `a1/index.html`, `a2/index.html`, `b1/index.html`, `b2/index.html`, `c1/index.html`, `c2/index.html`; representative lessons `a1/lesson-01.html`, `b1/lesson-01.html`, `c2/lesson-01.html`; `a1/app-shell.js`, `a1/course.css`, `a1/practice.html`, and `tools/word-explorer.html`.
+
+### UX0-11 — A1 core lesson numbering collides with end-of-level module numbering
+
+**Evidence:** A1 index lists core lessons 01–25 and separately lists four end-of-level activities numbered 25–28. The page labels the first group as lessons, but the repeated number 25 is visually ambiguous. Its progress script also counts lesson-prefixed entries against a 25-lesson denominator.
+
+**Design response:** Keep stable file paths and storage keys. Reconcile curriculum mapping first, then distinguish core lesson IDs from closing module IDs in the interface (for example, separate labels such as “Core 25” and “Closing 25” or a non-overlapping presentation sequence). Do not silently renumber files or learner records.
+
+**Priority:** High; depends on Phase 6 mapping reconciliation.
+
+### UX0-12 — A2 index copy and availability list disagree
+
+**Evidence:** A2 metadata/intro describe twenty available starter lessons, while the same index continues listing lesson links beyond lesson 20 (including lesson 21 and subsequent entries). The earlier baseline also recorded the homepage A2 count mismatch.
+
+**Design response:** Reconcile all A2 lesson files, mapped outcomes and actual QA state before updating counts, labels or homepage cards. Do not assume every linked page is complete merely because its link exists.
+
+**Priority:** Critical dependency on Phase 6.
+
+### UX0-13 — Level status language is not consistently tied to the same meaning
+
+**Evidence:** B1 index says its 24 core lessons and four closing activities are implemented, while also stating live verification and broader QA remain required. B2 index says “IN DEVELOPMENT” while listing 24 core lessons and four closing modules as available and separately noting live/browser QA pending. C1 uses “AVAILABLE · QA PENDING”; C2 says “IN DEVELOPMENT” while listing the full 24-core/4-closing structure in its index.
+
+**Design response:** Define separate, consistent status dimensions: content availability, development completeness and QA/release verification. Avoid one badge that conflates these states. Make status wording truthful and consistent across homepage, indexes and closing modules.
+
+**Priority:** High; depends on Phase 6 status baseline.
+
+### UX0-14 — Course header/brand implementation diverges across levels
+
+**Evidence:** A1 index/lesson use the horizontal logo SVG; B1 lesson uses a text/mark brand treatment; C2 index and C2 Lesson 01 also use the text/mark treatment, while other inspected course pages use the SVG image. Header link labels and presence of Word Explorer also vary by page.
+
+**Design response:** Standardize shared brand/header structure and destination behavior across levels after inventorying all page families. Preserve accessible names and valid relative paths. Confirm logo asset choice before replacing any header.
+
+**Priority:** Medium–High.
+
+### UX0-15 — Lesson navigation and instructional shell vary between levels
+
+**Evidence:** Inspected A1 Lesson 01 ends with links to the A1 index and homepage, with no explicit next-lesson link. Inspected B1 Lesson 01 includes previous/course/next links. C2 Lesson 01 has a different lesson content structure and must be checked for equivalent completion and navigation controls. A1 and B1 also use different progress thresholds and quiz schemas in the inspected samples.
+
+**Design response:** Audit navigation and completion patterns across representative templates before introducing a shared lesson shell. Standardize the visible learning journey where appropriate, but preserve each level's learning outcomes, assessment logic and completion thresholds unless the curriculum/assessment audit separately approves changes.
+
+**Priority:** High.
+
+### UX0-16 — Shared mobile navigation has limited route awareness and may create inconsistent destinations
+
+**Evidence:** `a1/app-shell.js` injects Home, Learn, Practice, Progress and Language. Its route logic distinguishes B1, lessons and practice, but the Learn/Progress destinations are based on the A1 course index for the inspected implementation. The script also uses a fixed five-column bottom bar below 760px. Word Explorer has a separate header/back-link pattern and does not visibly load this shared shell in its inspected HTML.
+
+**Design response:** Map intended navigation destinations for every page family (A1–C2, lesson, practice, tools, Spain Life) and ensure current-level context is retained. Verify bottom-bar safe-area, keyboard overlap, active state and touch target behavior on actual mobile devices before redesign.
+
+**Priority:** High.
+
+### UX0-17 — Word Explorer is an online tool with an external-data boundary that should be clear in the product navigation
+
+**Evidence:** Word Explorer labels itself “ONLINE LANGUAGE TOOL”, shows an online lookup indicator and explains that dictionary/translation results depend on external services; it also discloses that searched words/phrases are sent to external services. It has a distinct page header and language selector for explanations.
+
+**Design response:** Keep online-only status and external lookup disclosure clear when placing the tool in a unified navigation. Do not imply offline dictionary functionality or full translation coverage. Check mobile layout and error/loading states during tool QA.
+
+**Priority:** Medium.
+
+### UX0-18 — Practice is currently presented as an A1-linked tool, not yet a clearly level-aware practice destination
+
+**Evidence:** The inspected practice page describes vocabulary from A1 lessons and links back to the A1 course. Shared mobile navigation routes non-B1 pages to the A1 practice path; B1 is explicitly routed to A1 practice as well.
+
+**Design response:** Decide whether Practice is intentionally a shared A1 vocabulary tool or a future cross-level practice hub. Label it accurately in navigation and avoid suggesting level-aware practice until the content and routing support it.
+
+**Priority:** Medium–High.
+
+## 8. Revised UX-0 completion status
+
+The cross-level source review is now broader, but UX-0 is **not complete**. Remaining work includes inspecting the remaining Spain Life/tool pages and full responsive/navigation behavior; checking all six indexes and lesson templates systematically rather than relying only on representative samples; reviewing full shared homepage navigation logic; and obtaining rendered mobile/desktop screenshots or device evidence. No browser/device verification is claimed.
