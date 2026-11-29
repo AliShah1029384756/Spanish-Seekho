@@ -465,3 +465,16 @@ Source validation for Lessons 21–24 confirmed nine page sections, 12 labelled 
 C2 core Lessons 01–24 are integrated across six units. Four closing modules are now added: Module 25 comprehensive review and gap repair (`c2/c2-review.html`); Module 26 practical communication project (`c2/c2-project.html`); Module 27 integrated self-assessment (`c2/c2-assessment.html`); Module 28 beyond-C2 lifelong development plan (`c2/c2-readiness.html`). The C2 index lists all 24 core lessons and four closing modules, with separate local progress trackers (`ss-c2-done` and `ss-c2-end-done`). Homepage availability copy updated. Service-worker cache v108 precaches all four closing pages alongside C2 core assets.
 
 Source integration is complete; deployment and browser/device runtime QA must be confirmed separately. Qualified Spanish-language review, owner QA across mobile/desktop, RTL, accessibility and offline/PWA checks remain pending. Module checkpoints are learning activities, not official CEFR examinations or certification.
+
+
+---
+
+## 29 November 2026 — UX and visual improvement direction approved
+
+Owner feedback from users indicates that some first-time visitors cannot easily understand what Spanish Seekho is or how to use it. The owner approved a separate UX improvement track with the **Modern + Friendly** design direction and **visual appearance as the first priority**. Clarity and usability remain mandatory acceptance requirements.
+
+The plan is documented in [UX-IMPROVEMENT-PLAN.md](UX-IMPROVEMENT-PLAN.md) and linked from [MASTER-EXECUTION-ROADMAP.md](MASTER-EXECUTION-ROADMAP.md). The plan covers UX-0 baseline audit, design system, homepage, level indexes, lesson templates, help/onboarding, accessibility/responsive checks and controlled rollout.
+
+Preliminary source observations: the existing stylesheet already has a warm cream/green visual identity with DM Sans and Playfair Display; the redesign should evaluate and refine it rather than discard it without reason. The homepage already has a hero, language control, first-lesson preview, quick practice, level pathway and lesson directory. It also contains an A2 “20 starter lessons” statement that conflicts with the current 23-file/23-link baseline; reconcile this as a Phase 6 factual-consistency issue, not as an isolated UX copy edit.
+
+**Status:** Planning only. No UX redesign source changes are claimed. Next UX task is UX-0: page-by-page visual inventory and first-time-user walkthrough, with screenshots/device checks only where actual browser/device access is available. Coordinate with Phase 6 and preserve URLs, lesson IDs, learner progress/localStorage keys, language preferences and the existing static HTML/CSS/vanilla-JS architecture.
