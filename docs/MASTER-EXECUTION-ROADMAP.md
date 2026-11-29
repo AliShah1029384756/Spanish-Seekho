@@ -58,7 +58,7 @@ The project is **not** a full rewrite. Work must be evidence-led, minimal, incre
 
 **6.0 — Baseline inventory and evidence freeze (Tracker Batch 0)**
 
-Interim source evidence is recorded in [PHASE6-BASELINE-INVENTORY.md](PHASE6-BASELINE-INVENTORY.md). It is not a completed release baseline; browser/device, deployed-site, progress-persistence and offline checks remain open.
+Interim source evidence, including the six-level progress-display comparison and GitHub Pages deployment-job evidence, is recorded in [PHASE6-BASELINE-INVENTORY.md](PHASE6-BASELINE-INVENTORY.md). Phase 6.0 remains open: full route/quiz inventory, browser/device persistence, rendered live-site, TTS and offline checks remain outstanding.
 
 - Enumerate actual files for A1, A2, B1, B2, C1 and C2, including core lessons and separate closing modules.
 - Compare lesson files against level indexes, homepage directory, README, curriculum master plan, progress denominators and service-worker precache.
