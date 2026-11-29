@@ -22,6 +22,12 @@ _Last updated: 26 November 2026_
 
 These are documentation/process changes. They do **not** implement a JSON lesson engine, automated validation, or automated batch generation. The A1 end-of-level activity pages are implemented as static HTML/vanilla JavaScript.
 
+## Parallel UX & visual design track
+
+Owner-approved direction (29 November 2026): **Modern + Friendly**, with **visual design first**. Spanish Seekho is being developed as a dedicated, app-like learning platform, not just a website. The pre-release goal is that a first-time visitor immediately understands the product, where to begin, how lessons work and how to continue. This is proactive design preparation; final-launch user feedback has not yet been collected.
+
+The detailed audit, design system, homepage/navigation, lesson-flow, help, responsive verification and acceptance criteria are in [UX-VISUAL-DESIGN-PLAN.md](UX-VISUAL-DESIGN-PLAN.md). This track runs alongside the existing ten-phase roadmap and follows the same completed-batch rule: audit → fix → test → document → commit → deploy → verify.
+
 ## Next priorities
 
 The active programme is now governed by [MASTER-EXECUTION-ROADMAP.md](MASTER-EXECUTION-ROADMAP.md), with detailed repair evidence in [MASTER-IMPLEMENTATION-REPAIR-TRACKER.md](MASTER-IMPLEMENTATION-REPAIR-TRACKER.md).
