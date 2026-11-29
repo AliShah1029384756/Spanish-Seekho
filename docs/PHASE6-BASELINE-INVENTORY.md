@@ -97,3 +97,61 @@ These are preservation observations only, not a complete inventory of every leve
 - No deployment was triggered by this inventory.
 - No live-site or offline success is claimed.
 - This report is an interim evidence record and must be updated as the remaining 6.0 checks are completed.
+
+
+## 7. Phase 6.0 follow-up — progress and deployment source checks (29 November 2026)
+
+**Repository head during this follow-up:** `011db581d65ec63e266884abbb655bd2138a7d62`.
+
+### 7.1 Course-index progress implementation
+
+| Level | Core progress display | Closing progress display | Source observation |
+|---|---|---|---|
+| A1 | Yes — 0 of 25 | Yes — 0 of 4 | Reads `ss-a1-done` and `ss-a1-end-done`. The 25-core denominator must be reconciled with the approved 24-outcome mapping and the documented preserved Lesson 25 before changing it. |
+| A2 | **No core progress counter found on the level index** | Yes — 0 of 4 | The lesson pages use `ss-a2-done`; the index reads `ss-a2-end-done` only. This is a source-confirmed index-level progress-display gap, not evidence that lesson completion itself fails. |
+| B1 | Yes — 0 of 24 | Yes — 0 of 4 | Reads `ss-b1-done` and `ss-b1-end-done` separately. |
+| B2 | Combined — 0 of 28 activities | Combined — included in the 28 | Adds the lengths of `ss-b2-done` and `ss-b2-end-done` into one total. Unlike the separate core/closing displays elsewhere, the two categories are not shown separately. Review consistency and malformed/duplicate-entry handling before any repair. |
+| C1 | Yes — 0 of 24 | Yes — 0 of 4 | Reads `ss-c1-done` and `ss-c1-end-done` separately. Index labels C1 as “AVAILABLE · QA PENDING”. |
+| C2 | Yes — 0 of 24 | Yes — 0 of 4 | Reads `ss-c2-done` and `ss-c2-end-done` separately. Index labels C2 as “IN DEVELOPMENT” despite linking all 24 core lessons and four closing modules. |
+
+### 7.2 Confirmed index consistency findings
+
+- **BASE-6-04 — A2 core progress UI absent:** A2 index has a closing-module counter but no core-lesson progress counter, despite lesson pages storing completions in `ss-a2-done`.
+- **BASE-6-05 — B2 progress presentation differs:** B2 combines core and closing activity counts into one 28-activity number; the other inspected levels with progress UI distinguish core and closing progress. This is a consistency/design finding; verify desired behavior and data semantics before editing.
+- **BASE-6-06 — C2 status copy contradicts its own inventory:** C2 index eyebrow says “IN DEVELOPMENT”; the pathway note says “C2 Units 01–03 Lessons 01–12 are available” and immediately says all 24 core lessons and four closing modules are available. The actual index links all 24 core lessons and all four closing pages. The residual 01–12 sentence and status label are stale source copy.
+- **BASE-6-07 — A1 denominator requires mapping reconciliation:** A1 index tracks 25 core lesson completions while the agreed architecture targets 24 core outcomes. The project handoff says the existing A1 Lesson 25 is preserved and mapped to core outcome/module 20, with four separate closing modules. Do not change the denominator until the complete A1 outcome-to-page map is checked.
+
+### 7.3 Sample lesson completion and navigation source checks
+
+A source sample of the final core lesson in each level showed:
+
+| Sample | Completion key | Previous link | Next link |
+|---|---|---|---|
+| A1 Lesson 25 | `ss-a1-done` | Lesson 24 | No next link |
+| A2 Lesson 23 | `ss-a2-done` | Lesson 22 | No next link |
+| B1 Lesson 24 | `ss-b1-done` | Lesson 23 | No next link |
+| B2 Lesson 24 | `ss-b2-done` | Lesson 23 | No next link |
+| C1 Lesson 24 | `ss-c1-done` | Lesson 23 | No next link |
+| C2 Lesson 24 | `ss-c2-done` | Lesson 23 | No next link |
+
+This is a boundary sample, not a full previous/next route audit or runtime test. The A1 Lesson 25 previous link is structurally plausible but its placement and mapping still need reconciliation. Existing storage keys are preservation-sensitive.
+
+### 7.4 GitHub Pages deployment evidence
+
+- GitHub Actions run: [pages build and deployment #1004](https://github.com/AliShah1029384756/Spanish-Seekho/actions/runs/46211598724)
+- Head commit: `011db581d65ec63e266884abbb655bd2138a7d62`
+- Run status: completed; conclusion: success.
+- Build, artifact upload and Deploy to GitHub Pages steps all reported success.
+- This run includes the Phase 6 source-baseline report and roadmap status update present at that commit.
+- A direct live-site fetch was unavailable in this inspection, so rendered page delivery and browser interactions have **not** been independently verified. A successful Pages deployment job is deployment evidence, not a substitute for live browser QA.
+
+### 7.5 Remaining open gates
+
+- Complete the A1–C2 index progress and denominator audit, including every level's exact storage key and count semantics.
+- Verify every lesson's previous/next links, including first/last lesson and closing-module transitions.
+- Audit quiz counts, schemas, thresholds, answer-key persistence, result UI and completion behavior across all 144 core lesson files and 24 closing pages.
+- Verify localStorage persistence and language preferences in a browser after reload.
+- Verify current live page rendering, mobile/Android behavior, TTS and service-worker offline/update behavior.
+- Reconcile A1 25-to-24 outcome mapping and A2 23-to-24 planned outcomes against the curriculum master plan before changing any count.
+
+**No lesson or application source was modified during these follow-up checks.**
