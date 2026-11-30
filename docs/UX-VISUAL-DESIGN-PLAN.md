@@ -1,6 +1,6 @@
 # Spanish Seekho — UX & Visual Design Improvement Plan
 
-**Status:** UX-0 source audit completed; UX-1 design-system foundation documented, implementation pending  
+**Status:** UX-0 source audit completed; UX-1 design-system foundation documented and semantic CSS tokens added; component migration pending  
 **Approved:** 29 November 2026  
 **Design direction:** Modern + Friendly  
 **First priority:** Visual design  
@@ -50,7 +50,7 @@ Do not force a long onboarding form or block access behind account creation. A s
 
 ### UX-1 — Visual design system
 - Define a consistent palette, typography scale, spacing rhythm, border/radius, shadows, icon style and component states.
-- Foundation inventory and proposal are recorded in [UX-DESIGN-SYSTEM.md](UX-DESIGN-SYSTEM.md); no application CSS has been changed yet.
+- Foundation inventory and proposal are recorded in [UX-DESIGN-SYSTEM.md](UX-DESIGN-SYSTEM.md). The shared stylesheet now contains semantic color, spacing, radius and font tokens; existing visual declarations and legacy variables remain unchanged.
 - Establish reusable patterns for primary/secondary buttons, cards, progress, alerts, lesson navigation, quiz options and language controls.
 - Ensure contrast, readable type sizes, visible focus states and adequate touch targets.
 - Keep effects lightweight; avoid visual clutter, heavy animation and unnecessary dependencies.
