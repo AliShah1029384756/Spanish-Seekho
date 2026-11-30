@@ -245,3 +245,48 @@ The cross-level source review is now broader, but UX-0 is **not complete**. Rema
 ## 10. UX-0 remaining gaps
 
 The source audit now covers all six level indexes, three representative lesson templates, shared shell/CSS, homepage, A1 practice, Word Explorer, three Spain Life pages and the service worker. It remains a **source-level audit, not a complete UX-0 sign-off**. Remaining gaps: inspect all remaining lesson templates and Spain Life pages systematically; inspect every tool's loading/error/empty states; check all relative navigation paths; inspect all responsive breakpoints and touch-target rules; and obtain real rendered screenshots/device walkthroughs for mobile and desktop. No runtime, keyboard, screen-reader, RTL or offline test is claimed.
+
+
+## 11. Final lesson-family and supporting-page source pass (30 November 2026)
+
+**Additional files inspected:** A2/B2/C1 lesson 01; A1 lesson 25; A2 lesson 23; B2/C1/C2 lesson 24; A1/B1/C2 closing review modules; remaining Spain Life pages (Airport, Housing, Public Offices, Shopping); Word Explorer HTML/JS/CSS; A1 Practice; and the homepage/shared-shell scripts.
+
+### UX0-23 — Lesson navigation is inconsistent at level boundaries and closing-module boundaries
+
+**Evidence:** A2 Lesson 01 and A1 Lesson 25 show only course/review links and no next-lesson action. B2 Lesson 01 and C1 Lesson 01 include a next link; B2/C1 Lesson 24 return to their course overview, while C2 Lesson 24 says closing modules are “coming soon” even though the C2 index lists all four closing modules. A1 core Lesson 25 also shares its displayed number with closing Module 25.
+
+**Design response:** Define a consistent navigation contract for previous, course overview, next core lesson and transition to closing modules. Generate boundary-aware labels and destinations from verified curriculum mappings. Keep every current URL and avoid adding a next link where no valid next step exists.
+
+**Priority:** High; depends on Phase 6 curriculum mapping and status reconciliation.
+
+### UX0-24 — A2 progress UI does not reflect its listed core lessons
+
+**Evidence:** The A2 index lists lesson links 01–23 but its inline script reads only `ss-a2-end-done` to update the four closing-module statuses and closing progress. It does not read `ss-a2-done` or display a core-lesson progress counter. A2 Lesson 23 identifies itself as “CORE MODULE 20 · LESSON 23”, confirming that lesson file numbering and curriculum outcome numbering are not interchangeable.
+
+**Design response:** Reconcile A2's 24-outcome mapping and lesson-file sequence before changing the denominator or display. Then show core and closing progress separately, reading existing storage keys without rewriting learner data.
+
+**Priority:** Critical dependency on Phase 6.
+
+### UX0-25 — Supporting pages have several distinct navigation and completion patterns
+
+**Evidence:** The six inspected Spain Life pages use lesson-like content and quiz completion stored under `ss-a1-done`, but use topic-specific bottom links and do not visibly load the shared app shell. A1 Practice is a four-mode tool with its own flashcard state and return links. Word Explorer has its own header and explanation-language selector; its JavaScript performs external dictionary lookups, uses a seven-day local cache, and includes a small curated fallback.
+
+**Design response:** Treat Spain Life, Practice and Word Explorer as distinct product destinations with explicit roles and consistent ways back to Learn/Home. Preserve each tool's state/cache semantics and disclose online lookup behavior. Do not label the Word Explorer as an offline dictionary.
+
+**Priority:** Medium–High.
+
+### UX0-26 — Closing-module availability and core-lesson progression copy can become stale
+
+**Evidence:** C2 Lesson 24 says “Closing modules coming soon” while C2's index lists modules 25–28. A1 Lesson 25 is the final numbered core lesson and its page has no next-step link to the closing pathway. Across sampled A1/A2/B2/C1/C2 lessons, the placement and wording of previous/course/next links differ.
+
+**Design response:** Make lesson boundary messaging derive from the actual level pathway state. Distinguish “next core lesson”, “closing activity” and “course overview”; do not imply that a listed activity is unavailable or available without checking its file and QA status.
+
+**Priority:** High.
+
+## 12. UX-0 source-audit conclusion
+
+The source-level UX-0 review now covers all six level indexes; representative beginner, elementary, intermediate and advanced lesson pages; selected final core lessons and closing modules; homepage and shared JavaScript; A1 Practice; Word Explorer; all six Spain Life pages; shared course CSS; and service-worker source.
+
+**Source-audit status: complete for the inspected page families. Overall UX-0 sign-off: pending runtime evidence.** The remaining validation cannot be honestly completed from source inspection alone: rendered mobile/desktop screenshots, route walkthroughs, touch-target and safe-area checks, keyboard and screen-reader review, Urdu RTL rendering, TTS behavior, PWA installability and offline route coverage. These should be completed when browser/device execution is available. No live visual or runtime verification is claimed.
+
+The next safe step is UX-1 design-foundation specification and token inventory, while keeping homepage redesign and any progress/navigation code changes blocked on the Phase 6 count, mapping and storage findings.
