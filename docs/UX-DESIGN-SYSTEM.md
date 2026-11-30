@@ -1,6 +1,6 @@
 # Spanish Seekho — UX-1 Visual Design System
 
-**Status:** Foundation inventory recorded; semantic token layer added to shared CSS, component migration pending  
+**Status:** Semantic tokens and shared keyboard-focus treatment added; broader component migration pending  
 **Date:** 30 November 2026  
 **Design direction:** Modern + Friendly  
 **Scope:** Shared visual foundations for homepage, level indexes, lessons, practice, Word Explorer and Spain Life  
