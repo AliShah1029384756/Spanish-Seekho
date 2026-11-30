@@ -199,11 +199,12 @@ Use a readable sans-serif stack for interface/body copy and a restrained serif a
 - [x] Semantic color, spacing, radius and font tokens added to shared CSS without changing existing visual declarations.
 - [x] Shared `:focus-visible` outline added for links, buttons, inputs, selects, textareas and tabindex controls.
 - [x] Source integrity checks passed (balanced braces, closed strings, all referenced CSS variables defined, legacy variables retained).
+- [x] First shared-component token migration completed for selected homepage buttons/cards, course progress/cards/lesson navigation and Word Explorer panels/actions; existing dimensions and state-specific styles retained.
 - [ ] Remaining component styles migrated to semantic tokens.
 - [x] Focus treatment source check passed; keyboard/browser behavior still unverified.
-- [ ] Full component state migration tested.
+- [ ] Full component state migration tested (hover/active/disabled and rendered behavior still require browser/device verification).
 - [ ] Mobile/desktop screenshots captured.
 - [ ] Runtime/accessibility checks completed.
 - [ ] Deployment and live verification completed.
 
-**Next safe action:** Migrate one shared component family at a time (starting with buttons and focus states), retaining the current rendered values. Browser screenshots and runtime checks remain required before any visual redesign is declared verified.
+**Next safe action:** Continue the remaining shared component families (including consistent secondary/tertiary button and selected/correct/incorrect quiz states) in small audited batches. Browser screenshots and runtime checks remain required before any visual redesign is declared verified.
