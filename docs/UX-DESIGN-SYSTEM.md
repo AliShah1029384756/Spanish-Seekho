@@ -1,6 +1,6 @@
 # Spanish Seekho — UX-1 Visual Design System
 
-**Status:** Foundation inventory and first proposal recorded; implementation not started  
+**Status:** Foundation inventory recorded; semantic token layer added to shared CSS, component migration pending  
 **Date:** 30 November 2026  
 **Design direction:** Modern + Friendly  
 **Scope:** Shared visual foundations for homepage, level indexes, lessons, practice, Word Explorer and Spain Life  
@@ -196,10 +196,12 @@ Use a readable sans-serif stack for interface/body copy and a restrained serif a
 - [x] Current palette and typography declarations inventoried.
 - [x] Initial contrast spot-check calculated.
 - [x] Semantic token proposal documented.
-- [ ] CSS implementation started.
+- [x] Semantic color, spacing, radius and font tokens added to shared CSS without changing existing visual declarations.
+- [x] Source integrity checks passed (balanced braces, closed strings, all referenced CSS variables defined, legacy variables retained).
+- [ ] Component styles migrated to semantic tokens.
 - [ ] Component state migration tested.
 - [ ] Mobile/desktop screenshots captured.
 - [ ] Runtime/accessibility checks completed.
 - [ ] Deployment and live verification completed.
 
-**Next safe action:** Review and approve the semantic token mapping internally, then implement only the CSS token layer first. No visual source changes have been made by this document.
+**Next safe action:** Migrate one shared component family at a time (starting with buttons and focus states), retaining the current rendered values. Browser screenshots and runtime checks remain required before any visual redesign is declared verified.
