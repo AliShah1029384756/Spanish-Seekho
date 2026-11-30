@@ -1,6 +1,6 @@
 # Spanish Seekho — UX & Visual Design Improvement Plan
 
-**Status:** Approved direction; UX-0 initial source audit recorded, full audit in progress  
+**Status:** UX-0 source audit completed; UX-1 design-system foundation documented, implementation pending  
 **Approved:** 29 November 2026  
 **Design direction:** Modern + Friendly  
 **First priority:** Visual design  
@@ -9,7 +9,7 @@
 
 ## 0. Current audit checkpoint
 
-The initial source inspection is recorded in [UX-AUDIT-BASELINE.md](UX-AUDIT-BASELINE.md). It covers the homepage, shared styles/scripts, A1 index and representative A1 lesson. It is not a rendered-browser or device QA report. UX-0 remains open until all page families and responsive behavior are inventoried.
+The source-level review is recorded in [UX-AUDIT-BASELINE.md](UX-AUDIT-BASELINE.md). It covers all six level indexes, representative lesson families and boundary pages, shared styles/scripts, practice, Word Explorer and all six Spain Life pages. Source-audit work is complete for inspected page families; overall UX-0 sign-off remains pending rendered-browser/device evidence (screenshots, route walkthroughs, accessibility, RTL, PWA and offline checks).
 
 ## 1. Product experience goal
 
@@ -50,6 +50,7 @@ Do not force a long onboarding form or block access behind account creation. A s
 
 ### UX-1 — Visual design system
 - Define a consistent palette, typography scale, spacing rhythm, border/radius, shadows, icon style and component states.
+- Foundation inventory and proposal are recorded in [UX-DESIGN-SYSTEM.md](UX-DESIGN-SYSTEM.md); no application CSS has been changed yet.
 - Establish reusable patterns for primary/secondary buttons, cards, progress, alerts, lesson navigation, quiz options and language controls.
 - Ensure contrast, readable type sizes, visible focus states and adequate touch targets.
 - Keep effects lightweight; avoid visual clutter, heavy animation and unnecessary dependencies.
