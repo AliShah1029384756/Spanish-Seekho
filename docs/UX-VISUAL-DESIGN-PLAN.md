@@ -50,7 +50,7 @@ Do not force a long onboarding form or block access behind account creation. A s
 
 ### UX-1 — Visual design system
 - Define a consistent palette, typography scale, spacing rhythm, border/radius, shadows, icon style and component states.
-- Foundation inventory and proposal are recorded in [UX-DESIGN-SYSTEM.md](UX-DESIGN-SYSTEM.md). The shared stylesheet now contains semantic color, spacing, radius and font tokens plus a shared visible keyboard-focus outline; existing visual declarations and legacy variables remain unchanged.
+- Foundation inventory and proposal are recorded in [UX-DESIGN-SYSTEM.md](UX-DESIGN-SYSTEM.md). Semantic tokens and a shared visible keyboard-focus outline are in place. The first shared-component migration now uses semantic tokens for selected homepage buttons/cards, course progress/cards/lesson navigation and Word Explorer panels/actions; original dimensions and page-specific states are retained.
 - Establish reusable patterns for primary/secondary buttons, cards, progress, alerts, lesson navigation, quiz options and language controls.
 - Ensure contrast, readable type sizes, visible focus states and adequate touch targets.
 - Keep effects lightweight; avoid visual clutter, heavy animation and unnecessary dependencies.
@@ -109,7 +109,7 @@ Use the project's agreed batch rule: **Audit → Fix → Test → Document → C
 
 This is a **parallel product-experience track**, not a replacement or renumbering of the agreed ten curriculum/engineering phases. Phase 6 baseline and quiz audit work continues under the Master Execution Roadmap. UX findings should be coordinated with relevant structural, learning-experience and final regression phases to avoid duplicate work and conflicting edits.
 
-Suggested first UX batch after the current agreed work checkpoint: UX-0 audit of homepage, navigation, one representative level index, one representative lesson and key shared styles. Expand to all page families only after the first inventory is documented.
+Current checkpoint: UX-0 source audit is documented. UX-1 foundation and first shared-component token migration are implemented; source-only validation has passed. Rendered browser/device checks and full component-state migration remain open.
 
 ## 8. Explicit non-goals
 
