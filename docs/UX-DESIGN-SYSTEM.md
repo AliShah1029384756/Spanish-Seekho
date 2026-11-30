@@ -197,9 +197,11 @@ Use a readable sans-serif stack for interface/body copy and a restrained serif a
 - [x] Initial contrast spot-check calculated.
 - [x] Semantic token proposal documented.
 - [x] Semantic color, spacing, radius and font tokens added to shared CSS without changing existing visual declarations.
+- [x] Shared `:focus-visible` outline added for links, buttons, inputs, selects, textareas and tabindex controls.
 - [x] Source integrity checks passed (balanced braces, closed strings, all referenced CSS variables defined, legacy variables retained).
-- [ ] Component styles migrated to semantic tokens.
-- [ ] Component state migration tested.
+- [ ] Remaining component styles migrated to semantic tokens.
+- [x] Focus treatment source check passed; keyboard/browser behavior still unverified.
+- [ ] Full component state migration tested.
 - [ ] Mobile/desktop screenshots captured.
 - [ ] Runtime/accessibility checks completed.
 - [ ] Deployment and live verification completed.
