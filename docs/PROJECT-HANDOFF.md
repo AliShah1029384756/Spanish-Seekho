@@ -581,3 +581,7 @@ Clarified A1 L18 Q4's exact word-order objective; A2 L08 Q3's imperfecto/repeate
 ### MIR-029 — A1 date convention resolved
 
 Resolved the A1 first-of-month ambiguity using the RAE/ASALE DPD: `uno de...` is more usual in Spain, while `primero de...` is more common in much of America; both are valid. A1 L08 and L15 now explicitly ask for the more usual Spain form and key `el uno de...` as correct, while the explanation recognises the valid regional alternative. The two answer indices were intentionally changed to 0; the existing A1 shuffle logic retains the correct option. Other targeted wording fixes remain as recorded.
+
+### MIR-027 / MIR-031 — C1/C2 quiz sample refinement
+
+Refined selected C1 L01 and C2 L01 questions to reduce answer-length cueing and make prompts/options Spanish-primary. Distractors are grammatical and wrong for a contextual or conceptual reason. The existing eight-item counts, answer indices, explanations and scoring flow remain intact. Full bank-wide metrics remain open.

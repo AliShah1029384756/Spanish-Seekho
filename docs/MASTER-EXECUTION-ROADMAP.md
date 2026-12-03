@@ -472,3 +472,7 @@ Four source-confirmed quiz issues were corrected through tighter context/stems a
 ### Phase 8 — MIR-029 A1 regional-date resolution (3 December 2026)
 
 Updated A1 L08 Q6 and L15 Q4 to test the Spain-Spanish preference for `el uno de...`, while explicitly recognising `el primero de...` as a valid form more common in much of America. This follows the RAE/ASALE Diccionario panhispánico de dudas. The keyed indices changed from 1 to 0 intentionally; question counts and quiz completion mechanics remain unchanged.
+
+### Phase 8 — MIR-027/MIR-031 advanced quiz sample refinement (3 December 2026)
+
+Selected C1 L01 and C2 L01 questions were rewritten with Spanish-primary stems and grammatical, contextually wrong distractors of more balanced length. Answer keys, question counts and scoring were preserved. This is not a full answer-length audit; the reproducible 144-lesson metric remains pending.

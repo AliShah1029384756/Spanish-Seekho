@@ -560,3 +560,7 @@ The answer keys and question counts remain unchanged. A1 L08 Q6 and A1 L15 Q4 st
 ### MIR-029 — source-based resolution of A1 date variants (3 December 2026)
 
 The A1 L08 Q6 and L15 Q4 date questions are now aligned to the course's Spain-Spanish target. The RAE/ASALE Diccionario panhispánico de dudas states that `primero` is used more in America, while the cardinal `uno` is more normal in Spain. The stems now explicitly ask which form is more usual in Spain; the keyed answers are `el uno de junio` and `el uno de febrero`. The explanations explicitly acknowledge that `el primero de...` is also valid and regionally more common in much of Latin America. The date-question answer keys were intentionally updated from index 1 to index 0; the existing A1 option-shuffle logic continues to preserve the keyed correct option. Source: RAE/ASALE DPD, entry `primero` (official guidance).
+
+### MIR-027 / MIR-031 — C1/C2 sample distractor and language refinement (3 December 2026)
+
+Reworked four C1 L01 and six C2 L01 items where correct answers were noticeably longer or prompts/options relied on English meta-language. Stems/options are now Spanish-primary; distractors are grammatical and semantically overstate, misclassify or misapply the target idea rather than being malformed. Correct-answer indices and eight-question counts are unchanged. This is a targeted sample refinement; it does not replace the full 144-lesson answer-length report or expert distractor review.
