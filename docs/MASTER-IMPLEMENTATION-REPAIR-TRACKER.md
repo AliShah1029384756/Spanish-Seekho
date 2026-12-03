@@ -529,3 +529,12 @@ Added concise, level-appropriate formative self-assessment criteria directly aft
 - C2 L24: defensible evidence, synthesis/counterargument, audience adaptation, precision, oral defence and reflection.
 
 The existing task requirements and quiz/checkpoint structures are unchanged. Each rubric is explicitly formative and does not claim to be an official CEFR examination scale. A1 pages sampled in this audit are primarily phrase/vocabulary practice rather than a comparable integrated capstone; no artificial advanced rubric was added there. A1 productive-task coverage remains part of MIR-033.
+
+### MIR-033 — A1 scaffolded production tasks (3 December 2026)
+
+Added short, low-load production activities alongside the existing recognition quizzes:
+- A1 L01: create a four-line greeting/name exchange using lesson phrases.
+- A1 L06: role-play a café order and bill request using known food/drink and polite phrases.
+- A1 L20: describe the weather with two expressions and respond in a short exchange.
+
+Each activity includes sentence frames and a three-point self-check. The MCQ banks, answer keys, scoring thresholds and completion/progress logic are untouched. These additions improve productive practice in the sampled A1 units; they do not claim to convert the MCQ quiz itself into a productive-skills test. Broader A1 coverage remains to be checked against the saved lesson outcomes.

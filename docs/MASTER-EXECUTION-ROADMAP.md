@@ -452,3 +452,7 @@ A targeted 12-lesson sample across all six levels found that A2–C2 quiz option
 ### Phase 8 — MIR-032 capstone rubrics (3 December 2026)
 
 Added level-appropriate formative self-assessment criteria to A2 L23 and B1–C2 L24 capstone tasks. The rubrics assess task completion, organisation, language control and comprehensibility at lower levels, then source attribution, synthesis, argument quality, audience adaptation, oral defence and reflection at higher levels. Existing prompts and quiz/progress mechanics were preserved. The rubrics are clearly distinguished from official CEFR exam scales. A1 productive-task coverage remains open under MIR-033.
+
+### Phase 8 — MIR-033 targeted A1 production tasks (3 December 2026)
+
+A1 L01, L06 and L20 now include short, level-appropriate production tasks with sentence frames and simple self-check criteria: introduce yourself, order at a café, and describe the weather. These sit alongside the existing MCQ quizzes; quiz banks and completion logic are unchanged. This is a targeted improvement, not closure of the full A1 productive-skills coverage review.

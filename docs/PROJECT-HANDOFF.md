@@ -561,3 +561,7 @@ Added a shared Fisher–Yates shuffle to the quiz option buttons in `a1/app-shel
 ### MIR-032 — capstone rubrics added
 
 Added formative self-assessment rubrics to the existing A2 L23, B1 L24, B2 L24, C1 L24 and C2 L24 production tasks. Criteria scale from basic task completion and sequence control at A2 to source synthesis, defensibility, audience adaptation and reflective precision at C2. Existing task prompts, quiz keys, thresholds, progress IDs and routes were preserved. The rubrics are explicitly not official CEFR certification scales. A1 sampled pages are primarily phrase/vocabulary practice; its productive-task coverage remains in MIR-033.
+
+### MIR-033 — A1 production support
+
+Added three scaffolded A1 practice activities alongside existing recognition quizzes: self-introduction (L01), café order/bill role-play (L06), and weather exchange (L20). Each has sentence frames and a simple learner self-check. Existing quiz questions, keys, thresholds and progress mechanics were not changed. This is a targeted A1 sample improvement, not a full productive-task coverage audit.
