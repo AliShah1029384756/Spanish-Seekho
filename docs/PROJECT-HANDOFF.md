@@ -625,3 +625,7 @@ Added compact Roman Urdu pronunciation blocks to A1 L08, L10, L11 and L12 for ph
 ### C2 review model and audio cleanup
 
 The C2 closing review had six Spanish model sentences—one per review section—so no bulk examples were added. Added one short evidence-calibration model with an English gloss for the capstone, and removed duplicated identical Listen buttons from the six existing examples. No checkpoint or progress behavior changed.
+
+### MIR-046 — Spain Spanish feature map
+
+Added `docs/SPAIN-SPANISH-FEATURE-MAP.md` covering the verified introduction/reuse points for Castilian pronunciation features, b/v, j/ge/gi, ll/y, tú/usted, vosotros/ustedes, administration, healthcare and travel terms. The map is a design aid only; it does not add new lesson requirements or raw vocabulary-count targets. Regional variation remains explicit.
