@@ -109,7 +109,7 @@ Use the project's agreed batch rule: **Audit → Fix → Test → Document → C
 
 This is a **parallel product-experience track**, not a replacement or renumbering of the agreed ten curriculum/engineering phases. Phase 6 baseline and quiz audit work continues under the Master Execution Roadmap. UX findings should be coordinated with relevant structural, learning-experience and final regression phases to avoid duplicate work and conflicting edits.
 
-Current checkpoint: UX-0 source audit is documented. UX-1 foundation and first shared-component token migration are implemented; source-only validation has passed. Rendered browser/device checks and full component-state migration remain open.
+Current checkpoint: UX-0 source audit is documented. UX-1 semantic tokens, focus treatment, first shared-component token migration and a follow-up control-state batch are implemented. The latter standardizes 44px answer targets, pointer/disabled cursors, hover feedback and quiz selected/correct/wrong-disabled states. Source-only validation has passed; rendered browser/device checks remain open.
 
 ## 8. Explicit non-goals
 
