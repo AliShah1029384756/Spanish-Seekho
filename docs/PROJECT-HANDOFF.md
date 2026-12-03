@@ -541,3 +541,5 @@ MIR-017 was checked rather than automatically patched: B1 L23 reported-speech ba
 B2 L03 used `no se ha podido confirmar` before the dedicated passive/impersonal-se lesson. Added a labelled preview before that example, with a forward reference to B2 L04. B2 L04 already teaches `ser + participle`, passive/impersonal `se`, plural agreement and includes a quiz check. Representative C1/C2 samples show functional subjunctive/conditional use; no broad content expansion was made on keyword counts alone.
 
 The tracker now records a partial prerequisite map for present, imperfect, pluperfect and present-perfect subjunctive, plus passive/impersonal `se`. It is explicitly not a complete A1–C2 map; MIR-020 and full C1/C2 functional coverage remain open. Source assertions passed; all quiz and learner-progress behavior was preserved.
+
+**Small accuracy refinement:** B1 L10's imperfect-subjunctive formation note now also flags the written accent in the nosotros form (`vivieron → viviéramos`, `tuvieron → tuviéramos`). The tracker status labels now distinguish partial corrections from still-open full mapping work.

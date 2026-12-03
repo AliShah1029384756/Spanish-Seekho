@@ -432,3 +432,5 @@ MIR-017 was not treated as a confirmed bug: B1 L23 uses indicative tense backshi
 B2 L03 now previews the neutral `se` construction in `no se ha podido confirmar` before the dedicated B2 L04 explanation. B2 L04 already teaches passive `ser + participle`, passive/impersonal `se`, agreement and quiz application. Representative C1/C2 samples show functional subjunctive and conditional use; no speculative expansion was made from keyword counts alone.
 
 A targeted grammar map is now recorded in the master tracker. It covers the cited present, imperfect, pluperfect and present-perfect subjunctive sequence, plus passive/impersonal `se`. It is not a complete A1–C2 map; remaining concepts and full C1/C2 function-to-task review remain open.
+
+A small orthographic refinement was added to B1 L10: the imperfect-subjunctive nosotros form carries the written accent (`viviéramos`, `tuviéramos`). Tracker statuses now distinguish partial source corrections from full-map work that remains open.
