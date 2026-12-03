@@ -2,7 +2,7 @@
 
 **Roadmap version:** 1.0  
 **Prepared:** 29 November 2026  
-**Current stage:** Phase 5 complete; Phase 6.0 source inventory in progress (29 November 2026)  
+**Current stage:** Phases 1–5 complete; Phase 6 repair execution started (3 December 2026); existing source inventory is being reused, not repeated  
 **Repository:** https://github.com/AliShah1029384756/Spanish-Seekho  
 **Primary planning register:** `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`  
 **Curriculum authority:** `docs/CURRICULUM-MASTER-PLAN.md`  
@@ -383,3 +383,8 @@ The detailed plan is [UX-IMPROVEMENT-PLAN.md](UX-IMPROVEMENT-PLAN.md). It define
 **Current status:** Plan approved; UX-0 baseline audit is next. No UX source changes are claimed. UX work must coordinate with Phase 6 baseline corrections and preserve existing URLs, lesson IDs, localStorage learner progress, language preference, free access, static HTML/CSS/vanilla-JS architecture and service-worker behavior. Visual priority does not override clarity, accessibility or evidence-based verification.
 
 Each UX batch follows the project execution rule: audit → implement → verify → document → commit → deploy → verify deployed behavior where browser access is available. A batch is not complete until its applicable checks and deployment evidence are recorded.
+
+
+## Repair execution update — 3 December 2026
+
+The owner asked to prioritise fixing the saved curriculum findings and avoid repeating completed audits. Phase 6 repair execution has therefore started from the existing tracker and source baseline. MIR-001 (A1 Lesson 15 weekday translation/TTS mismatch) and MIR-002 (A1 Lesson 22 adjective plural-rule overgeneralisation) have been corrected at source and source-checked. Commits: `e8f749a5a4d86c448b2c1a2dbfedfb049942c12b` and `eb48c69881a22bf0be18ac641206197406d63125`. GitHub Pages run `47065669542` was queued; do not mark either finding closed until deployment and live verification are recorded. Continue with remaining Batch 1 findings MIR-003–005 after this release gate.
