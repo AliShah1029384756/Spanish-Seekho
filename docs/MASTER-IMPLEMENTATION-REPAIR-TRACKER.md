@@ -4,10 +4,10 @@
 **Created:** 29 November 2026  
 **Repository:** https://github.com/AliShah1029384756/Spanish-Seekho  
 **Branch inspected:** `main`  
-**Status:** Tracker drafted from current repository sources; implementation not started  
+**Status:** Repair execution underway; see the dated implementation log for source corrections and remaining verification gates  
 **Authority:** This document consolidates, but does not replace, the source evidence in `docs/CURRICULUM-AUDIT-LOG.md` and `docs/PHASE4-CROSS-LEVEL-ANALYSIS.md`.
 
-> **Scope lock:** Phase 5 is planning and evidence consolidation only. No lesson, quiz, application, service-worker or live-site repair is authorized by this tracker. Do not start curriculum rewrites until this tracker has been reviewed and the baseline inventory/dependencies have been accepted.
+> **Execution note:** Phase 5 remains the completed planning/evidence stage. The owner has since authorized controlled repairs using this tracker and the captured baseline. Do not repeat completed audit phases; implement only evidence-backed findings and preserve all IDs, routes and learner data.
 
 ---
 
@@ -31,7 +31,7 @@ This is the central work queue for converting Phase 1–4 audit observations int
 - **Needs deeper review:** plausible curriculum/quality risk requiring a systematic inventory or pedagogical review.
 - **Enhancement:** optional improvement, not a confirmed defect.
 - **Preserve:** positive content or working behavior that must not regress.
-- **Pending:** not repaired. No item in this tracker is marked fixed.
+- **Pending:** not yet repaired. Source corrections and their evidence are recorded in the dated implementation log; source correction, deployment and live verification remain separate states.
 
 ### Severity guide
 
@@ -399,7 +399,7 @@ For each closed MIR item, record:
 7. Keyword counts do not prove that a grammar concept is absent or adequately taught.
 8. Housing/legal and administrative information requires authoritative current sources and, where relevant, qualified Spain legal review.
 9. The exact canonical A2 core lesson count must be confirmed by enumerating repository files and route links; do not infer it from a single page or cache list.
-10. The current tracker is a planning artifact, not a declaration that any curriculum issue has been fixed.
+10. The tracker retains the original planning evidence and now also records dated implementation updates. A source correction is not proof of deployment or live verification.
 
 ---
 
@@ -424,3 +424,29 @@ For each closed MIR item, record:
 ---
 
 **Project principle:** Spanish Seekho ko dobara se likhna maqsad nahi. Existing strong curriculum, Spain-oriented identity, Pakistani learner support, useful examples, learner progress and mobile-first experience ko preserve karte hue accuracy, coherence, assessment quality and reliability improve karni hai.
+
+---
+
+## Implementation progress log — 3 December 2026
+
+The owner authorised implementation from the saved tracker and asked that completed audit phases not be repeated. Work is proceeding from existing findings; source, deployment and live-site verification are tracked separately.
+
+### Batch 1 — MIR-001 and MIR-002
+
+- **MIR-001 — A1 Lesson 15:** corrected the English weekday translation and TTS data-say value to Wednesday / miércoles, matching the existing Spanish sentence. Source assertions passed after re-fetch.
+- **MIR-002 — A1 Lesson 22:** clarified adjective plurals: vowel-final adjectives take -s (verde → verdes); consonant-final adjectives take -es (azul → azules). Existing examples were preserved. Source assertions passed after re-fetch.
+- Commits: e8f749a5a4d86c448b2c1a2dbfedfb049942c12b, eb48c69881a22bf0be18ac641206197406d63125.
+- GitHub Pages run 47065746227 completed successfully for commit f65d8bf8a6433becb7c3af04dfbf0a6f3afd3f21. Final live-page content verification is intentionally deferred to the consolidated end review, per owner instruction.
+- **MIR-003–005:** not changed without adequate evidence. Office terminology, locality/operator-specific ticket naming, housing-deposit information and pronunciation notation require their stated authoritative or qualified review; no speculative substitutions are being made.
+
+### Batch 2 — MIR-006 and MIR-007
+
+- **MIR-006 — A2 inventory/index consistency (partial):** repository inventory confirms lesson-01.html through lesson-23.html and four separate closing modules. The homepage previously linked only 01–20 and described A2 as 20 lessons. The homepage now links 01–23, labels the count as 23 core lessons, and includes lessons 21–23. The A2 index metadata and introductory count now agree.
+- Added an A2 core-progress display based on the existing ss-a2-done entries (lesson-01 through lesson-23). The four closing activities continue using the separate ss-a2-end-done key. No existing key, lesson URL, lesson ID, quiz or completion threshold was changed.
+- Fixed the A2 homepage directory's path-grid closing tag so all 23 lesson cards remain within the same grid container.
+- Source commit: 38a9bb3061e87bc1418f36d34a431b288842c38e.
+- **MIR-007 — C2 status copy:** repository inventory confirms 24 core lesson files and four closing-module files. Replaced the contradictory “Units 01–03 / Lessons 01–12” sentence with one accurate six-unit availability statement. Core lesson links and closing-module links were source-counted before the copy change.
+- Automated source assertions: homepage A2 core links = 23; A2 index core links = 23; original A2 links 01–20 retained; new links 21–23 present; progress reads ss-a2-done; separate closing progress remains ss-a2-end-done; C2 core links = 24 and four closing routes remain listed.
+- C2 and documentation updates are included in the commit associated with this log. Live-page verification remains deferred to the consolidated end review.
+
+**Current state:** MIR-001 and MIR-002 source-corrected; MIR-006 partially source-corrected; MIR-007 source-corrected. Do not mark any of these live-verified until the final consolidated review. Continue only with remaining tracker findings; keep MIR-003–005 open until their evidence/review gates are met.

@@ -388,3 +388,17 @@ Each UX batch follows the project execution rule: audit → implement → verify
 ## Repair execution update — 3 December 2026
 
 The owner asked to prioritise fixing the saved curriculum findings and avoid repeating completed audits. Phase 6 repair execution has therefore started from the existing tracker and source baseline. MIR-001 (A1 Lesson 15 weekday translation/TTS mismatch) and MIR-002 (A1 Lesson 22 adjective plural-rule overgeneralisation) have been corrected at source and source-checked. Commits: `e8f749a5a4d86c448b2c1a2dbfedfb049942c12b` and `eb48c69881a22bf0be18ac641206197406d63125`. GitHub Pages run `47065669542` was queued; do not mark either finding closed until deployment and live verification are recorded. Continue with remaining Batch 1 findings MIR-003–005 after this release gate.
+
+---
+
+## Repair execution update — 3 December 2026 (continued)
+
+The owner has asked for efficient implementation from the saved findings without repeating Phases 1–5. The following source work is recorded:
+
+- MIR-001 and MIR-002: A1 weekday translation/TTS and adjective plural-rule corrections committed and source-checked.
+- MIR-006 (partial): A2 repository inventory confirmed 23 core lesson files plus four separate closing modules. The homepage now lists all 23 core lessons; its count and the A2 index copy agree. The A2 index now displays core progress from the existing ss-a2-done key while preserving the separate ss-a2-end-done closing-activity tracker.
+- MIR-007: C2 status copy now accurately describes all six units, 24 core lessons and four closing modules; the contradictory 01–12 statement was removed.
+
+The A2 homepage/index source commit is 38a9bb3061e87bc1418f36d34a431b288842c38e; the C2 status correction and documentation are committed with this update. Source assertions cover A2 link counts (23 on both homepage and index), preservation of lessons 01–20, new links 21–23, progress storage keys and separate closing activities, plus C2's 24 core and four closing routes.
+
+MIR-003–005 remain open because the saved tracker requires authoritative/locality-specific or qualified review for office terminology, transport ticket naming, housing/legal statements and pronunciation notation. No speculative edit is being made. Browser/device and live-page verification are deferred to the single consolidated review requested by the owner. Continue with independently verifiable tracker findings; do not repeat completed audit phases.

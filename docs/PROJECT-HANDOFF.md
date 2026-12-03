@@ -489,3 +489,21 @@ Preliminary source observations: the existing stylesheet already has a warm crea
 ## Incremental repair update — 3 December 2026
 
 The main curriculum repair track has resumed from the saved master tracker; completed audit/planning phases are not being repeated. A1 Lesson 15 (MIR-001) now aligns the weekday's English translation and speech text with the existing Spanish Wednesday sentence. A1 Lesson 22 (MIR-002) now explains both consonant-final `-es` and vowel-final `-s` adjective plurals. Source assertions passed after re-fetching both files. Commits: `e8f749a5a4d86c448b2c1a2dbfedfb049942c12b`, `eb48c69881a22bf0be18ac641206197406d63125`. Pages run `47065669542` was queued at this update; deployment and live verification are still pending. Next: complete this release gate, then continue the remaining Batch 1 findings MIR-003–005. UX remains a separate additional track.
+
+---
+
+## 3 December 2026 — Repair execution update
+
+The owner has asked to finish the saved repair work efficiently without repeating completed audits. The existing master tracker and Phase 6 inventory remain the source of truth.
+
+**Source corrections completed:**
+- MIR-001: A1 Lesson 15 weekday translation and TTS now agree on Wednesday / miércoles.
+- MIR-002: A1 Lesson 22 adjective plural explanation now distinguishes vowel-final -s and consonant-final -es.
+- MIR-006 (partial): A2 homepage and index now agree on 23 core lessons; homepage links 21–23 have been added, and the A2 index now displays core progress from the existing ss-a2-done key. Four closing activities remain separately tracked by ss-a2-end-done.
+- MIR-007: C2 index no longer contains contradictory 01–12 availability wording; its status states the verified six-unit, 24-core, four-closing inventory.
+
+Source checks passed for the corrected counts, routes, progress keys and closing-module separation. Source commits: e8f749a5a4d86c448b2c1a2dbfedfb049942c12b, eb48c69881a22bf0be18ac641206197406d63125, 38a9bb3061e87bc1418f36d34a431b288842c38e. C2 status and this documentation update are being committed together.
+
+**Not changed:** MIR-003–005 remain open pending authoritative/locality-specific or qualified review. No legal or transport terminology has been guessed. Browser/device and live-site checks are being saved for one consolidated review at the owner's request; no claim of final live verification is made here.
+
+**Next:** continue the remaining source-confirmed index/status/navigation findings in the master tracker, preserving all routes, IDs, learner progress and quiz behavior.
