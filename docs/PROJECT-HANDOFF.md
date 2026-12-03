@@ -553,3 +553,7 @@ This does not close the systemic quiz audit. Full 144-lesson option-length/posit
 ### MIR-030 — C2 review feedback
 
 Added answer rationales to all eight C2 review checkpoint questions. Each rationale appears only after the learner selects an answer; correct answers are not disclosed in advance. The 6/8 threshold, question order, answer indices and `ss-c2-end-done` completion key remain unchanged. System-wide clue-dependence analysis is still pending.
+
+### MIR-027 — quiz option position mitigation
+
+Added a shared Fisher–Yates shuffle to the quiz option buttons in `a1/app-shell.js`. It changes display order only and preserves original `data-q` / `data-a` values, so the quiz's answer key and scoring logic remain unchanged. A 12-lesson sample across A1–C2 showed fixed option ordering in A2–C2; A1 already had array randomisation. Sampled non-A1 lessons load the shared shell. Static checks passed. Correct-answer-length bias and the full 144-lesson metrics remain open; real-device interaction QA is deferred to consolidated verification.

@@ -158,6 +158,21 @@
 })();
 
 (() => {
+  // Shuffle displayed answer buttons without changing their original data-a answer keys.
+  // This reduces predictable correct-option positions across every lesson using the shared shell.
+  document.querySelectorAll(".quiz-options").forEach(group => {
+    if (group.dataset.optionOrderShuffled === "true") return;
+    const buttons = Array.from(group.querySelectorAll('button[data-q][data-a]'));
+    for (let i = buttons.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [buttons[i], buttons[j]] = [buttons[j], buttons[i]];
+    }
+    buttons.forEach(button => group.appendChild(button));
+    group.dataset.optionOrderShuffled = "true";
+  });
+})();
+
+(() => {
   const finish = document.getElementById("finishQuiz");
   if (!finish) return;
   finish.addEventListener("click", () => {

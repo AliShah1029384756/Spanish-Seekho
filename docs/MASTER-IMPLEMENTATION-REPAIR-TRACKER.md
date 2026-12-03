@@ -512,3 +512,9 @@ Automated source assertions passed for the intended options, unchanged correct-a
 ### MIR-030 — C2 review explanations (targeted correction)
 
 The C2 review checkpoint contained eight questions but no per-question explanation field or feedback display. Added a concise rationale to each answer and an explanation paragraph that appears only after that question is answered. Feedback does not reveal correct answers before the learner responds. Scoring threshold (6/8), question order, answer indices, completion key `ss-c2-end-done` and module ID `module-25` remain unchanged. Source assertions passed. This addresses the C2 review explanation gap only; programme-wide clue-dependence review remains open.
+
+### MIR-027 — systemic correct-answer position mitigation (3 December 2026)
+
+A 12-lesson sample across A1–C2 found fixed answer-position patterns in A2–C2, with especially concentrated correct positions in the C2 sample (11/16 answers at index 1) and B1 sample (6/8 at index 0). A1 already randomised its option arrays; other sampled level pages did not. Added a shared DOM-level Fisher–Yates shuffle in `a1/app-shell.js` for every rendered `.quiz-options` group. It reorders only the visible option buttons and preserves each button's original `data-q` and `data-a` values, so answer keys, scoring, explanations, question counts and progress tracking are unchanged. Existing A1 array randomisation remains safe; the shared layer shuffles the final displayed order as well.
+
+Static source assertions passed. Sampled A2, B1, B2, C1 and C2 lessons all load the shared shell. This mitigates fixed answer-position cueing at runtime; it does **not** close the separate correct-answer-length bias, distractor quality or complete 144-lesson metric audit. Device/browser interaction testing remains in the consolidated live QA.

@@ -444,3 +444,7 @@ These are targeted repairs only. The full 144-lesson metrics extraction, all rep
 ### Phase 4 — MIR-030 C2 review feedback repair (3 December 2026)
 
 The C2 review checkpoint now includes a concise rationale for each of its eight questions. Rationale text is displayed only after the learner answers that item; it does not reveal answers in advance. The score threshold, answer indices, question order, module completion key and module ID are preserved. This closes the reported C2 review explanation omission at source level, but does not close the wider clue-dependence audit.
+
+### Phase 8 — MIR-027 correct-option position mitigation (3 December 2026)
+
+A targeted 12-lesson sample across all six levels found that A2–C2 quiz options were not shuffled at source/runtime; A1 already randomised its option arrays. Added a shared Fisher–Yates DOM shuffle to the common app shell, reordering only answer buttons while preserving their original question/answer data attributes. Thus scoring, answer keys, explanations, question counts and learner progress remain unchanged. Static assertions passed. This addresses predictable answer position only. Correct-answer-length bias, distractor validity and a complete 144-lesson metric audit remain open; live interaction checks are pending.
