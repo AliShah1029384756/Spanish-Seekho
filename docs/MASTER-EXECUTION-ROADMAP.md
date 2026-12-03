@@ -508,3 +508,7 @@ Established level-based support expectations: A1 key vocabulary/phrases receive 
 ### Phase 9 — MIR-041/MIR-042 repetition map
 
 Mapped the repeated clarification and negotiation phrases to their communicative functions. B1 L06 now varies the repeated clarification prompt while B1 L08 retains it for reformulation. B2 L13 keeps the check-understanding phrase in a more demanding deadline context; B2 L23 uses specific, motive-neutral clarification. B2 L24 now expresses the deadline condition with a nominalised formulation rather than repeating B2 L16's exact `A cambio de ampliar el plazo` structure.
+
+### Phase 9 — MIR-039 A1 support gap refinement
+
+Supplementary Roman Urdu cues added to A1 L08, L10, L11 and L12, covering family/home vocabulary, people/nouns, adjective descriptions and core present-tense forms. The additions are selective and approximate; no full-page transliteration was introduced. Remaining support coverage and mobile/RTL verification remain open.

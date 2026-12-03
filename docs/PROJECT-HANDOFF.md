@@ -617,3 +617,7 @@ Added selective A1 key-phrase cues (L13/L14/L16/L17/L18) and two Roman Urdu pron
 ### MIR-041–042 — repetition map and two refinements
 
 B1 L06's repeated `¿A qué te refieres exactamente?` is now `¿Podrías concretar qué quieres decir?`; B1 L08 keeps the original for paraphrase/check-understanding practice. B2 L13 retains `Si te he entendido bien...` in a more demanding deadline-proposal context, while B2 L23 uses more specific, motive-neutral clarification. B2 L24's near-duplicate `A cambio de ampliar el plazo...` has been varied to a conditional nominalised formulation about weekly progress updates. This preserves useful spiral practice and reduces unnecessary wording duplication.
+
+### MIR-039 — A1 L08/L10–L12 supplementary cues
+
+Added compact Roman Urdu pronunciation blocks to A1 L08, L10, L11 and L12 for phrases and forms that previously lacked support. Existing cues were preserved; verb forms are grouped to avoid repetitive clutter. Full coverage matrix and RTL/mobile review remain pending.

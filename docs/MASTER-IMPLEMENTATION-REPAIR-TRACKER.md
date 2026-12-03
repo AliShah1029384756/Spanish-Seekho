@@ -614,3 +614,7 @@ Reviewed the reported repeated phrases against their actual lesson contexts:
 - `Si te he entendido bien...` is retained as a spiral phrase: B1 L08 checks basic paraphrase, while B2 L13 embeds it in a deadline proposal and requires the learner to restate a concrete position. B2 L23 uses more specific clarification and avoids attributing motives.
 - `A cambio de ampliar el plazo...` in B2 L16 and B2 L24 was too close in wording and function. B2 L24 now uses `La ampliación del plazo quedaría condicionada a la presentación de avances semanales`, adding nominalisation and a decision-condition framing while preserving the negotiation outcome.
 Useful phrase recycling is retained; only the near-verbatim repetition was varied.
+
+### MIR-039 — A1 L08/L10–L12 support gaps narrowed (3 December 2026)
+
+Added supplementary Roman Urdu guides to A1 L08 (family/home vocabulary), L10 (people and everyday nouns), L11 (adjectives and people descriptions) and L12 (core present-tense forms). Existing guides were retained; new cues target examples that previously had no pronunciation aid. These are selective learner approximations, not full transliteration of every phrase. Final A1 matrix and mobile/RTL review remain open.

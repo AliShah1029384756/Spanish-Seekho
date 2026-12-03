@@ -55,3 +55,5 @@ For A2 lessons, provide a compact pronunciation focus for two high-value new phr
 - **C1/C2:** Preserve nuanced explanations and English glosses. Full Roman Urdu phonetic transcription is not the default; add only targeted pronunciation support when it materially improves comprehension.
 
 A support label should describe the actual support offered. Translation, grammar explanation, pronunciation approximation and audio playback are different forms of scaffolding and should not be presented as interchangeable.
+
+A1 L08 and L10–L12 may already contain a few core pronunciation cues; add short supplementary guides only for high-value phrases that otherwise lack support. For verb tables, a compact grouped cue is preferable to repeating the same transliteration on every conjugated form.
