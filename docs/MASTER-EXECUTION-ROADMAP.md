@@ -426,3 +426,9 @@ Automated source assertions passed for all three explanations, existing examples
 B1 L19's need/recommendation dialogue used present subjunctive, including `os reunáis`, before B1 L21's systematic form lesson. Added a labelled preview before the first cited use and cross-referenced B1 L21. B2 L13 now includes affirmative vosotros imperative (`revisad`), negative subjunctive imperative (`no reviséis`) and formal `ustedes` contrast in its Spain team-meeting context. C1 L16's existing regional-variation model was preserved. This partially addresses MIR-019; full A1–C2 mapping is still required.
 
 MIR-017 was not treated as a confirmed bug: B1 L23 uses indicative tense backshift in reported speech, while B1 L10's hypothetical subjunctive now has an explicit formation bridge. Broader CEFR-level judgement remains open for qualified review. Source assertions passed; no routes, IDs, quizzes, thresholds or learner progress keys changed.
+
+### Phase 7 — MIR-018 / MIR-020 partial source mapping (3 December 2026)
+
+B2 L03 now previews the neutral `se` construction in `no se ha podido confirmar` before the dedicated B2 L04 explanation. B2 L04 already teaches passive `ser + participle`, passive/impersonal `se`, agreement and quiz application. Representative C1/C2 samples show functional subjunctive and conditional use; no speculative expansion was made from keyword counts alone.
+
+A targeted grammar map is now recorded in the master tracker. It covers the cited present, imperfect, pluperfect and present-perfect subjunctive sequence, plus passive/impersonal `se`. It is not a complete A1–C2 map; remaining concepts and full C1/C2 function-to-task review remain open.

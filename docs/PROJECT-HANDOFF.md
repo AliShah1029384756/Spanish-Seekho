@@ -535,3 +535,9 @@ Source assertions passed after re-fetch. Quiz arrays, answer keys, IDs, threshol
 B1 L19 had present-subjunctive need/recommendation forms, including `No hace falta que os reunáis`, before the systematic B1 L21 grammar lesson. Added a labelled preview before the first cited use, with a brief `vosotros + os + -áis` explanation and reference to B1 L21. B2 L13 already used `vosotros` in collaborative presentation; it now also shows affirmative `-d` and negative subjunctive imperative forms, alongside the formal `ustedes` contrast. C1 L16's regional-variation content was preserved.
 
 MIR-017 was checked rather than automatically patched: B1 L23 reported-speech backshift examples use indicative forms such as `había cambiado`, not a subjunctive gap. The remaining CEFR placement judgement stays open for qualified review. MIR-019 is only partially addressed; the complete A1–C2 mapping remains open. Source assertions passed and learner data/quiz behavior were preserved.
+
+### MIR-018 / MIR-020 — passive-se bridge and targeted grammar map
+
+B2 L03 used `no se ha podido confirmar` before the dedicated passive/impersonal-se lesson. Added a labelled preview before that example, with a forward reference to B2 L04. B2 L04 already teaches `ser + participle`, passive/impersonal `se`, plural agreement and includes a quiz check. Representative C1/C2 samples show functional subjunctive/conditional use; no broad content expansion was made on keyword counts alone.
+
+The tracker now records a partial prerequisite map for present, imperfect, pluperfect and present-perfect subjunctive, plus passive/impersonal `se`. It is explicitly not a complete A1–C2 map; MIR-020 and full C1/C2 functional coverage remain open. Source assertions passed; all quiz and learner-progress behavior was preserved.
