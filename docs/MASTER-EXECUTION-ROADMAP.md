@@ -410,3 +410,7 @@ Targeted source checks confirmed stale availability/completion copy in A1 Lesson
 ### MIR-009–011 — learner-facing sequence and labels corrected
 
 End-of-level activity badges in A1/A2 indexes now use E1–E4, while internal module IDs 25–28, routes and progress keys are preserved. A2 review now distinguishes 24 approved core outcomes from 23 lesson pages. A2 Lesson 20 has been renamed to “Integrated A2 practice & checkpoint” because Lessons 21–23 follow it. Exposed A2 internal mapping codes were replaced with learner-facing labels. Source checks are recorded in the master tracker; final live verification remains deferred to the consolidated review.
+
+### MIR-013–014 — targeted grammar bridges source-corrected
+
+Targeted A1/A2 first-use bridges have been added for possessive adjectives, demonstratives and the present progressive. Source assertions after re-fetch confirm the explanations appear before the cited first examples and that later A2 usage is linked to the earlier lesson. The negative imperative remains open pending an evidence-based A2 outcome/prerequisite decision. Full occurrence mapping and assessment/regression checks remain part of Phase 7.

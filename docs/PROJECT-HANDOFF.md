@@ -515,3 +515,7 @@ A1 Lesson 19 and A2 Lesson 08 checkpoint notes now state their current available
 ### MIR-009–011 — A2 sequence and learner-facing clarity
 
 A1/A2 indexes now show end-of-level activities as E1–E4, avoiding collision with core lesson numbers while retaining internal module IDs 25–28, routes and separate completion keys. A2 review wording now distinguishes 24 approved outcomes mapped across 23 core lesson pages. A2 Lesson 20 has been renamed “Integrated A2 practice & checkpoint” in the page and indexes so it no longer appears to be the final A2 lesson before Lessons 21–23. Internal planning labels were removed from the targeted A2 lesson headings/sections and replaced with learner-facing labels. No lesson URLs, quiz logic, thresholds or progress keys changed.
+
+### MIR-013–014 — grammar bridges added
+
+A1 Lesson 04 now teaches the possessive forms used later in A1/A2. A1 Lesson 22 introduces the demonstrative forms before the shopping phrase esta camisa, and A2 Lesson 19 clarifies how aquel can stand alone in the comparison example. A2 Lesson 03 now teaches estar + gerundio before its first example; A2 Lesson 07 includes a reminder for Estoy tomando otros medicamentos. The negative imperative has not been added because its A2 placement still requires outcome/prerequisite review. No quiz or learner-progress logic changed.
