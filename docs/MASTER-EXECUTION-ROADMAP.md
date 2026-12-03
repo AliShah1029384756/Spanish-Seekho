@@ -512,3 +512,7 @@ Mapped the repeated clarification and negotiation phrases to their communicative
 ### Phase 9 — MIR-039 A1 support gap refinement
 
 Supplementary Roman Urdu cues added to A1 L08, L10, L11 and L12, covering family/home vocabulary, people/nouns, adjective descriptions and core present-tense forms. The additions are selective and approximate; no full-page transliteration was introduced. Remaining support coverage and mobile/RTL verification remain open.
+
+### Phase 8/9 — MIR-044 C2 review example and MIR-038 audio cleanup
+
+C2 review now includes one concise evidence-calibration model with an English gloss, directly supporting the evidence-audit capstone. The six existing Spanish model sentences each had duplicate identical Listen buttons; these are reduced to one control per sentence. Existing task and progress logic remains intact.

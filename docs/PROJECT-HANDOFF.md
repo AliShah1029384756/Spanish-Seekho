@@ -621,3 +621,7 @@ B1 L06's repeated `¿A qué te refieres exactamente?` is now `¿Podrías concret
 ### MIR-039 — A1 L08/L10–L12 supplementary cues
 
 Added compact Roman Urdu pronunciation blocks to A1 L08, L10, L11 and L12 for phrases and forms that previously lacked support. Existing cues were preserved; verb forms are grouped to avoid repetitive clutter. Full coverage matrix and RTL/mobile review remain pending.
+
+### C2 review model and audio cleanup
+
+The C2 closing review had six Spanish model sentences—one per review section—so no bulk examples were added. Added one short evidence-calibration model with an English gloss for the capstone, and removed duplicated identical Listen buttons from the six existing examples. No checkpoint or progress behavior changed.

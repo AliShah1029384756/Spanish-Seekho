@@ -618,3 +618,7 @@ Useful phrase recycling is retained; only the near-verbatim repetition was varie
 ### MIR-039 — A1 L08/L10–L12 support gaps narrowed (3 December 2026)
 
 Added supplementary Roman Urdu guides to A1 L08 (family/home vocabulary), L10 (people and everyday nouns), L11 (adjectives and people descriptions) and L12 (core present-tense forms). Existing guides were retained; new cues target examples that previously had no pronunciation aid. These are selective learner approximations, not full transliteration of every phrase. Final A1 matrix and mobile/RTL review remain open.
+
+### MIR-044 / MIR-038 — C2 closing review example and audio control (3 December 2026)
+
+C2 review already contained six Spanish model sentences across its six skill-review sections, so a large example dump was not justified. Added one concise evidence-calibration model directly relevant to the capstone, with English gloss and a single Listen control. Removed duplicated identical TTS buttons from the six existing Spanish model sentences (one control per model). The capstone prompt, checkpoint and progress flow are unchanged.
