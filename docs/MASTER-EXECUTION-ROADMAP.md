@@ -440,3 +440,7 @@ A small orthographic refinement was added to B1 L10: the imperfect-subjunctive n
 Source-confirmed malformed/temporally contradictory distractors in B1 L04 Q4/Q6 and B2 L01 Q3/Q5/Q7 were replaced with grammatical alternatives, and prompts now state the intended temporal/grammatical distinction more clearly. A2 L10 Q8 was narrowed to the single-word auxiliary form of `haber` with `nosotros`; `hemos de` was removed as a potentially distracting phrase. Correct-answer indices, question counts and quiz runtime were preserved by source assertions.
 
 These are targeted repairs only. The full 144-lesson metrics extraction, all reported alternate-answer checks, clue-dependence analysis, C2 review explanations, Spanish-primary item mix, productive rubrics and listening/production exemplars remain outstanding.
+
+### Phase 4 — MIR-030 C2 review feedback repair (3 December 2026)
+
+The C2 review checkpoint now includes a concise rationale for each of its eight questions. Rationale text is displayed only after the learner answers that item; it does not reveal answers in advance. The score threshold, answer indices, question order, module completion key and module ID are preserved. This closes the reported C2 review explanation omission at source level, but does not close the wider clue-dependence audit.

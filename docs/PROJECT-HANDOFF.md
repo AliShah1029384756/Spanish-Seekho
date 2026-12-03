@@ -549,3 +549,7 @@ The tracker now records a partial prerequisite map for present, imperfect, plupe
 B1 L04 Q4/Q6 and B2 L01 Q3/Q5/Q7 had distractors that were temporally contradictory or visibly malformed. They now use grammatical alternatives that distinguish the intended tense/aspect in context. A2 L10 Q8 now asks explicitly for the single-word auxiliary form of `haber` with `nosotros`, avoiding the distracting `hemos de` phrase. Source assertions passed; correct-answer indices, question counts and quiz runtime were preserved.
 
 This does not close the systemic quiz audit. Full 144-lesson option-length/position metrics (MIR-027), all reported valid-answer cases (MIR-029), clue-dependence/C2 explanations (MIR-030), Spanish-primary assessment (MIR-031), productive rubrics (MIR-032), A1 productive balance (MIR-033) and listening/production evidence (MIR-047) remain open.
+
+### MIR-030 — C2 review feedback
+
+Added answer rationales to all eight C2 review checkpoint questions. Each rationale appears only after the learner selects an answer; correct answers are not disclosed in advance. The 6/8 threshold, question order, answer indices and `ss-c2-end-done` completion key remain unchanged. System-wide clue-dependence analysis is still pending.

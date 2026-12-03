@@ -508,3 +508,7 @@ Source-confirmed sample distractor defects were corrected without changing quest
 - **A2 L10 Q8:** clarified that the target is the single-word auxiliary form and replaced the potentially confusing phrase `hemos de` with the third-person plural `han`.
 
 Automated source assertions passed for the intended options, unchanged correct-answer indices, existing question counts and quiz runtime markers. This is a targeted sample repair, not a full 144-lesson quiz-bank metric audit. MIR-027 (full answer-length/position statistics), MIR-029 (all reported valid alternatives), MIR-030 (systemic clue-dependence and C2 review explanations), MIR-031–033 and MIR-047 remain open. No claim of comprehensive quiz QA is made.
+
+### MIR-030 — C2 review explanations (targeted correction)
+
+The C2 review checkpoint contained eight questions but no per-question explanation field or feedback display. Added a concise rationale to each answer and an explanation paragraph that appears only after that question is answered. Feedback does not reveal correct answers before the learner responds. Scoring threshold (6/8), question order, answer indices, completion key `ss-c2-end-done` and module ID `module-25` remain unchanged. Source assertions passed. This addresses the C2 review explanation gap only; programme-wide clue-dependence review remains open.
