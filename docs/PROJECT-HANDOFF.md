@@ -529,3 +529,9 @@ A targeted source map found three actual teach-before-assess gaps and one report
 - B2 L06's present subjunctive and L07's imperfect subjunctive are not prerequisite gaps: B1 L21 teaches present subjunctive; B1 L10 now explicitly teaches imperfect-subjunctive formation.
 
 Source assertions passed after re-fetch. Quiz arrays, answer keys, IDs, thresholds, lesson routes and local progress keys were preserved. Full grammar occurrence mapping and qualified language review remain pending.
+
+### MIR-017–019 — additional cross-level progression work
+
+B1 L19 had present-subjunctive need/recommendation forms, including `No hace falta que os reunáis`, before the systematic B1 L21 grammar lesson. Added a labelled preview before the first cited use, with a brief `vosotros + os + -áis` explanation and reference to B1 L21. B2 L13 already used `vosotros` in collaborative presentation; it now also shows affirmative `-d` and negative subjunctive imperative forms, alongside the formal `ustedes` contrast. C1 L16's regional-variation content was preserved.
+
+MIR-017 was checked rather than automatically patched: B1 L23 reported-speech backshift examples use indicative forms such as `había cambiado`, not a subjunctive gap. The remaining CEFR placement judgement stays open for qualified review. MIR-019 is only partially addressed; the complete A1–C2 mapping remains open. Source assertions passed and learner data/quiz behavior were preserved.
