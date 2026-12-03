@@ -568,3 +568,11 @@ Reworked four C1 L01 and six C2 L01 items where correct answers were noticeably 
 ### MIR-022 / MIR-034–037 — pronunciation policy and first A1 corrections (3 December 2026)
 
 Created `docs/PRONUNCIATION-NOTATION-POLICY.md` as the source of truth for /θ/, b/v, j/ge/gi, ll/y and stress notation, grounded in RAE/ASALE guidance. The first A1 corrections align the j example in L02, the j in `hijo` in L04, /θ/ Urdu approximations in L05, and ll-to-y forms in L21/L22. Remaining A1/A2 pronunciation rows are not yet declared complete; the next batch will apply the policy to the rest of the saved MIR-034–037 locations.
+
+### MIR-034–036 — A2 pronunciation notation corrections (3 December 2026)
+
+Applied the documented pronunciation policy to selected A2 L01–L06 examples:
+- /θ/: corrected Urdu-script approximations in `hice`, `centro`, `oficina`, `experiencia`, `atención`, `parece`, `ciudades`, `cine`, `apetece` and `cenar` to use the labelled `تھ` approximation rather than unqualified `ث`.
+- j/ge/gi /x/: aligned `jugábamos`, `trabajaban` and `alojamiento` with the `kh/خ` convention; corrected the unstressed `kha` in `a-lo-kha-MYEN-to`.
+- b/v: aligned Urdu-script `voy/vamos/vas/va/invitación` examples to `ب`, matching the shared Spanish /b/ phoneme rather than suggesting /w/.
+All lesson Spanish text, TTS strings, quiz questions/keys, counts and progress logic are unchanged. This batch covers selected A2 examples only; the complete A1/A2 support matrix remains open.

@@ -480,3 +480,7 @@ Selected C1 L01 and C2 L01 questions were rewritten with Spanish-primary stems a
 ### Phase 9 — MIR-034–037 notation policy and first A1 corrections (3 December 2026)
 
 Established a single documented pronunciation notation policy, based on RAE/ASALE sources, for Castilian /θ/, shared b/v /b/, j/ge/gi /x/, yeísmo and stress marking. Applied the first A1 corrections to L02, L04, L05, L21 and L22. This is the first targeted batch only; the remaining listed A1/A2 examples and live learner readability review remain open.
+
+### Phase 9 — MIR-034–036 selected A2 pronunciation fixes (3 December 2026)
+
+Applied the shared policy to A2 L01–L06: /θ/ Urdu approximations, j/ge/gi kh/خ, b/v /b/→ب, and the `alojamiento` stress marker. Source assertions passed and quiz/progress behavior was not changed. The A1/A2 pronunciation matrix is still incomplete; continue with remaining listed rows and check the whole support coverage before closure.

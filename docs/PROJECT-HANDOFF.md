@@ -589,3 +589,7 @@ Refined selected C1 L01 and C2 L01 questions to reduce answer-length cueing and 
 ### Pronunciation policy established — first A1 fixes
 
 Added `docs/PRONUNCIATION-NOTATION-POLICY.md` with a Spain-oriented, regionally qualified convention for /θ/, b/v, j/ge/gi, ll/y and stress marking. It cites RAE/ASALE guidance. Initial corrections: A1 L02 j Urdu/Roman guide, A1 L04 `hijo`, A1 L05 selected /θ/ Urdu approximations, and A1 L21/L22 ll forms now use y rather than ly. A1/A2-wide pronunciation coverage remains open.
+
+### A2 pronunciation batch — selected rows corrected
+
+Applied the notation policy to A2 L01–L06 samples: Urdu /θ/ approximations now use labelled `تھ`; j/ge/gi examples use `kh/خ` consistently, including the corrected stress marking in `alojamiento`; and Spanish b/v examples use `ب` rather than Urdu `و`. Spanish content, audio strings, quizzes and learner progress are preserved. Remaining A1/A2 rows still need the full coverage pass.
