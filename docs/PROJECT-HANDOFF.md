@@ -507,3 +507,7 @@ Source checks passed for the corrected counts, routes, progress keys and closing
 **Not changed:** MIR-003–005 remain open pending authoritative/locality-specific or qualified review. No legal or transport terminology has been guessed. Browser/device and live-site checks are being saved for one consolidated review at the owner's request; no claim of final live verification is made here.
 
 **Next:** continue the remaining source-confirmed index/status/navigation findings in the master tracker, preserving all routes, IDs, learner progress and quiz behavior.
+
+### MIR-008 — source correction
+
+A1 Lesson 19 and A2 Lesson 08 checkpoint notes now state their current available core/closing inventory instead of stale partial counts. B1 Lesson 01 completion copy no longer says all remaining lessons will be added; it points learners to the existing course index. Only the three stale sentences changed; quiz and progress logic were preserved. Live verification remains part of the consolidated end review.

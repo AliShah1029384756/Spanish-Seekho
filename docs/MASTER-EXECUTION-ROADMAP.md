@@ -402,3 +402,7 @@ The owner has asked for efficient implementation from the saved findings without
 The A2 homepage/index source commit is 38a9bb3061e87bc1418f36d34a431b288842c38e; the C2 status correction and documentation are committed with this update. Source assertions cover A2 link counts (23 on both homepage and index), preservation of lessons 01–20, new links 21–23, progress storage keys and separate closing activities, plus C2's 24 core and four closing routes.
 
 MIR-003–005 remain open because the saved tracker requires authoritative/locality-specific or qualified review for office terminology, transport ticket naming, housing/legal statements and pronunciation notation. No speculative edit is being made. Browser/device and live-page verification are deferred to the single consolidated review requested by the owner. Continue with independently verifiable tracker findings; do not repeat completed audit phases.
+
+### MIR-008 — stale completion copy corrected
+
+Targeted source checks confirmed stale availability/completion copy in A1 Lesson 19, A2 Lesson 08 and B1 Lesson 01. These three learner-facing sentences were corrected against the current repository inventory. No lesson URLs, quiz keys, thresholds or progress storage were changed. Source verification is recorded in the master tracker and handoff; final live verification remains deferred to the consolidated review.
