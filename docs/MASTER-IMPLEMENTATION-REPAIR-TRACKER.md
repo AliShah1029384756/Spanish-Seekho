@@ -598,3 +598,11 @@ Added compact Roman Urdu pronunciation-focus blocks to A1 L13, L14, L16, L17 and
 ### MIR-039 — A2 L13–L23 selective pronunciation support (3 December 2026)
 
 A2 L13–L23 previously had no Roman Urdu or Urdu-script pronunciation guides in their phrase blocks (0 of 11 lessons had any). Added two concise Roman Urdu pronunciation cues per lesson for high-value new phrases, 22 cues total. The notes are explicitly approximate and point learners to the Listen controls for full phrase playback. This avoids transcribing every phrase and keeps advanced examples readable. A full A1/A2 coverage matrix and mobile/RTL review remain open.
+
+### MIR-039–040 — level-based language-support decision (3 December 2026)
+
+Coverage findings and changes:
+- A1 L13, L14, L16, L17 and L18 received three key-phrase Roman Urdu cues each; L15 already had weekday/date guides. A1 L08/L10–12 remain mixed and require the final matrix.
+- A2 L13–L23 had zero phrase-level Roman Urdu/Urdu pronunciation guides. Added two key-phrase Roman Urdu cues per lesson (22 total); no full-page transliteration was added.
+- Source samples show English glosses on all phrase blocks in B1 L01–06, B2 L07–08 and L13–24, and C1/C2 L01/L24 samples. Thus the reported absence of B1/B2/C1/C2 phrase translations is not confirmed in those samples. Roman Urdu phonetic transcription is not a required default at these levels; the support standard now prioritises glosses and clear grammar explanations, with selective pronunciation cues only where useful.
+- The complete support matrix, paragraph-level Roman Urdu quality review, header accuracy and mobile/RTL review remain open. Do not bulk-add phonetic text where it would clutter advanced lessons.

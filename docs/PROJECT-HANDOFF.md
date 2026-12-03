@@ -609,3 +609,7 @@ Added concise Roman Urdu pronunciation guides for three key phrases each in A1 L
 ### MIR-039 — A2 key-phrase support restored
 
 A2 L13–L23 now each include two concise Roman Urdu pronunciation cues for key new phrases (22 total). These are approximate guides, not IPA or exact phonetic transcriptions; Listen remains the main full-phrase model. This restores a predictable minimum without adding transliteration to every example. Final support coverage and mobile/RTL checks remain pending.
+
+### MIR-039–040 — language support coverage update
+
+Added selective A1 key-phrase cues (L13/L14/L16/L17/L18) and two Roman Urdu pronunciation cues in each A2 L13–L23 lesson. A1 L08/L10–12 remain mixed and need the final coverage matrix. Sampled B1 L01–06, B2 L07–08/L13–24 and C1/C2 L01/L24 pages all provide English glosses for their phrase blocks; missing phrase translations were not confirmed in those samples. The support standard now distinguishes translation, Roman Urdu grammar explanation, phonetic approximation and TTS. Paragraph-level review and mobile/RTL QA remain open.

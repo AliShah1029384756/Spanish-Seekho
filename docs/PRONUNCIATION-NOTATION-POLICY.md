@@ -46,3 +46,12 @@ For A1 sentence-heavy lessons, add a compact pronunciation focus for a few high-
 ## 6. A2 phrase-support standard
 
 For A2 lessons, provide a compact pronunciation focus for two high-value new phrases in each lesson where the page otherwise has no learner-facing pronunciation cues. Do not transliterate every phrase or every repeated grammatical form; use the existing Listen controls for the rest. Keep the cues approximate, follow the /θ/, b/v, j/ge/gi and ll/y conventions above, and avoid adding Urdu-script spellings where they would create false phonetic certainty.
+
+## 7. Language-support standard by level
+
+- **A1:** Give Roman Urdu cues for core vocabulary and selected high-value phrases. Use Urdu-script approximations selectively for sounds that need extra help, with limitations clearly labelled. Do not transcribe every repeated sentence.
+- **A2:** Give a compact pronunciation focus for two high-value new phrases per lesson where no guides exist. Keep the Listen controls as the full-phrase model; avoid forcing Urdu-script spellings where they could misrepresent the sound.
+- **B1/B2:** Prioritise accurate English glosses for example phrases and clear Roman Urdu explanations of grammar. Add phonetic cues only for a genuinely difficult or contrastive sound; do not add Roman Urdu transliteration to every example.
+- **C1/C2:** Preserve nuanced explanations and English glosses. Full Roman Urdu phonetic transcription is not the default; add only targeted pronunciation support when it materially improves comprehension.
+
+A support label should describe the actual support offered. Translation, grammar explanation, pronunciation approximation and audio playback are different forms of scaffolding and should not be presented as interchangeable.
