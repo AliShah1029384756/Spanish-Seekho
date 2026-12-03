@@ -538,3 +538,7 @@ Added short, low-load production activities alongside the existing recognition q
 - A1 L20: describe the weather with two expressions and respond in a short exchange.
 
 Each activity includes sentence frames and a three-point self-check. The MCQ banks, answer keys, scoring thresholds and completion/progress logic are untouched. These additions improve productive practice in the sampled A1 units; they do not claim to convert the MCQ quiz itself into a productive-skills test. Broader A1 coverage remains to be checked against the saved lesson outcomes.
+
+### MIR-047 — A1/A2 listening transcript gating (3 December 2026)
+
+A source check found that the A1 and A2 integrated assessment modules displayed the Spanish listening message in the page before the learner answered, even though a separate hidden transcript control existed. This exposed the listening text and weakened the comprehension check. Removed the always-visible duplicate text; the transcript is now hidden initially and revealed only through the explicit control (or automatically if device speech synthesis is unavailable). Added `aria-controls` / `aria-expanded` state and a Show/Hide label that stays in sync. The TTS message strings, listening questions, answer keys and feedback remain unchanged. B1/B2 modules already hide the transcript. This improves the A1/A2 task conditions but does not turn browser TTS into professionally recorded native audio.

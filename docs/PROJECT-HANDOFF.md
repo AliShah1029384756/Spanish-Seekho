@@ -565,3 +565,7 @@ Added formative self-assessment rubrics to the existing A2 L23, B1 L24, B2 L24, 
 ### MIR-033 — A1 production support
 
 Added three scaffolded A1 practice activities alongside existing recognition quizzes: self-introduction (L01), café order/bill role-play (L06), and weather exchange (L20). Each has sentence frames and a simple learner self-check. Existing quiz questions, keys, thresholds and progress mechanics were not changed. This is a targeted A1 sample improvement, not a full productive-task coverage audit.
+
+### MIR-047 — A1/A2 listening task correction
+
+The A1 and A2 assessment pages previously displayed the listening text before the learner attempted the comprehension questions. Removed the visible duplicate transcript and made the explicit Show transcript control reveal it only on request. The control now updates its accessible expanded state and Show/Hide label; if device TTS is unavailable, the fallback reveals the transcript and updates the control. Listening prompts, questions, answer keys, reading tasks and learner data are unchanged. B1/B2 source samples already keep transcripts hidden. This is still device-generated TTS, not professionally recorded audio.

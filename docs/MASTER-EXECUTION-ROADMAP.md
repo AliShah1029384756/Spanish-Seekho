@@ -456,3 +456,7 @@ Added level-appropriate formative self-assessment criteria to A2 L23 and B1–C2
 ### Phase 8 — MIR-033 targeted A1 production tasks (3 December 2026)
 
 A1 L01, L06 and L20 now include short, level-appropriate production tasks with sentence frames and simple self-check criteria: introduce yourself, order at a café, and describe the weather. These sit alongside the existing MCQ quizzes; quiz banks and completion logic are unchanged. This is a targeted improvement, not closure of the full A1 productive-skills coverage review.
+
+### Phase 8 — MIR-047 A1/A2 listening visibility fix (3 December 2026)
+
+A1 and A2 integrated assessment modules now hide the listening message until the learner explicitly reveals the transcript. The Show/Hide control has accessible state and a matching label; the no-TTS fallback reveals the transcript correctly. Listening content, questions, answer keys and scoring remain unchanged. This corrects transcript exposure, but device-dependent browser TTS is not represented as native recorded audio.
