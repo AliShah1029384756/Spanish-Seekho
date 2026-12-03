@@ -504,3 +504,7 @@ Added two concise Roman Urdu pronunciation cues to each A2 L13–L23 lesson (22 
 ### Phase 9 — MIR-039/MIR-040 language-support standard
 
 Established level-based support expectations: A1 key vocabulary/phrases receive selective Roman Urdu and Urdu-script approximations; A2 receives two key Roman Urdu pronunciation cues per lesson where previously absent; B1/B2 prioritise English phrase glosses and Roman Urdu grammar explanation; C1/C2 preserve nuance and use phonetic transcription only selectively. Sampled B1/B2/C1/C2 phrase blocks all contained English glosses, so no bulk translation rewrite was justified. Remaining A1 support gaps, paragraph-level quality and mobile/RTL checks remain open.
+
+### Phase 9 — MIR-041/MIR-042 repetition map
+
+Mapped the repeated clarification and negotiation phrases to their communicative functions. B1 L06 now varies the repeated clarification prompt while B1 L08 retains it for reformulation. B2 L13 keeps the check-understanding phrase in a more demanding deadline context; B2 L23 uses specific, motive-neutral clarification. B2 L24 now expresses the deadline condition with a nominalised formulation rather than repeating B2 L16's exact `A cambio de ampliar el plazo` structure.

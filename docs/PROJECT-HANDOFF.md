@@ -613,3 +613,7 @@ A2 L13–L23 now each include two concise Roman Urdu pronunciation cues for key 
 ### MIR-039–040 — language support coverage update
 
 Added selective A1 key-phrase cues (L13/L14/L16/L17/L18) and two Roman Urdu pronunciation cues in each A2 L13–L23 lesson. A1 L08/L10–12 remain mixed and need the final coverage matrix. Sampled B1 L01–06, B2 L07–08/L13–24 and C1/C2 L01/L24 pages all provide English glosses for their phrase blocks; missing phrase translations were not confirmed in those samples. The support standard now distinguishes translation, Roman Urdu grammar explanation, phonetic approximation and TTS. Paragraph-level review and mobile/RTL QA remain open.
+
+### MIR-041–042 — repetition map and two refinements
+
+B1 L06's repeated `¿A qué te refieres exactamente?` is now `¿Podrías concretar qué quieres decir?`; B1 L08 keeps the original for paraphrase/check-understanding practice. B2 L13 retains `Si te he entendido bien...` in a more demanding deadline-proposal context, while B2 L23 uses more specific, motive-neutral clarification. B2 L24's near-duplicate `A cambio de ampliar el plazo...` has been varied to a conditional nominalised formulation about weekly progress updates. This preserves useful spiral practice and reduces unnecessary wording duplication.

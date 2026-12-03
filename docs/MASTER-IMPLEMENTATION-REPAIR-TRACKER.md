@@ -606,3 +606,11 @@ Coverage findings and changes:
 - A2 L13–L23 had zero phrase-level Roman Urdu/Urdu pronunciation guides. Added two key-phrase Roman Urdu cues per lesson (22 total); no full-page transliteration was added.
 - Source samples show English glosses on all phrase blocks in B1 L01–06, B2 L07–08 and L13–24, and C1/C2 L01/L24 samples. Thus the reported absence of B1/B2/C1/C2 phrase translations is not confirmed in those samples. Roman Urdu phonetic transcription is not a required default at these levels; the support standard now prioritises glosses and clear grammar explanations, with selective pronunciation cues only where useful.
 - The complete support matrix, paragraph-level Roman Urdu quality review, header accuracy and mobile/RTL review remain open. Do not bulk-add phonetic text where it would clutter advanced lessons.
+
+### MIR-041–042 — targeted repetition and communicative progression (3 December 2026)
+
+Reviewed the reported repeated phrases against their actual lesson contexts:
+- `¿A qué te refieres exactamente?` appeared in B1 L06 and B1 L08. B1 L08 retains it as a core comprehension/reformulation prompt; B1 L06 now uses `¿Podrías concretar qué quieres decir?`, preserving the clarification function while varying register and wording.
+- `Si te he entendido bien...` is retained as a spiral phrase: B1 L08 checks basic paraphrase, while B2 L13 embeds it in a deadline proposal and requires the learner to restate a concrete position. B2 L23 uses more specific clarification and avoids attributing motives.
+- `A cambio de ampliar el plazo...` in B2 L16 and B2 L24 was too close in wording and function. B2 L24 now uses `La ampliación del plazo quedaría condicionada a la presentación de avances semanales`, adding nominalisation and a decision-condition framing while preserving the negotiation outcome.
+Useful phrase recycling is retained; only the near-verbatim repetition was varied.
