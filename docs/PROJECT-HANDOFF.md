@@ -519,3 +519,13 @@ A1/A2 indexes now show end-of-level activities as E1–E4, avoiding collision wi
 ### MIR-013–014 — grammar bridges added
 
 A1 Lesson 04 now teaches the possessive forms used later in A1/A2. A1 Lesson 22 introduces the demonstrative forms before the shopping phrase esta camisa, and A2 Lesson 19 clarifies how aquel can stand alone in the comparison example. A2 Lesson 03 now teaches estar + gerundio before its first example; A2 Lesson 07 includes a reminder for Estoy tomando otros medicamentos. The negative imperative has not been added because its A2 placement still requires outcome/prerequisite review. No quiz or learner-progress logic changed.
+
+### MIR-015–016 — grammar prerequisite repairs
+
+A targeted source map found three actual teach-before-assess gaps and one reported false positive:
+- B1 L10 taught the hypothetical imperfect-subjunctive pattern and assessed/required it, but deferred its formation. Added the `-ron → -ra` formation rule with `vivieron → viviera` and `tuvieron → tuviera`.
+- B2 L10 used pluperfect subjunctive examples before explaining `hubiera + participle). Added the form and its function; B2 L11 remains the fuller conditional lesson.
+- B2 L15 assessed present perfect subjunctive `hayan influido` without a formation note. Added the `haya + participle` pattern and distinguished it from existential `haya`. B2 L23 later reuses this form.
+- B2 L06's present subjunctive and L07's imperfect subjunctive are not prerequisite gaps: B1 L21 teaches present subjunctive; B1 L10 now explicitly teaches imperfect-subjunctive formation.
+
+Source assertions passed after re-fetch. Quiz arrays, answer keys, IDs, thresholds, lesson routes and local progress keys were preserved. Full grammar occurrence mapping and qualified language review remain pending.

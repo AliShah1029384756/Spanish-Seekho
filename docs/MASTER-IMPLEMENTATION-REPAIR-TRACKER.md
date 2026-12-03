@@ -473,3 +473,13 @@ The owner authorised implementation from the saved tracker and asked that comple
 - **MIR-014:** A2 Lesson 03 now teaches present-tense estar + gerundio, regular -ando/-iendo formation and the estar forms before ¿Qué estás estudiando? A2 Lesson 07 includes a reminder at Estoy tomando otros medicamentos. Source re-fetch checks passed.
 - The reported negative imperative gap (no hables) has not been patched: its placement depends on the approved A2 outcomes and prerequisite sequence. It remains open pending that curriculum decision.
 - No quiz arrays, answer keys, thresholds, lesson IDs, URLs or localStorage progress keys were changed. Full occurrence mapping and learner/browser review remain outstanding.
+
+### MIR-015–016 — targeted prerequisite map and repairs
+
+Source mapping of the reported occurrences confirms:
+- **Imperfect subjunctive:** B1 L10 introduces the `si + imperfect subjunctive + conditional` pattern and contains a quiz and productive prompt, but previously deferred formation. It now explains the `ellos/ellas preterite -ron + -ra` formation with `vivieron → viviera` and `tuvieron → tuviera`. This supports later B1 L20 (`enviara`) and B2 L02 (`llegara`), B2 L07 (`ampliara`) and B2 L14 (`enviara`).
+- **Pluperfect subjunctive:** B2 L10 previously named `hubiera conocido` / `hubiera recibido` before explaining its formation. It now teaches the imperfect-subjunctive forms of `haber` plus a past participle and distinguishes the function; B2 L11 remains the fuller conditional practice lesson.
+- **Present perfect subjunctive:** B2 L15 previously assessed `hayan influido` without teaching the compound form. It now explains `haya... + participle`, meaning/use, and distinguishes it from existential `haya` as in `haya retrasos`. B2 L23 later reuses the same form in emotional-response and clarification contexts.
+- **Present subjunctive:** B1 L21 explicitly teaches regular endings and common irregular forms before B1 L24 and B2 L06/L09/L12 uses. The B2 L06 `vaya a funcionar` report is therefore not a missing prerequisite once the cross-level map is considered.
+
+MIR-016's cited B2 L06/L07 examples are not ahead of all formal teaching: their present-subjunctive and imperfect-subjunctive prerequisites are taught earlier in B1 L21 and the corrected B1 L10 respectively. No lesson order or route was changed. Source checks re-fetched all three changed pages; quiz arrays, answer keys, IDs, thresholds and progress keys remain intact. Full programme-wide grammar occurrence mapping remains open for the later Phase 7 review.

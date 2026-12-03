@@ -414,3 +414,9 @@ End-of-level activity badges in A1/A2 indexes now use E1–E4, while internal mo
 ### MIR-013–014 — targeted grammar bridges source-corrected
 
 Targeted A1/A2 first-use bridges have been added for possessive adjectives, demonstratives and the present progressive. Source assertions after re-fetch confirm the explanations appear before the cited first examples and that later A2 usage is linked to the earlier lesson. The negative imperative remains open pending an evidence-based A2 outcome/prerequisite decision. Full occurrence mapping and assessment/regression checks remain part of Phase 7.
+
+### Phase 7 — MIR-015–016 targeted prerequisite corrections (3 December 2026)
+
+The reported B1/B2 subjunctive gaps were checked against the actual cited pages rather than treating every occurrence as an error. B1 L10 now explains imperfect-subjunctive formation before its quiz and productive task. B2 L10 now explains pluperfect subjunctive formation before its examples/quiz. B2 L15 now teaches present perfect subjunctive formation before the `hayan influido` assessment item and clarifies the separate existential use of `haya`. The cited B2 L06 present-subjunctive use is already supported by B1 L21; B2 L07's imperfect-subjunctive use is supported by corrected B1 L10. Thus no lesson renumbering or route changes were needed.
+
+Automated source assertions passed for all three explanations, existing examples and quiz markers. Quiz arrays, answer keys, completion thresholds, progress keys, lesson IDs and URLs were preserved. The full programme-wide grammar map and expert review remain open; this is a targeted correction, not closure of all Phase 7 work.
