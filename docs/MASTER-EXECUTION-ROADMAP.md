@@ -464,3 +464,7 @@ A1 and A2 integrated assessment modules now hide the listening message until the
 ### Phase 8 — MIR-031 targeted Spanish-primary quiz stems (3 December 2026)
 
 Converted English meta-question stems to Spanish in B2 L01, C1 L01 and C2 L01 (22 stems total). This improves authentic advanced-language assessment while preserving all options, correct-answer indices, explanations and quiz logic. A complete language-distribution audit across B2–C2 remains open.
+
+### Phase 8 — MIR-029 targeted ambiguity corrections (3 December 2026)
+
+Four source-confirmed quiz issues were corrected through tighter context/stems and explanations: A1 L18 Q4 neutral adverb placement; A2 L08 Q3 imperfecto for repeated routine; A2 L19 Q8 formal-request register with a valid informal alternative retained; and A2 Review Q4 lifetime experience with `alguna vez`. All answer indices and question counts were preserved. A1 L08/L15 first-of-month variants remain open for expert review rather than forcing a questionable one-answer rule.

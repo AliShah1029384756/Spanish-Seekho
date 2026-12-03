@@ -546,3 +546,13 @@ A source check found that the A1 and A2 integrated assessment modules displayed 
 ### MIR-031 — advanced quiz stem language (targeted sample; 3 December 2026)
 
 Converted 22 English meta-question stems to Spanish-primary prompts in B2 L01, C1 L01 and C2 L01. The answer options, correct-answer indices, explanations, question counts and quiz rendering/scoring code were not changed. English support remains elsewhere in the course; this is a targeted sample improvement, not a full B2–C2 item-language classification. The remaining advanced quiz banks still need a measured Spanish/English/contextual-task distribution review.
+
+### MIR-029 — targeted ambiguity/context repairs (3 December 2026)
+
+Source-verified changes:
+- A1 L18 Q4 now asks specifically for the neutral position of the frequency adverb before the verb, so it no longer labels a broader word-order alternative as simply unnatural.
+- A2 L08 Q3 explicitly tests the imperfecto form for a repeated past habit; the alternatives are now the three conjugated forms, with the stem identifying the target.
+- A2 L19 Q8 now specifies a formal request to a stranger. The informal `¿Puedes ayudarme?` is retained as a valid Spanish alternative but is no longer framed as the only form; the third distractor is now grammatical but expresses obligation rather than a request.
+- A2 Review Q4 now asks about whether someone has *ever* visited Granada, matching `alguna vez` rather than incorrectly calling it a specifically recent experience.
+
+The answer keys and question counts remain unchanged. A1 L08 Q6 and A1 L15 Q4 still need qualified review of `el primero de...` versus `el uno de...`; no valid alternate was silently marked wrong. The B1 L17/L24 reported examples were checked and no source-confirmed defect was established.

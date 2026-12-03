@@ -573,3 +573,7 @@ The A1 and A2 assessment pages previously displayed the listening text before th
 ### MIR-031 — Spanish-primary advanced quiz prompts
 
 Rephrased 22 English meta-question stems in B2 L01, C1 L01 and C2 L01 into natural Spanish questions. Options, answer keys, explanations, item counts and scoring logic were preserved. This is a targeted sample, not closure of the full B2–C2 quiz-language review.
+
+### MIR-029 — four targeted quiz wording repairs
+
+Clarified A1 L18 Q4's exact word-order objective; A2 L08 Q3's imperfecto/repeated-habit context; A2 L19 Q8's formal-request register while retaining the informal alternative as grammatical; and A2 Review Q4's lifetime-experience meaning of `alguna vez`. Correct-answer indices, question counts, scoring and progress IDs are unchanged. The two A1 first-of-month questions remain open for qualified review because `el uno de...` may be a valid alternate in some contexts; no unsupported single-answer correction was made.
