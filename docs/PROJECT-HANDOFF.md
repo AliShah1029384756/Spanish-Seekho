@@ -569,3 +569,7 @@ Added three scaffolded A1 practice activities alongside existing recognition qui
 ### MIR-047 — A1/A2 listening task correction
 
 The A1 and A2 assessment pages previously displayed the listening text before the learner attempted the comprehension questions. Removed the visible duplicate transcript and made the explicit Show transcript control reveal it only on request. The control now updates its accessible expanded state and Show/Hide label; if device TTS is unavailable, the fallback reveals the transcript and updates the control. Listening prompts, questions, answer keys, reading tasks and learner data are unchanged. B1/B2 source samples already keep transcripts hidden. This is still device-generated TTS, not professionally recorded audio.
+
+### MIR-031 — Spanish-primary advanced quiz prompts
+
+Rephrased 22 English meta-question stems in B2 L01, C1 L01 and C2 L01 into natural Spanish questions. Options, answer keys, explanations, item counts and scoring logic were preserved. This is a targeted sample, not closure of the full B2–C2 quiz-language review.

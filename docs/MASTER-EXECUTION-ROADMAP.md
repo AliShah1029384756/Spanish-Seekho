@@ -460,3 +460,7 @@ A1 L01, L06 and L20 now include short, level-appropriate production tasks with s
 ### Phase 8 — MIR-047 A1/A2 listening visibility fix (3 December 2026)
 
 A1 and A2 integrated assessment modules now hide the listening message until the learner explicitly reveals the transcript. The Show/Hide control has accessible state and a matching label; the no-TTS fallback reveals the transcript correctly. Listening content, questions, answer keys and scoring remain unchanged. This corrects transcript exposure, but device-dependent browser TTS is not represented as native recorded audio.
+
+### Phase 8 — MIR-031 targeted Spanish-primary quiz stems (3 December 2026)
+
+Converted English meta-question stems to Spanish in B2 L01, C1 L01 and C2 L01 (22 stems total). This improves authentic advanced-language assessment while preserving all options, correct-answer indices, explanations and quiz logic. A complete language-distribution audit across B2–C2 remains open.

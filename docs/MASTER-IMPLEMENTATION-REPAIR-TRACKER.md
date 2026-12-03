@@ -542,3 +542,7 @@ Each activity includes sentence frames and a three-point self-check. The MCQ ban
 ### MIR-047 — A1/A2 listening transcript gating (3 December 2026)
 
 A source check found that the A1 and A2 integrated assessment modules displayed the Spanish listening message in the page before the learner answered, even though a separate hidden transcript control existed. This exposed the listening text and weakened the comprehension check. Removed the always-visible duplicate text; the transcript is now hidden initially and revealed only through the explicit control (or automatically if device speech synthesis is unavailable). Added `aria-controls` / `aria-expanded` state and a Show/Hide label that stays in sync. The TTS message strings, listening questions, answer keys and feedback remain unchanged. B1/B2 modules already hide the transcript. This improves the A1/A2 task conditions but does not turn browser TTS into professionally recorded native audio.
+
+### MIR-031 — advanced quiz stem language (targeted sample; 3 December 2026)
+
+Converted 22 English meta-question stems to Spanish-primary prompts in B2 L01, C1 L01 and C2 L01. The answer options, correct-answer indices, explanations, question counts and quiz rendering/scoring code were not changed. English support remains elsewhere in the course; this is a targeted sample improvement, not a full B2–C2 item-language classification. The remaining advanced quiz banks still need a measured Spanish/English/contextual-task distribution review.
