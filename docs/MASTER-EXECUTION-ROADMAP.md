@@ -484,3 +484,7 @@ Established a single documented pronunciation notation policy, based on RAE/ASAL
 ### Phase 9 — MIR-034–036 selected A2 pronunciation fixes (3 December 2026)
 
 Applied the shared policy to A2 L01–L06: /θ/ Urdu approximations, j/ge/gi kh/خ, b/v /b/→ب, and the `alojamiento` stress marker. Source assertions passed and quiz/progress behavior was not changed. The A1/A2 pronunciation matrix is still incomplete; continue with remaining listed rows and check the whole support coverage before closure.
+
+### Phase 9 — MIR-035 A2 follow-up
+
+Corrected the remaining A2 L04–L06 Urdu transliterations for `reserva/reservar`, `visitar` and `venir` so Spanish v is not presented as /w/ or /p/. Repeated `habitación` Urdu forms were also aligned to the labelled /θ/ approximation. No Spanish text, TTS or learner mechanics changed.

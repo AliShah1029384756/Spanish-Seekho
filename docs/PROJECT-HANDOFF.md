@@ -593,3 +593,7 @@ Added `docs/PRONUNCIATION-NOTATION-POLICY.md` with a Spain-oriented, regionally 
 ### A2 pronunciation batch — selected rows corrected
 
 Applied the notation policy to A2 L01–L06 samples: Urdu /θ/ approximations now use labelled `تھ`; j/ge/gi examples use `kh/خ` consistently, including the corrected stress marking in `alojamiento`; and Spanish b/v examples use `ب` rather than Urdu `و`. Spanish content, audio strings, quizzes and learner progress are preserved. Remaining A1/A2 rows still need the full coverage pass.
+
+### A2 pronunciation follow-up
+
+A targeted scan of A2 L04–L06 found repeated v transliterations in Urdu script for `reserva/reservar`, `visitar` and `venir`. These now use `ب` to match Spanish /b/; repeated `habitación` entries use the /θ/ approximation from the policy. TTS strings and Spanish content remain unchanged.

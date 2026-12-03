@@ -576,3 +576,7 @@ Applied the documented pronunciation policy to selected A2 L01–L06 examples:
 - j/ge/gi /x/: aligned `jugábamos`, `trabajaban` and `alojamiento` with the `kh/خ` convention; corrected the unstressed `kha` in `a-lo-kha-MYEN-to`.
 - b/v: aligned Urdu-script `voy/vamos/vas/va/invitación` examples to `ب`, matching the shared Spanish /b/ phoneme rather than suggesting /w/.
 All lesson Spanish text, TTS strings, quiz questions/keys, counts and progress logic are unchanged. This batch covers selected A2 examples only; the complete A1/A2 support matrix remains open.
+
+### MIR-035 — remaining A2 v-to-Urdu b alignment (3 December 2026)
+
+A follow-up scan of every A2 L04–L06 phrase row containing Spanish v found further Urdu-script /w/ or /p/ renderings despite the Roman guide using b. Corrected `reserva/reservar`, `visitar` and both `venir` phrases to the documented `ب` approximation. Also replaced remaining repeated /θ/ `ث` instances for `habitación` in A2 L04 with the labelled `تھ` approximation. The Spanish source text and TTS values remain untouched.
