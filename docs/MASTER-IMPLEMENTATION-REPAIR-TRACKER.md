@@ -556,3 +556,7 @@ Source-verified changes:
 - A2 Review Q4 now asks about whether someone has *ever* visited Granada, matching `alguna vez` rather than incorrectly calling it a specifically recent experience.
 
 The answer keys and question counts remain unchanged. A1 L08 Q6 and A1 L15 Q4 still need qualified review of `el primero de...` versus `el uno de...`; no valid alternate was silently marked wrong. The B1 L17/L24 reported examples were checked and no source-confirmed defect was established.
+
+### MIR-029 — source-based resolution of A1 date variants (3 December 2026)
+
+The A1 L08 Q6 and L15 Q4 date questions are now aligned to the course's Spain-Spanish target. The RAE/ASALE Diccionario panhispánico de dudas states that `primero` is used more in America, while the cardinal `uno` is more normal in Spain. The stems now explicitly ask which form is more usual in Spain; the keyed answers are `el uno de junio` and `el uno de febrero`. The explanations explicitly acknowledge that `el primero de...` is also valid and regionally more common in much of Latin America. The date-question answer keys were intentionally updated from index 1 to index 0; the existing A1 option-shuffle logic continues to preserve the keyed correct option. Source: RAE/ASALE DPD, entry `primero` (official guidance).

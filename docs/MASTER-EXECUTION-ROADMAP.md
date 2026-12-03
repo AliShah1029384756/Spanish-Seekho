@@ -468,3 +468,7 @@ Converted English meta-question stems to Spanish in B2 L01, C1 L01 and C2 L01 (2
 ### Phase 8 — MIR-029 targeted ambiguity corrections (3 December 2026)
 
 Four source-confirmed quiz issues were corrected through tighter context/stems and explanations: A1 L18 Q4 neutral adverb placement; A2 L08 Q3 imperfecto for repeated routine; A2 L19 Q8 formal-request register with a valid informal alternative retained; and A2 Review Q4 lifetime experience with `alguna vez`. All answer indices and question counts were preserved. A1 L08/L15 first-of-month variants remain open for expert review rather than forcing a questionable one-answer rule.
+
+### Phase 8 — MIR-029 A1 regional-date resolution (3 December 2026)
+
+Updated A1 L08 Q6 and L15 Q4 to test the Spain-Spanish preference for `el uno de...`, while explicitly recognising `el primero de...` as a valid form more common in much of America. This follows the RAE/ASALE Diccionario panhispánico de dudas. The keyed indices changed from 1 to 0 intentionally; question counts and quiz completion mechanics remain unchanged.

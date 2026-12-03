@@ -577,3 +577,7 @@ Rephrased 22 English meta-question stems in B2 L01, C1 L01 and C2 L01 into natur
 ### MIR-029 — four targeted quiz wording repairs
 
 Clarified A1 L18 Q4's exact word-order objective; A2 L08 Q3's imperfecto/repeated-habit context; A2 L19 Q8's formal-request register while retaining the informal alternative as grammatical; and A2 Review Q4's lifetime-experience meaning of `alguna vez`. Correct-answer indices, question counts, scoring and progress IDs are unchanged. The two A1 first-of-month questions remain open for qualified review because `el uno de...` may be a valid alternate in some contexts; no unsupported single-answer correction was made.
+
+### MIR-029 — A1 date convention resolved
+
+Resolved the A1 first-of-month ambiguity using the RAE/ASALE DPD: `uno de...` is more usual in Spain, while `primero de...` is more common in much of America; both are valid. A1 L08 and L15 now explicitly ask for the more usual Spain form and key `el uno de...` as correct, while the explanation recognises the valid regional alternative. The two answer indices were intentionally changed to 0; the existing A1 shuffle logic retains the correct option. Other targeted wording fixes remain as recorded.
