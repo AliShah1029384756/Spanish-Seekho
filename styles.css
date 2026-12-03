@@ -55,3 +55,13 @@ footer .brand-logo{object-fit:contain}
 @media(max-width:760px){.brand{width:142px;height:52px}footer .brand{width:190px;height:100px}}
 
 :where(a,button,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--color-focus);outline-offset:3px}
+
+/* UX-1.2 · predictable control states */
+:where(button:not(:disabled)){cursor:pointer}
+:where(button:disabled){cursor:not-allowed}
+.answers button{min-height:44px;transition:background-color .16s ease,border-color .16s ease}
+@media(hover:hover){
+  .answers button:not(:disabled):hover,.language-options button:not([aria-pressed=true]):hover{
+    border-color:var(--color-brand);background:var(--color-brand-soft)
+  }
+}
