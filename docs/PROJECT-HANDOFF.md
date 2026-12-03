@@ -601,3 +601,7 @@ A targeted scan of A2 L04–L06 found repeated v transliterations in Urdu script
 ### MIR-038 — A1/A2 static audio parity corrections
 
 Compared visible Spanish phrase labels with `data-say` across all 25 A1 and 23 A2 core lesson pages. Differences such as full pronoun sets, lists and gender variants were intentional expansions. Fixed the actual omissions: A1 Spain-offices now speaks both NIE and DNI; A1 L21 speaks both synonyms for salón and nevera; A2 L21 speaks both gender forms for propietario and vecino. A1 L09 now clarifies that Lahore is a local name and browser TTS may approximate it differently. Static checks only; device/browser voice QA remains pending.
+
+### MIR-003–005 — practical Spain language and pronunciation fixes
+
+Corrected the office queue term to `el número de turno` and aligned the practical question and TTS. Replaced the housing note's misleading “fianza = 1–2 months” generalisation with a careful distinction between the statutory deposit and separate additional guarantees, with a direct BOE LAU Article 36 link and an explicit non-legal-advice note. Updated the generic 10-trip transport example to `bono de diez viajes`, qualified that the exact label varies by operator/city, and corrected its Roman Urdu /x/ and stress guide. A2 L09 `per-DONE` is now `per-DO-ne`; A1 L20 `veinte` and A2 L04 `alojamiento` were reviewed and retained because their stress marking is already correct. Quiz and learner data structures remain unchanged.
