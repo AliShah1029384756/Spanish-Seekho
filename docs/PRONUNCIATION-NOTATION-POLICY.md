@@ -38,3 +38,7 @@
 - RAE/ASALE, [DPD: j](https://www.rae.es/dpd/j) — standard /x/ and regional aspiration.
 - RAE/ASALE, [DPD: ll](https://www.rae.es/dpd/ll) and [DPD: yeísmo](https://www.rae.es/dpd/ye%C3%ADsmo) — widespread yeísmo and surviving distinction.
 - RAE/ASALE, [Subsistemas consonánticos: seseo, ceceo y yeísmo](https://www.rae.es/ortografia/subsistemas-consonanticos-del-espanol-los-fenomenos-del-seseo-el-ceceo-y-el-yeismo) — regional consonant systems and the Castilian distinction.
+
+## 5. A1 phrase-support standard
+
+For A1 sentence-heavy lessons, add a compact pronunciation focus for a few high-value phrases rather than transcribing every repeated example. Keep the Spanish text and TTS button primary; Roman Urdu is a learner approximation, with /θ/ marked as `th` and j/ge/gi as `kh`. Do not imply that every phrase has a full phonetic transcription.

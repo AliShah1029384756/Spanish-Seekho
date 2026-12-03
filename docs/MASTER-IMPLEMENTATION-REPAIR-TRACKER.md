@@ -591,10 +591,6 @@ Compared visible Spanish phrase text with its `data-say` value across all 25 A1 
 
 This is a static phrase/data-say comparison, not a real-device audio test. Browser TTS pronunciation, especially for acronyms and foreign names, still requires the consolidated es-ES device check.
 
-### MIR-003–005 — practical Spain terminology and pronunciation corrections (3 December 2026)
+### MIR-039 — A1 phrase support restored selectively (3 December 2026)
 
-- **MIR-003, office queue wording:** replaced `el número de cola` with `el número de turno`; the practical question is now `¿Dónde puedo sacar un número de turno?` and the visible translation/TTS agree. No administrative procedure or appointment advice was changed.
-- **MIR-003, housing deposit note:** removed the over-generalised “fianza = 1–2 months” statement. The replacement distinguishes the statutory cash deposit for a standard residential lease covered by Spain's LAU from any separately agreed additional guarantee, notes that contract type and duration matter, and directs learners to official/qualified advice. It links directly to BOE LAU Article 36. This is a language-learning note, not legal advice.
-- **MIR-004, transport ticket:** replaced the generic `abono de diez viajes` with `bono de diez viajes`, a better fit for a multi-trip ticket in the cited Madrid public-transport terminology. The translation now explicitly says that exact naming varies by city/operator; this is not presented as a universal Spain-wide product name. Roman Urdu pronunciation now reflects the target /x/ in `viajes` and the documented stress notation.
-- **MIR-005, pronunciation:** A2 L09 `per-DONE` was corrected to `per-DO-ne`, marking the single stressed syllable in `perdone`. A1 L20 `veinte` (`BWEN-te`) and A2 L04 `alojamiento` (`a-lo-kha-MYEN-to`) were checked against the pronunciation policy and already mark one stressed syllable; they were deliberately left unchanged.
-- Source assertions passed after edit preparation. Quiz banks, answer keys, lesson routes, IDs, scoring and progress keys were not changed. Housing and ticket terminology remain context-sensitive; no claim of comprehensive legal or nationwide transport advice is made.
+Added compact Roman Urdu pronunciation-focus blocks to A1 L13, L14, L16, L17 and L18 (three high-value phrases per lesson). L15 already has core weekday/date guides. The support is selective and labelled approximate; it does not force transcription onto every repeated example. The wider A1 coverage matrix remains open for L08/L10–12 and any remaining high-priority gaps.

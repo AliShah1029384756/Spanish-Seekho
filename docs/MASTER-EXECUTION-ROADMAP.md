@@ -493,6 +493,6 @@ Corrected the remaining A2 L04–L06 Urdu transliterations for `reserva/reservar
 
 Completed a static comparison of visible phrase labels and `data-say` values across all A1/A2 core lessons. Corrected the verified omissions in Spain-offices, A1 L21 and A2 L21, and clarified the Lahore proper-name pronunciation guide. Most other differences were intentional full-form expansions. Real es-ES browser playback, acronym pronunciation and foreign-name behavior remain pending for consolidated device QA.
 
-### Phase 6 — MIR-003–005 practical terminology and pronunciation (3 December 2026)
+### Phase 9 — MIR-039 selective A1 support restoration
 
-MIR-003 office queue vocabulary now uses `número de turno`; the housing note no longer conflates statutory `fianza` with separate additional guarantees. It links to BOE LAU Article 36 and explicitly avoids giving legal advice. MIR-004's generic multi-trip ticket example now uses `bono de diez viajes` and states that names vary by locality/operator, supported by current Madrid CRTM terminology. MIR-005 corrects A2 L09 `per-DONE` to `per-DO-ne`; A1 L20 `veinte` and A2 L04 `alojamiento` were checked and left unchanged as correct. No quiz, route, ID or progress changes.
+A1 L13, L14, L16, L17 and L18 now include concise Roman Urdu guides for three high-value phrases per lesson. This restores practical pronunciation scaffolding without crowding every example with phonetic text. A1 L08/L10–12 and remaining coverage gaps still require review.
