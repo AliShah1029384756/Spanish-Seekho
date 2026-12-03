@@ -557,3 +557,7 @@ Added answer rationales to all eight C2 review checkpoint questions. Each ration
 ### MIR-027 — quiz option position mitigation
 
 Added a shared Fisher–Yates shuffle to the quiz option buttons in `a1/app-shell.js`. It changes display order only and preserves original `data-q` / `data-a` values, so the quiz's answer key and scoring logic remain unchanged. A 12-lesson sample across A1–C2 showed fixed option ordering in A2–C2; A1 already had array randomisation. Sampled non-A1 lessons load the shared shell. Static checks passed. Correct-answer-length bias and the full 144-lesson metrics remain open; real-device interaction QA is deferred to consolidated verification.
+
+### MIR-032 — capstone rubrics added
+
+Added formative self-assessment rubrics to the existing A2 L23, B1 L24, B2 L24, C1 L24 and C2 L24 production tasks. Criteria scale from basic task completion and sequence control at A2 to source synthesis, defensibility, audience adaptation and reflective precision at C2. Existing task prompts, quiz keys, thresholds, progress IDs and routes were preserved. The rubrics are explicitly not official CEFR certification scales. A1 sampled pages are primarily phrase/vocabulary practice; its productive-task coverage remains in MIR-033.

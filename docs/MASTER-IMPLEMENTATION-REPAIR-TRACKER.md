@@ -518,3 +518,14 @@ The C2 review checkpoint contained eight questions but no per-question explanati
 A 12-lesson sample across A1–C2 found fixed answer-position patterns in A2–C2, with especially concentrated correct positions in the C2 sample (11/16 answers at index 1) and B1 sample (6/8 at index 0). A1 already randomised its option arrays; other sampled level pages did not. Added a shared DOM-level Fisher–Yates shuffle in `a1/app-shell.js` for every rendered `.quiz-options` group. It reorders only the visible option buttons and preserves each button's original `data-q` and `data-a` values, so answer keys, scoring, explanations, question counts and progress tracking are unchanged. Existing A1 array randomisation remains safe; the shared layer shuffles the final displayed order as well.
 
 Static source assertions passed. Sampled A2, B1, B2, C1 and C2 lessons all load the shared shell. This mitigates fixed answer-position cueing at runtime; it does **not** close the separate correct-answer-length bias, distractor quality or complete 144-lesson metric audit. Device/browser interaction testing remains in the consolidated live QA.
+
+### MIR-032 — capstone production rubrics (3 December 2026)
+
+Added concise, level-appropriate formative self-assessment criteria directly after the existing A2–C2 capstone tasks:
+- A2 L23: sentence completion, sequence, reason/result/contrast and basic comprehensibility.
+- B1 L24: task coverage, organisation, language control, register and spoken-summary intelligibility.
+- B2 L24: source attribution, qualified argument, counterargument, actionable conditions, register and oral defence.
+- C1 L24: source synthesis, evidence-based reasoning, organisation, linguistic nuance and audience adaptation.
+- C2 L24: defensible evidence, synthesis/counterargument, audience adaptation, precision, oral defence and reflection.
+
+The existing task requirements and quiz/checkpoint structures are unchanged. Each rubric is explicitly formative and does not claim to be an official CEFR examination scale. A1 pages sampled in this audit are primarily phrase/vocabulary practice rather than a comparable integrated capstone; no artificial advanced rubric was added there. A1 productive-task coverage remains part of MIR-033.

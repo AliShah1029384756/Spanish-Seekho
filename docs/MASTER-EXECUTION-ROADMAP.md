@@ -448,3 +448,7 @@ The C2 review checkpoint now includes a concise rationale for each of its eight 
 ### Phase 8 — MIR-027 correct-option position mitigation (3 December 2026)
 
 A targeted 12-lesson sample across all six levels found that A2–C2 quiz options were not shuffled at source/runtime; A1 already randomised its option arrays. Added a shared Fisher–Yates DOM shuffle to the common app shell, reordering only answer buttons while preserving their original question/answer data attributes. Thus scoring, answer keys, explanations, question counts and learner progress remain unchanged. Static assertions passed. This addresses predictable answer position only. Correct-answer-length bias, distractor validity and a complete 144-lesson metric audit remain open; live interaction checks are pending.
+
+### Phase 8 — MIR-032 capstone rubrics (3 December 2026)
+
+Added level-appropriate formative self-assessment criteria to A2 L23 and B1–C2 L24 capstone tasks. The rubrics assess task completion, organisation, language control and comprehensibility at lower levels, then source attribution, synthesis, argument quality, audience adaptation, oral defence and reflection at higher levels. Existing prompts and quiz/progress mechanics were preserved. The rubrics are clearly distinguished from official CEFR exam scales. A1 productive-task coverage remains open under MIR-033.
