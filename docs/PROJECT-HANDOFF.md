@@ -543,3 +543,9 @@ B2 L03 used `no se ha podido confirmar` before the dedicated passive/impersonal-
 The tracker now records a partial prerequisite map for present, imperfect, pluperfect and present-perfect subjunctive, plus passive/impersonal `se`. It is explicitly not a complete A1–C2 map; MIR-020 and full C1/C2 functional coverage remain open. Source assertions passed; all quiz and learner-progress behavior was preserved.
 
 **Small accuracy refinement:** B1 L10's imperfect-subjunctive formation note now also flags the written accent in the nosotros form (`vivieron → viviéramos`, `tuvieron → tuviéramos`). The tracker status labels now distinguish partial corrections from still-open full mapping work.
+
+### Batch 4 — targeted quiz sample corrections
+
+B1 L04 Q4/Q6 and B2 L01 Q3/Q5/Q7 had distractors that were temporally contradictory or visibly malformed. They now use grammatical alternatives that distinguish the intended tense/aspect in context. A2 L10 Q8 now asks explicitly for the single-word auxiliary form of `haber` with `nosotros`, avoiding the distracting `hemos de` phrase. Source assertions passed; correct-answer indices, question counts and quiz runtime were preserved.
+
+This does not close the systemic quiz audit. Full 144-lesson option-length/position metrics (MIR-027), all reported valid-answer cases (MIR-029), clue-dependence/C2 explanations (MIR-030), Spanish-primary assessment (MIR-031), productive rubrics (MIR-032), A1 productive balance (MIR-033) and listening/production evidence (MIR-047) remain open.

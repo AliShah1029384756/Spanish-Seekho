@@ -498,3 +498,13 @@ MIR-016's cited B2 L06/L07 examples are not ahead of all formal teaching: their 
 - **MIR-020 — targeted map (partial):** present subjunctive: B1 L19 preview → B1 L21 explicit forms/irregulars → B1 L24 and B2 L06/L09/L12 spiral; imperfect subjunctive: B1 L10 explicit formation → B1 L20 and B2 L02/L07/L14 reuse → B2 L11 fuller conditional practice; pluperfect subjunctive: B2 L10 formation preview → B2 L11 extended counterfactual practice; present perfect subjunctive: B2 L15 formation/meaning → B2 L23 later contextual reuse; passive/impersonal `se`: B2 L03 preview → B2 L04 explicit teaching and quiz.
 - This is a targeted map for the findings inspected, not a completed A1–C2 grammar map. Other priority concepts (ser/estar/hay, past tenses, pronouns, imperatives, subordination and remaining subjunctive forms) still need mapping before MIR-020 can close.
 - Source checks passed after re-fetch. No quiz data, routes, IDs, answer keys, thresholds or learner progress keys changed.
+
+### Batch 4 — targeted quiz repairs (MIR-028–030; 3 December 2026)
+
+Source-confirmed sample distractor defects were corrected without changing question IDs, question counts or answer keys:
+- **B1 L04 Q4:** replaced temporally contradictory `vivía mañana` with grammatical alternatives and clarified the continuing-to-present context.
+- **B1 L04 Q6:** replaced malformed distractors (`Aprendí mañana`, `He aprender`) with grammatical past/imperfect alternatives; the item now distinguishes present relevance from a finished past period.
+- **B2 L01 Q3, Q5 and Q7:** replaced impossible tense/time combinations with grammatical sentences that test background vs event, before/after sequencing, and past-before-past relations.
+- **A2 L10 Q8:** clarified that the target is the single-word auxiliary form and replaced the potentially confusing phrase `hemos de` with the third-person plural `han`.
+
+Automated source assertions passed for the intended options, unchanged correct-answer indices, existing question counts and quiz runtime markers. This is a targeted sample repair, not a full 144-lesson quiz-bank metric audit. MIR-027 (full answer-length/position statistics), MIR-029 (all reported valid alternatives), MIR-030 (systemic clue-dependence and C2 review explanations), MIR-031–033 and MIR-047 remain open. No claim of comprehensive quiz QA is made.

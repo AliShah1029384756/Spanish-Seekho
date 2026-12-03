@@ -434,3 +434,9 @@ B2 L03 now previews the neutral `se` construction in `no se ha podido confirmar`
 A targeted grammar map is now recorded in the master tracker. It covers the cited present, imperfect, pluperfect and present-perfect subjunctive sequence, plus passive/impersonal `se`. It is not a complete A1–C2 map; remaining concepts and full C1/C2 function-to-task review remain open.
 
 A small orthographic refinement was added to B1 L10: the imperfect-subjunctive nosotros form carries the written accent (`viviéramos`, `tuviéramos`). Tracker statuses now distinguish partial source corrections from full-map work that remains open.
+
+### Phase 4 — Batch 4 targeted quiz repairs (3 December 2026)
+
+Source-confirmed malformed/temporally contradictory distractors in B1 L04 Q4/Q6 and B2 L01 Q3/Q5/Q7 were replaced with grammatical alternatives, and prompts now state the intended temporal/grammatical distinction more clearly. A2 L10 Q8 was narrowed to the single-word auxiliary form of `haber` with `nosotros`; `hemos de` was removed as a potentially distracting phrase. Correct-answer indices, question counts and quiz runtime were preserved by source assertions.
+
+These are targeted repairs only. The full 144-lesson metrics extraction, all reported alternate-answer checks, clue-dependence analysis, C2 review explanations, Spanish-primary item mix, productive rubrics and listening/production exemplars remain outstanding.
