@@ -476,3 +476,7 @@ Updated A1 L08 Q6 and L15 Q4 to test the Spain-Spanish preference for `el uno de
 ### Phase 8 — MIR-027/MIR-031 advanced quiz sample refinement (3 December 2026)
 
 Selected C1 L01 and C2 L01 questions were rewritten with Spanish-primary stems and grammatical, contextually wrong distractors of more balanced length. Answer keys, question counts and scoring were preserved. This is not a full answer-length audit; the reproducible 144-lesson metric remains pending.
+
+### Phase 9 — MIR-034–037 notation policy and first A1 corrections (3 December 2026)
+
+Established a single documented pronunciation notation policy, based on RAE/ASALE sources, for Castilian /θ/, shared b/v /b/, j/ge/gi /x/, yeísmo and stress marking. Applied the first A1 corrections to L02, L04, L05, L21 and L22. This is the first targeted batch only; the remaining listed A1/A2 examples and live learner readability review remain open.

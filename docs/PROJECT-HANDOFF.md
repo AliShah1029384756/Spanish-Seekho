@@ -585,3 +585,7 @@ Resolved the A1 first-of-month ambiguity using the RAE/ASALE DPD: `uno de...` is
 ### MIR-027 / MIR-031 — C1/C2 quiz sample refinement
 
 Refined selected C1 L01 and C2 L01 questions to reduce answer-length cueing and make prompts/options Spanish-primary. Distractors are grammatical and wrong for a contextual or conceptual reason. The existing eight-item counts, answer indices, explanations and scoring flow remain intact. Full bank-wide metrics remain open.
+
+### Pronunciation policy established — first A1 fixes
+
+Added `docs/PRONUNCIATION-NOTATION-POLICY.md` with a Spain-oriented, regionally qualified convention for /θ/, b/v, j/ge/gi, ll/y and stress marking. It cites RAE/ASALE guidance. Initial corrections: A1 L02 j Urdu/Roman guide, A1 L04 `hijo`, A1 L05 selected /θ/ Urdu approximations, and A1 L21/L22 ll forms now use y rather than ly. A1/A2-wide pronunciation coverage remains open.

@@ -564,3 +564,7 @@ The A1 L08 Q6 and L15 Q4 date questions are now aligned to the course's Spain-Sp
 ### MIR-027 / MIR-031 — C1/C2 sample distractor and language refinement (3 December 2026)
 
 Reworked four C1 L01 and six C2 L01 items where correct answers were noticeably longer or prompts/options relied on English meta-language. Stems/options are now Spanish-primary; distractors are grammatical and semantically overstate, misclassify or misapply the target idea rather than being malformed. Correct-answer indices and eight-question counts are unchanged. This is a targeted sample refinement; it does not replace the full 144-lesson answer-length report or expert distractor review.
+
+### MIR-022 / MIR-034–037 — pronunciation policy and first A1 corrections (3 December 2026)
+
+Created `docs/PRONUNCIATION-NOTATION-POLICY.md` as the source of truth for /θ/, b/v, j/ge/gi, ll/y and stress notation, grounded in RAE/ASALE guidance. The first A1 corrections align the j example in L02, the j in `hijo` in L04, /θ/ Urdu approximations in L05, and ll-to-y forms in L21/L22. Remaining A1/A2 pronunciation rows are not yet declared complete; the next batch will apply the policy to the rest of the saved MIR-034–037 locations.
