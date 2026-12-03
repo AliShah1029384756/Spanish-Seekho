@@ -520,3 +520,7 @@ C2 review now includes one concise evidence-calibration model with an English gl
 ### Phase 9 — MIR-046 Spain Spanish feature map
 
 Created a selective map of verified Spain Spanish features and practical vocabulary across A1–C1, including pronunciation, forms of address, vosotros/ustedes, administration, healthcare and travel. The document is a planning aid, not a new curriculum requirement. Full vocabulary inventory remains open only where additional evidence would improve progression.
+
+### Phase 9 — MIR-041–046 progress
+
+Confirmed the sampled A2–B2 grammar/argument recurrences as intentional spirals; varied the near-duplicate B1 L06 and B2 L24 phrases. Capstone formats differ by level without changing the core lesson shell. C2 review gained a calibrated-evidence model and duplicate audio buttons were removed. Created the Spain Spanish feature map. Advanced prose review remains open for qualified native-speaker input.

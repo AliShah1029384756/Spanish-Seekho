@@ -629,3 +629,7 @@ The C2 closing review had six Spanish model sentences—one per review section�
 ### MIR-046 — Spain Spanish feature map
 
 Added `docs/SPAIN-SPANISH-FEATURE-MAP.md` covering the verified introduction/reuse points for Castilian pronunciation features, b/v, j/ge/gi, ll/y, tú/usted, vosotros/ustedes, administration, healthcare and travel terms. The map is a design aid only; it does not add new lesson requirements or raw vocabulary-count targets. Regional variation remains explicit.
+
+### MIR-041–046 — current status
+
+The sampled obligation, gustar, future-plan and argument sequences show purposeful progression rather than redundant teaching. B1 L06 and B2 L24 received targeted phrase variation. Capstone tasks now differ by level while the core navigation shell remains consistent. C2 review has one additional evidence-calibration model and duplicate audio controls removed. The Spain Spanish feature map is committed. C1/C2 prose samples did not show a clear source defect; retain advanced nuance pending qualified native-speaker review.
