@@ -597,3 +597,7 @@ Applied the notation policy to A2 L01–L06 samples: Urdu /θ/ approximations no
 ### A2 pronunciation follow-up
 
 A targeted scan of A2 L04–L06 found repeated v transliterations in Urdu script for `reserva/reservar`, `visitar` and `venir`. These now use `ب` to match Spanish /b/; repeated `habitación` entries use the /θ/ approximation from the policy. TTS strings and Spanish content remain unchanged.
+
+### MIR-038 — A1/A2 static audio parity corrections
+
+Compared visible Spanish phrase labels with `data-say` across all 25 A1 and 23 A2 core lesson pages. Differences such as full pronoun sets, lists and gender variants were intentional expansions. Fixed the actual omissions: A1 Spain-offices now speaks both NIE and DNI; A1 L21 speaks both synonyms for salón and nevera; A2 L21 speaks both gender forms for propietario and vecino. A1 L09 now clarifies that Lahore is a local name and browser TTS may approximate it differently. Static checks only; device/browser voice QA remains pending.

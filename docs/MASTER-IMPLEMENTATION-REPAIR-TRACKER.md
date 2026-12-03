@@ -580,3 +580,13 @@ All lesson Spanish text, TTS strings, quiz questions/keys, counts and progress l
 ### MIR-035 — remaining A2 v-to-Urdu b alignment (3 December 2026)
 
 A follow-up scan of every A2 L04–L06 phrase row containing Spanish v found further Urdu-script /w/ or /p/ renderings despite the Roman guide using b. Corrected `reserva/reservar`, `visitar` and both `venir` phrases to the documented `ب` approximation. Also replaced remaining repeated /θ/ `ث` instances for `habitación` in A2 L04 with the labelled `تھ` approximation. The Spanish source text and TTS values remain untouched.
+
+### MIR-038 — A1/A2 static speech-text parity pass (3 December 2026)
+
+Compared visible Spanish phrase text with its `data-say` value across all 25 A1 and 23 A2 core lesson pages. Most differences were intentional expansions (pronoun sets, gender pairs, lists or inflected examples spoken in full). The source-confirmed mismatches corrected in this batch were:
+- A1 Spain-offices: `el NIE / el DNI` previously spoke only NIE; the audio string now spells out both acronyms (`el ene i e, el de ene i`).
+- A1 L21: the spoken text now includes both `el salón / la sala de estar` and `la nevera / el frigorífico`.
+- A2 L21: both masculine and feminine forms are now included for `propietario/propietaria` and `vecino/vecina`.
+- A1 L09: clarified that Lahore is a local proper name and should retain its familiar pronunciation; the browser Spanish voice may approximate it differently.
+
+This is a static phrase/data-say comparison, not a real-device audio test. Browser TTS pronunciation, especially for acronyms and foreign names, still requires the consolidated es-ES device check.

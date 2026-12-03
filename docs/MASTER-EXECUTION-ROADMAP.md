@@ -488,3 +488,7 @@ Applied the shared policy to A2 L01–L06: /θ/ Urdu approximations, j/ge/gi kh/
 ### Phase 9 — MIR-035 A2 follow-up
 
 Corrected the remaining A2 L04–L06 Urdu transliterations for `reserva/reservar`, `visitar` and `venir` so Spanish v is not presented as /w/ or /p/. Repeated `habitación` Urdu forms were also aligned to the labelled /θ/ approximation. No Spanish text, TTS or learner mechanics changed.
+
+### Phase 9 — MIR-038 A1/A2 static audio parity
+
+Completed a static comparison of visible phrase labels and `data-say` values across all A1/A2 core lessons. Corrected the verified omissions in Spain-offices, A1 L21 and A2 L21, and clarified the Lahore proper-name pronunciation guide. Most other differences were intentional full-form expansions. Real es-ES browser playback, acronym pronunciation and foreign-name behavior remain pending for consolidated device QA.

@@ -22,6 +22,7 @@
 | `pasillo` | `pa-SEE-yo` | ll approximated by y |
 | `silla` | `SEE-ya` | ll approximated by y |
 | `amarillo` | `a-ma-REE-yo` | ll approximated by y |
+| `boca / vida` | `BO-ka / BEE-da` | b and v both represent /b/ |
 | `voy / vamos` | `boy / BA-mos` | v uses the same /b/ sound family as b |
 
 ## 3. Regional qualification
