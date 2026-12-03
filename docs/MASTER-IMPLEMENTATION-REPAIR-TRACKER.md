@@ -348,13 +348,28 @@ Do not pre-fill a batch as complete. Add an entry only after evidence exists.
 | Batch | Status | Finding IDs closed | Changed files | Tests / results | Commit | Deployment / live check |
 |---|---|---|---|---|---|---|
 | 0 — Baseline | Pending | — | — | — | — | — |
-| 1 — Factual/content | Pending | — | — | — | — | — |
+| 1 — Factual/content | In progress — MIR-001 and MIR-002 source fixes committed; MIR-003–005 remain | MIR-001, MIR-002 (source correction; closure pending deployment/live checks) | `a1/lesson-15.html`, `a1/lesson-22.html` | Source assertions passed: Wednesday/miércoles aligned across Spanish, English and `data-say`; adjective plural rule distinguishes consonant `-es` from vowel `-s`; quiz, IDs and progress code untouched | `e8f749a5a4d86c448b2c1a2dbfedfb049942c12`; `eb48c69881a22bf0be18ac641206197406d63125` | Latest Pages run `47065669542` queued at log update; live verification pending |
 | 2 — Index/docs | Pending | — | — | — | — | — |
 | 3 — Grammar progression | Pending | — | — | — | — | — |
 | 4 — Assessment | Pending | — | — | — | — | — |
 | 5 — Multilingual/pronunciation | Pending | — | — | — | — | — |
 | 6 — Spain/register/spiral | Pending | — | — | — | — | — |
 | 7 — Regression/release | Pending | — | — | — | — | — |
+
+
+
+### 8.1 Incremental repair progress — 3 December 2026
+
+**Batch 1 is in progress.** Two source-confirmed A1 findings have received minimal source corrections:
+
+- **MIR-001 — A1 Lesson 15:** the English translation now says “Today is Wednesday, 18 November 2026”, and the speech text now says `miércoles`, matching the existing Spanish sentence. The Spanish phrase itself was preserved.
+- **MIR-002 — A1 Lesson 22:** the plural explanation now distinguishes consonant-final adjectives (`azul → azules`) from vowel-final adjectives (`verde → verdes`). Existing examples were preserved.
+
+**Source checks passed:** the updated files were fetched again from GitHub; assertions confirmed the Spanish, English and speech weekday agree, the old Tuesday mismatch is absent, and both plural endings and examples are present. Lesson URLs, quiz questions/keys, completion IDs and progress logic were not changed.
+
+**Commits:** `e8f749a5a4d86c448b2c1a2dbfedfb049942c12b` (MIR-001) and `eb48c69881a22bf0be18ac641206197406d63125` (MIR-002).
+
+**Release status at this update:** GitHub Pages run `47065669542` was queued. These findings are not marked fully closed until deployment and live-page verification are confirmed. MIR-003–005 remain pending; proceed to them only after the current release gate is resolved.
 
 ### Finding closure template
 
