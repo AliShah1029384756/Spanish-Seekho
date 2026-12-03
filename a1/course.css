@@ -75,3 +75,14 @@ html[dir="rtl"] .unit-state{text-align:left}
  .mobile-nav .active{color:var(--green)}.mobile-nav button{cursor:pointer}
 }
 @media(prefers-reduced-motion:reduce){.progress-track span{transition:none}}
+
+/* UX-1.2 · quiz answer states */
+.quiz-options button{min-height:44px;transition:background-color .16s ease,border-color .16s ease}
+.quiz-options button.selected{border-color:var(--color-brand);background:var(--color-brand-soft)}
+.quiz-options button.correct{border-color:var(--color-brand);background:#e7f3e4}
+.quiz-options button.selected:disabled:not(.correct){border-color:#d97706;background:#fff7ed}
+@media(hover:hover){
+  .quiz-options button:not(:disabled):not(.selected):hover{
+    border-color:var(--color-brand);background:var(--color-brand-soft)
+  }
+}
