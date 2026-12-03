@@ -406,3 +406,7 @@ MIR-003–005 remain open because the saved tracker requires authoritative/local
 ### MIR-008 — stale completion copy corrected
 
 Targeted source checks confirmed stale availability/completion copy in A1 Lesson 19, A2 Lesson 08 and B1 Lesson 01. These three learner-facing sentences were corrected against the current repository inventory. No lesson URLs, quiz keys, thresholds or progress storage were changed. Source verification is recorded in the master tracker and handoff; final live verification remains deferred to the consolidated review.
+
+### MIR-009–011 — learner-facing sequence and labels corrected
+
+End-of-level activity badges in A1/A2 indexes now use E1–E4, while internal module IDs 25–28, routes and progress keys are preserved. A2 review now distinguishes 24 approved core outcomes from 23 lesson pages. A2 Lesson 20 has been renamed to “Integrated A2 practice & checkpoint” because Lessons 21–23 follow it. Exposed A2 internal mapping codes were replaced with learner-facing labels. Source checks are recorded in the master tracker; final live verification remains deferred to the consolidated review.

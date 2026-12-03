@@ -511,3 +511,7 @@ Source checks passed for the corrected counts, routes, progress keys and closing
 ### MIR-008 — source correction
 
 A1 Lesson 19 and A2 Lesson 08 checkpoint notes now state their current available core/closing inventory instead of stale partial counts. B1 Lesson 01 completion copy no longer says all remaining lessons will be added; it points learners to the existing course index. Only the three stale sentences changed; quiz and progress logic were preserved. Live verification remains part of the consolidated end review.
+
+### MIR-009–011 — A2 sequence and learner-facing clarity
+
+A1/A2 indexes now show end-of-level activities as E1–E4, avoiding collision with core lesson numbers while retaining internal module IDs 25–28, routes and separate completion keys. A2 review wording now distinguishes 24 approved outcomes mapped across 23 core lesson pages. A2 Lesson 20 has been renamed “Integrated A2 practice & checkpoint” in the page and indexes so it no longer appears to be the final A2 lesson before Lessons 21–23. Internal planning labels were removed from the targeted A2 lesson headings/sections and replaced with learner-facing labels. No lesson URLs, quiz logic, thresholds or progress keys changed.
