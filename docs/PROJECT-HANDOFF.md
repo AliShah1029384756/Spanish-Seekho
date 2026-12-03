@@ -605,3 +605,7 @@ Compared visible Spanish phrase labels with `data-say` across all 25 A1 and 23 A
 ### MIR-039 — A1 pronunciation support batch
 
 Added concise Roman Urdu pronunciation guides for three key phrases each in A1 L13, L14, L16, L17 and L18. L15 already has core weekday/date guides. These are labelled as approximate cues and use the documented /θ/ convention; full phrase-by-phrase transcription is intentionally avoided. Remaining A1 coverage gaps are still open.
+
+### MIR-039 — A2 key-phrase support restored
+
+A2 L13–L23 now each include two concise Roman Urdu pronunciation cues for key new phrases (22 total). These are approximate guides, not IPA or exact phonetic transcriptions; Listen remains the main full-phrase model. This restores a predictable minimum without adding transliteration to every example. Final support coverage and mobile/RTL checks remain pending.

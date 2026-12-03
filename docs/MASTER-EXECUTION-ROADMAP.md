@@ -496,3 +496,7 @@ Completed a static comparison of visible phrase labels and `data-say` values acr
 ### Phase 9 — MIR-039 selective A1 support restoration
 
 A1 L13, L14, L16, L17 and L18 now include concise Roman Urdu guides for three high-value phrases per lesson. This restores practical pronunciation scaffolding without crowding every example with phonetic text. A1 L08/L10–12 and remaining coverage gaps still require review.
+
+### Phase 9 — MIR-039 A2 key-phrase support
+
+Added two concise Roman Urdu pronunciation cues to each A2 L13–L23 lesson (22 cues total). The notes are approximate and selective, while existing Listen controls remain the main full-phrase model. This addresses the zero-guide gap without overloading every example. Full support matrix and mobile/RTL review remain open.

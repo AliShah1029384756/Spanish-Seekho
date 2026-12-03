@@ -594,3 +594,7 @@ This is a static phrase/data-say comparison, not a real-device audio test. Brows
 ### MIR-039 — A1 phrase support restored selectively (3 December 2026)
 
 Added compact Roman Urdu pronunciation-focus blocks to A1 L13, L14, L16, L17 and L18 (three high-value phrases per lesson). L15 already has core weekday/date guides. The support is selective and labelled approximate; it does not force transcription onto every repeated example. The wider A1 coverage matrix remains open for L08/L10–12 and any remaining high-priority gaps.
+
+### MIR-039 — A2 L13–L23 selective pronunciation support (3 December 2026)
+
+A2 L13–L23 previously had no Roman Urdu or Urdu-script pronunciation guides in their phrase blocks (0 of 11 lessons had any). Added two concise Roman Urdu pronunciation cues per lesson for high-value new phrases, 22 cues total. The notes are explicitly approximate and point learners to the Listen controls for full phrase playback. This avoids transcribing every phrase and keeps advanced examples readable. A full A1/A2 coverage matrix and mobile/RTL review remain open.

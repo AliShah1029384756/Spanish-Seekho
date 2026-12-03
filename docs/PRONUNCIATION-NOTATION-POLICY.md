@@ -42,3 +42,7 @@
 ## 5. A1 phrase-support standard
 
 For A1 sentence-heavy lessons, add a compact pronunciation focus for a few high-value phrases rather than transcribing every repeated example. Keep the Spanish text and TTS button primary; Roman Urdu is a learner approximation, with /θ/ marked as `th` and j/ge/gi as `kh`. Do not imply that every phrase has a full phonetic transcription.
+
+## 6. A2 phrase-support standard
+
+For A2 lessons, provide a compact pronunciation focus for two high-value new phrases in each lesson where the page otherwise has no learner-facing pronunciation cues. Do not transliterate every phrase or every repeated grammatical form; use the existing Listen controls for the rest. Keep the cues approximate, follow the /θ/, b/v, j/ge/gi and ll/y conventions above, and avoid adding Urdu-script spellings where they would create false phonetic certainty.
