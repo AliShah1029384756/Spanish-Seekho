@@ -155,3 +155,13 @@ This is a boundary sample, not a full previous/next route audit or runtime test.
 - Reconcile A1 25-to-24 outcome mapping and A2 23-to-24 planned outcomes against the curriculum master plan before changing any count.
 
 **No lesson or application source was modified during these follow-up checks.**
+
+
+## 8. Search and social metadata follow-up (8 December 2026)
+
+- Added a canonical homepage URL and completed the Open Graph fields: type, URL, site name, description and locale.
+- Added Twitter title/description and changed the card type to `summary_large_image`.
+- Added a dedicated 1200×630 SVG social-preview asset at `assets/social-preview.svg` and pointed `og:image` to its absolute GitHub Pages URL. The artwork is SVG rather than PNG; cross-platform social-card rendering still requires external preview validation.
+- Source verification: fetched both `index.html` and `assets/social-preview.svg` from `main`; the expected metadata and asset contents were present.
+- GitHub Pages workflow run for head commit `6169feaceaf58b3fbef1bbd36be0fb600cdb7ac7` was observed in progress at the time of this log update. Do not mark deployment or live social-preview rendering complete until the run finishes and the deployed page is checked.
+- No curriculum, lesson, quiz, progress-key or service-worker files were changed in this metadata batch.
