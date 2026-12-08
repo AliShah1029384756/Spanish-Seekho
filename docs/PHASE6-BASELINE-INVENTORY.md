@@ -165,3 +165,11 @@ This is a boundary sample, not a full previous/next route audit or runtime test.
 - Source verification: fetched both `index.html` and `assets/social-preview.svg` from `main`; the expected metadata and asset contents were present.
 - GitHub Pages workflow run for head commit `6169feaceaf58b3fbef1bbd36be0fb600cdb7ac7` was observed in progress at the time of this log update. Do not mark deployment or live social-preview rendering complete until the run finishes and the deployed page is checked.
 - No curriculum, lesson, quiz, progress-key or service-worker files were changed in this metadata batch.
+
+
+### 8.1 C2 pathway availability label correction
+
+- Current `c2/index.html` links all 24 core lessons and all four closing modules, and its closing note states that all six units are available.
+- Replaced the contradictory eyebrow label `CEFR C2 · IN DEVELOPMENT` with `CEFR C2 · CONTENT AVAILABLE · QA PENDING`.
+- This distinguishes source availability from unfinished browser/device QA; it does not claim CEFR accreditation or runtime validation.
+- Only the visible status label changed. Lesson routes, progress keys, completion logic and curriculum content were not changed.
