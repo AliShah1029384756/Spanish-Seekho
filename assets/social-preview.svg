@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Spanish Seekho — Spanish seekhna ab asaan hai</title>
+<desc id="desc">Free Spanish learning for Pakistan with Roman Urdu, Urdu and English support, from A1 to C2.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff9eb"/><stop offset="1" stop-color="#f4e8cf"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9272b"/><stop offset="1" stop-color="#bd151d"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffcf43"/><stop offset="1" stop-color="#f5a900"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1000" cy="145" r="190" fill="#ffe5a0" opacity=".55"/>
+<circle cx="155" cy="520" r="210" fill="#f7d77d" opacity=".35"/>
+<path d="M0 0h1200v18H0z" fill="#e9272b"/><path d="M0 18h1200v10H0z" fill="#f7bd28"/>
+<g opacity=".9" fill="none" stroke="#d9b86b" stroke-width="5"><path d="M70 470V300l42-64 42 64v170M90 470V340h44v130M150 470V330l35-52 35 52v140M170 470V360h30v110"/></g>
+<g fill="#1c3a67" opacity=".9"><path d="M45 490h190v12H45z"/><path d="M930 520h210v10H930z"/></g>
+<g transform="translate(845 72)"><path d="M90 0c95 0 170 64 170 143s-75 143-170 143S-80 222-80 143  -5 0 90 0z" fill="#ffca35"/><text x="90" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="62" font-weight="700" fill="#17345e">¡Hola!</text></g>
+<g transform="translate(1030 340)"><path d="M0 0c-55-85-30-160 20-185 50 25 75 100 20 185z" fill="#df272b"/><path d="M20-185v185M-10-160l30 160M50-160L20 0" stroke="#fff1d7" stroke-width="5" fill="none"/></g>
+<text x="600" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" letter-spacing="10" fill="#e9272b">¡APRENDE ESPAÑOL!</text>
+<text x="600" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="112" font-weight="800" fill="#15345f">Spanish</text>
+<rect x="250" y="305" width="700" height="112" rx="24" fill="url(#red)"/>
+<text x="600" y="391" text-anchor="middle" font-family="Arial,sans-serif" font-size="94" font-weight="800" fill="#fff">Seekho</text>
+<text x="600" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#17345e">Spanish seekhna ab asaan hai.</text>
+<rect x="225" y="505" width="750" height="58" rx="29" fill="#fffdf8" stroke="#17345e" stroke-width="3"/>
+<text x="600" y="544" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17345e">A1–C2  •  Roman Urdu  •  Urdu  •  English</text>
+<text x="600" y="605" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="3" fill="#bd151d">100% FREE  ·  MADE FOR PAKISTAN</text>
+</svg>
