@@ -966,3 +966,14 @@ All 24 C2 core lessons are source-integrated across six units. Lessons 21–24 c
 ## C2 final curriculum update — 26 November 2026
 
 All 24 core lessons across six units are source-integrated. Four closing modules are integrated: comprehensive review/gap repair; practical communication project; integrated C2 self-assessment; beyond-C2 development plan. Index now exposes all 28 items and tracks core and closing-module completion separately using `ss-c2-done` and `ss-c2-end-done`. Homepage and service-worker v108 precache updated. Source-level integration is not a substitute for owner browser/device QA or qualified Spanish review; both remain pending, as do RTL, accessibility and offline/PWA checks. No official CEFR certification is claimed.
+
+
+## 8. Phase 6 lesson-count reconciliation — 9 December 2026
+
+The approved 24 core outcomes are not a required one-page-per-outcome URL count. Keep lesson inventory, outcome coverage and end-of-level activities as separate measures.
+
+- **A1:** 25 numbered lesson pages exist. Lessons 08 and 19 are internal review/checkpoint pages, not distinct new core outcomes; the remaining content pages have a many-to-many mapping to the approved 24 outcomes. The current map shows partial coverage for module 22 (simple arrangements, with appointment scheduling in A1-15), module 23 (help/clarification mini-dialogues, with partial support in A1-23 and other dialogues) and module 24 (connected communication, with partial support in A1-18 and related content). The four approved end-of-level activities are separate. Do not delete, renumber or add Lesson 26 just to reconcile counts; enrich existing pages or integrated tasks after the gaps are confirmed.
+- **A2:** 23 numbered lesson pages exist, while the curriculum tracker maps all 24 approved core outcomes to the existing lessons, sometimes with one page supporting more than one outcome. Lessons 08 and 19 are interim/review pages, not substitutes for the four separate approved end-of-level activities. Do not add Lesson 24 just to make page count equal outcome count.
+- Preserve all current routes and the `ss-a1-done` / `ss-a2-done` progress keys. Page counts are implementation inventory, not a CEFR completeness score.
+
+**Evidence basis:** Current A1/A2 indexes, lesson headings/content samples, `docs/CURRICULUM-MASTER-PLAN.md` and the existing mapping tables in this tracker. This is internal mapping, not external CEFR validation.
