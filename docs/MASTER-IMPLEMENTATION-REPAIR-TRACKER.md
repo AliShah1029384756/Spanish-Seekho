@@ -1054,3 +1054,23 @@ Each page now displays a clear save-failure message and exits the completion han
 **Limitations:** The browser session remained at desktop width; it could not select a narrow mobile viewport. No quizzes were submitted and no learner progress was modified. This was a visual/navigation smoke test only. It did not exercise malformed localStorage, non-array progress, storage quota/write failure, duplicate completion, successful save/reload persistence, audio playback, keyboard/accessibility behavior or every curriculum page.
 
 **Status:** Deployment workflow **PASS**. Eight-page desktop live smoke test **PASS**. Mobile viewport and progress-storage runtime tests **PENDING**. PROG-R1–R8 must not be marked fully complete on the basis of this limited smoke test.
+
+
+
+### PROG-R runtime finding — Spain Life completion rehydration fix (9 December 2026)
+
+**Controlled positive-path browser test:** On the deployed `a1/spain-offices.html` page, the fresh browser session completed all six quiz questions correctly (6/6). The `Done!` indicator appeared. After reload, the indicator was absent, and the A1 course index did not show the scenario as complete.
+
+**Root-cause analysis from source:**
+- The scenario completion handler calls `ssSaveProgress("ss-a1-done", "spain-offices")` and reveals `completeBox` only when the helper returns `true`. The helper returns true only after its `localStorage.setItem` call succeeds. The observed `Done!` state therefore indicates the normal save path reported success in that browser session.
+- The six Spain Life scenario pages did not read their saved scenario ID on page load, so the completion indicator was never rehydrated after reload.
+- The A1 index intentionally counts only `lesson-01` through `lesson-25` in the numeric lesson total, and its Spain Life section had no saved-completion status UI for the six scenario IDs. Thus the scenario could be saved without appearing as complete in the course index.
+- This was a UI/state-restoration gap, not evidence that the storage write failed.
+
+**Corrections committed:**
+- Added safe, read-only completion-state restoration on load to all six scenario pages: `spain-offices`, `spain-shopping`, `spain-airport`, `spain-housing`, `spain-healthcare` and `spain-transport`. Existing malformed storage is caught and not overwritten by this reader.
+- Added a per-scenario status line in the A1 index's Spain Life section. Saved IDs now display `Completed on this device ✓`; incomplete scenarios remain open.
+- Kept Spain Life scenario completions separate from the 25 numbered A1 lesson count. Existing completion keys, IDs and pass thresholds are unchanged.
+- Re-fetched all seven changed files and verified the restore-on-load code, status labels and original safe-save calls remain present.
+
+**Verification status:** Source-level checks for all seven fixes **PASS**. The pre-fix browser run verified the quiz's normal completion path and exposed the missing reload UI. The corrected version still needs a new live deployment and post-deployment browser retest to confirm restored completion indicators. Malformed JSON/non-array/write-failure runtime tests and narrow mobile viewport QA remain **PENDING**.
