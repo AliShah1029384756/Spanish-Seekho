@@ -797,3 +797,19 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-03 structural inventory complete (144/144). No code change was warranted. This result verifies the presence and alignment of writer keys, IDs and duplicate guards; it does **not** prove that each lesson's pedagogical completion gate is appropriate or that localStorage works at runtime.
 
 **Remaining:** audit the actual completion conditions/gates across all 144 lessons, then test representative pass/fail flows, reload persistence and visible progress counters in a browser/device. Keep runtime status NOT TESTED until exercised.
+
+
+### PROG-04 — core lesson completion gate audit (9 December 2026)
+
+**Scope checked:** actual quiz question counts and score thresholds on all 144 core lesson pages across A1–C2. Practical speaking/writing prompts were distinguished from automatically enforced quiz completion gates.
+
+**Findings:**
+- A1: the early lessons use activity-sized checks (Lesson 01: 4/6; Lesson 02: 4/5; Lessons 03–07: 4/6). Lesson 08 is a 10-question starter checkpoint requiring 7/10. Lessons 09–18 use 4/6 on the 6-question early checks and 6/8 on the 8-question checks; Lesson 19 is a 12-question checkpoint requiring 9/12; Lessons 20–25 require 6/8.
+- A2: Lessons 01–07 use 4/6; Lesson 08 is a 12-question starter checkpoint requiring 9/12; Lessons 09–23 use 6/8.
+- B1, B2, C1 and C2: all 96 lessons use 8 questions and require 6/8.
+- Each inspected gate saves completion only when its pass condition is met. The different A1/A2 early thresholds and checkpoint thresholds are activity-specific; no internal contradiction between the inspected score gate and completion writer was confirmed.
+- Practical speaking and writing tasks appear as learner practice prompts in lesson content. The inspected completion handlers are quiz-score driven; these prompts are not automatically evaluated by those handlers. They should not be represented as enforced completion requirements.
+
+**Outcome:** PROG-04 gate inventory complete (144/144). No confirmed defect justified a code change. This is source-level logic inspection, not an assessment of the academic validity of every quiz item or proof of runtime behavior.
+
+**Remaining:** content/pedagogical review of quiz quality and task expectations; browser/device tests for pass/fail, reload persistence and progress-counter display. Runtime status remains NOT TESTED.
