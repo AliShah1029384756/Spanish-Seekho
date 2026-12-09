@@ -30,6 +30,6 @@ z.addEventListener("click",e=>{
   });
   document.getElementById("result").textContent="Score: "+score+"/8. "+(score>=6?"Checkpoint passed.":"Review the explanations and retry after reloading.");
   if(score>=6){
-    window.ssSaveProgress("ss-c2-end-done","module-25");
+    if(!window.ssSaveProgress("ss-c2-end-done","module-25")){document.getElementById("result").textContent+=" Progress could not be saved on this device. Your existing saved data was left unchanged.";return;}
   }
 });</script><script src="../a1/app-shell.js"></script></body></html>
