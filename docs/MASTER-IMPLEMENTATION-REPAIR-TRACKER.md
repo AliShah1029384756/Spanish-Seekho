@@ -1144,3 +1144,6 @@ Each page now displays a clear save-failure message and exits the completion han
 - Parsed question totals matched each lesson's top-level question-array count; each question had at least two options; every correct-answer index was within its option range.
 - Result: 144/144 structurally valid under these checks; no answer-index range or question-count mismatch detected.
 - This does not verify semantic answer correctness or runtime interaction. No answer keys were modified.
+
+
+**NAV-01 follow-up evidence:** Re-fetched all 11 repaired C1/C2 lesson pages after the successful Pages workflow #1458. Each expected next-lesson href is present with a Next label (11/11 source re-check passed). Live browser click-through remains pending; source presence is not recorded as runtime verification.
