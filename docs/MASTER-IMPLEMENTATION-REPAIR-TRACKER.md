@@ -635,3 +635,13 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - **MIR-044:** C2 review now has seven Spanish model examples including one calibrated-evidence model for the capstone; duplicate Listen controls on the original six examples were removed.
 - **MIR-045:** Sampled C1/C2 Roman Urdu explanations were clear enough to retain; no source-confirmed error justified simplifying advanced nuance. A qualified native-speaker review remains recommended before closure.
 - **MIR-046:** The selective Spain Spanish feature map is committed at `docs/SPAIN-SPANISH-FEATURE-MAP.md`; it records verified first-use and spiral locations without imposing word-count targets.
+
+
+### NAV-01 / QUIZ-02 / CONT-01 / HTML-01 — 9 December 2026 source repair batch
+
+- **NAV-01:** shared mobile Practice destination now resolves to `../a1/practice.html` from A2/B1/B2/C1/C2 lesson paths; A1 retains its local route. Source check passed; browser navigation across all levels remains pending.
+- **QUIZ-02:** C2 review now accepts one answer per question, disables that question's options, and reveals explanations only after all eight answers are submitted. The existing `ss-c2-end-done` key, `module-25` value and 6/8 pass threshold are preserved. Source checks passed; interactive browser regression remains pending.
+- **CONT-01:** homepage directory heading/subcopy now describes course pages and selected direct lesson links rather than claiming every lesson is listed. B1/C1/C2 remain reachable through their full course pages; A1/A2 and selected B2 lesson links remain in the directory.
+- **HTML-01:** B2 lesson cards 01–24 now share one correctly closed `.path-grid`; removed invalid paragraph nesting around the B2 grid/link. Source structure inspected; formal HTML validator still pending.
+- Commits: `748c91a` (NAV-01), `a17b0a3` (QUIZ-02), `c503c38` (CONT-01/HTML-01). README and handoff documentation refreshes: `581f6a8`, `dd77c7b`.
+- Deployment and public-site verification are separate gates; do not mark these fixes live until the latest Pages workflow completes and the deployed routes are checked.
