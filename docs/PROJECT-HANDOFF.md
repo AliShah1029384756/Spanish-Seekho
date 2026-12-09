@@ -799,3 +799,8 @@ The Spain Offices positive-path completion fix has now been verified on the depl
 ### Phase 6 source cross-check — 9 December 2026
 
 All six current level indexes were fetched and compared with the current repository tree. Core/closing link counts are A1 25+4, A2 23+4, B1–C2 24+4 each. All local HTML targets extracted from these six indexes resolve. All six indexes use their level-specific core and closing progress keys. A2's core progress counter is present now; the older baseline note that it was absent is superseded. Previous/next route graph and quiz inventory are the next source tasks; runtime/device gates remain open. See the latest Phase 6 baseline and master repair tracker entries.
+
+
+### Phase 6 previous/next navigation repair — 9 December 2026
+
+All 144 numbered core lesson pages were source-audited for sequential previous/next navigation. Eleven missing next links were found and repaired: C1 lessons 04, 08, 12, 16, 20–23; C2 lessons 04, 08, 12. Existing index, pathway, overview and review links were preserved. Source repair is applied; browser click-through after deployment remains pending. See `docs/PHASE6-BASELINE-INVENTORY.md` and `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` for evidence.
