@@ -785,3 +785,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Corrected A1/A2 project pages to use canonical ss-a1-end-done and ss-a2-end-done keys; removed their obsolete direct completion-progress reads.
 - Representative pages and helper were re-fetched and source-checked. Full residual-writer scan and runtime/browser/device tests remain pending. No live deployment claim is made.
 - Next: PROG-14 residual completion-writer scan, then targeted runtime validation and consolidated Android/PWA QA.
+
+
+## 9 December 2026 — current Phase 6 continuation
+
+The latest repository head is `2ca1d262e6bc424b44574243933d1d54b18e9bd3`. The current recursive Git tree has 220 file blobs (229 total entries including nine directories). Level inventory remains A1 25, A2 23, B1–C2 24 core lesson files each, plus four separate closing modules per level. A1's eight additional level HTML pages and other levels' index pages are not core lessons. The A2 23-file versus 24-outcome mapping remains unresolved; do not create or renumber a lesson without mapping evidence.
+
+The Spain Offices positive-path completion fix has now been verified on the deployed site: 6/6 quiz, completion indicator visible after submission and reload, and the A1 index reports Public offices as completed on this device. Pages workflow run 1403 passed for the application fix; documentation commit `2ca1d26` passed run 1404. This does not close programme-wide QA.
+
+**Current next task:** continue Phase 6.0 source inventory for all six level indexes, previous/next routes, progress keys/denominators and quiz schemas. Browser tests for malformed/non-array/write-failure storage, narrow mobile layout, accessibility, TTS and offline/PWA remain pending. See `docs/PHASE6-BASELINE-INVENTORY.md` and `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` for exact evidence and status.
