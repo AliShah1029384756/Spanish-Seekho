@@ -775,3 +775,13 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Existing progress keys, IDs, duplicate guards and quiz thresholds are not implicated. Shared a1/app-shell.js currently has no progress-save helper.
 - No app code changed in this audit. Next: PROG-13 should add a shared, non-destructive completion-save path and migrate writers without resetting valid progress. Invalid stored data must not be silently replaced with an empty array or shown as saved when it was not.
 - Source audit: PASS. Malformed-storage runtime behavior, completion interaction, reload persistence and Android rendering: NOT TESTED. No live deployment claim is made.
+
+
+## PROG-13 — shared non-destructive completion save — 9 December 2026
+
+- Added shared window.ssSaveProgress(key, id) in a1/app-shell.js. It accepts absent storage as a new empty array, validates existing JSON as an array, preserves entries, prevents duplicates, catches write errors and returns true only after a successful write.
+- Malformed/non-array values and write failures are not overwritten; helper returns false and alerts the learner that existing data was left unchanged.
+- Migrated all 144 core lesson pages across A1–C2 and all 24 closing activity pages (review/project/assessment/readiness across six levels) to the shared helper. Existing keys, IDs, score gates and curriculum remain unchanged; B2 semantic closing IDs are preserved.
+- Corrected A1/A2 project pages to use canonical ss-a1-end-done and ss-a2-end-done keys; removed their obsolete direct completion-progress reads.
+- Representative pages and helper were re-fetched and source-checked. Full residual-writer scan and runtime/browser/device tests remain pending. No live deployment claim is made.
+- Next: PROG-14 residual completion-writer scan, then targeted runtime validation and consolidated Android/PWA QA.
