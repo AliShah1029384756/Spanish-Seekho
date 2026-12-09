@@ -1008,3 +1008,27 @@ Each page now displays a clear save-failure message and exits the completion han
 **Verification:** All five edited files were re-fetched from `main`; each contains the failure guard and the non-destructive save-failure message. The A1/A2 project and B1 project pages were also directly inspected and already had equivalent guards. This is source-level verification only. Runtime tests for malformed JSON, non-array values, storage write failures, successful completion, reload persistence, Android rendering and deployed live behavior remain **NOT TESTED**.
 
 **Outcome:** PROG-14 residual closing-activity caller corrections applied. Next: continue the remaining targeted source/runtime verification plan, then complete PROG-R1–R8 browser/device QA when an actual browser/device test session is available. Do not mark browser/device QA complete based on source inspection.
+
+
+
+### PROG-15 — residual progress-writer verification and corrections (9 December 2026)
+
+**Scope checked:** shared `a1/app-shell.js` safe-save helper; repository-wide completion-write patterns; six A1 Spain-practical scenario pages; C2 closing review checkpoint; and the current completion-writer migration state recorded in PROG-13/14.
+
+**Helper review:**
+- `window.ssSaveProgress(key, id)` rejects empty/non-string keys or IDs.
+- A missing storage key is treated as a new empty completion list; an existing value must parse as an array.
+- Malformed JSON, non-array JSON and storage access/write exceptions return `false`, show a warning, and do not deliberately replace unreadable progress with an empty array.
+- Existing entries are preserved and duplicate IDs are not appended. A successful `localStorage.setItem` returns `true`.
+- This was a source inspection, not a browser execution of the helper.
+
+**Residual findings and corrections:**
+- A targeted repository search found six A1 Spain-practical scenario pages still using direct JSON parsing and `localStorage.setItem` for the `ss-a1-done` completion key: `a1/spain-offices.html`, `a1/spain-shopping.html`, `a1/spain-airport.html`, `a1/spain-housing.html`, `a1/spain-healthcare.html` and `a1/spain-transport.html`. These bypassed the shared safe-save path.
+- Migrated all six scenario completion handlers to `window.ssSaveProgress("ss-a1-done", "<scenario-id>")`. Their existing score threshold (4/6), IDs and quiz feedback remain unchanged. The completion box is now shown only after a successful save; a failed save produces an explicit non-destructive warning.
+- C2 review (`c2/c2-review.html`) called the helper but ignored its boolean result. Added failure feedback to the result message when saving fails. The existing 6/8 threshold and module ID remain unchanged.
+- A follow-up fetch of all seven edited pages confirmed the helper calls and failure feedback are present, and the six legacy scenario `done.push` patterns are absent.
+- Direct localStorage writes for learner drafts, language preferences and other non-completion preferences were not converted as part of this completion-progress repair; they are separate storage workflows and require their own scope if hardened.
+
+**Verification status:** Shared helper logic and all seven corrections **PASS** at source-inspection level. Browser tests for malformed JSON, valid non-array values, storage write exceptions/quota failures, successful completion, duplicate completion, reload persistence, Android rendering and deployed live behavior remain **NOT TESTED**. The source changes are committed to `main`; a commit alone does not establish GitHub Pages deployment or live verification.
+
+**Outcome:** PROG-15 source audit and targeted completion-writer corrections complete. Next: prepare/execute the explicit PROG-R1–R8 browser/device QA matrix in a real browser session, then verify the GitHub Pages deployment and live behavior. Do not mark those gates complete based on source inspection alone.
