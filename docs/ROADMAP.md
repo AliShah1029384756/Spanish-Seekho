@@ -343,3 +343,8 @@ Completed structural validation of all 144 core lesson question arrays: question
 ### Curriculum count reconciliation — 9 December 2026
 
 A1 25 pages and A2 23 pages are repository page counts, not required CEFR outcome counts. A1 includes two internal review pages and has a few partial core outcomes; A2's 23 pages map across all 24 approved core outcomes. Do not add, delete or renumber lessons merely to force equal counts. Next curriculum task is targeted enrichment of A1's remaining partial outcomes after detailed content review.
+
+
+### A1 communication outcomes checkpoint — 9 December 2026
+
+Enriched existing A1-15, A1-18 and A1-23 to strengthen approved outcomes 22–24 without adding or renumbering pages. Next validation: qualified Spanish review, then live browser/TTS and learner-facing checks. Full mapping is in `docs/CURRICULUM-TRACKER.md`.
