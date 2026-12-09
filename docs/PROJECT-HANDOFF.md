@@ -809,3 +809,8 @@ All 144 numbered core lesson pages were source-audited for sequential previous/n
 ### Phase 6 core quiz inventory — 9 December 2026
 
 All 144 numbered core lessons were source-audited for quiz question count, configured pass threshold, level progress key and shared save-helper usage. A1/A2 have documented early checkpoint variants; B1–C2 consistently use 8 questions with a 6/8 threshold. A1 feedback on lessons 01, 03–07 and 09 was corrected so the 4/6 passing score is not described as a failed/retry result. The shared helper already gives visible alerts for save failures. Answer-key semantic review and browser quiz interaction remain pending. See the Phase 6 baseline and master repair tracker.
+
+
+### Quiz answer-index validation — 9 December 2026
+
+All 144 core lesson question arrays were structurally checked: parsed item counts matched array lengths and every correct-answer index was within its question's option range. No structural index defect was found. This does not prove semantic answer correctness or browser behavior; those remain pending. Detailed evidence is in the Phase 6 baseline and master repair tracker.
