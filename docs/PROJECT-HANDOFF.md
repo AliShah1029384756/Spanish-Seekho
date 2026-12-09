@@ -819,3 +819,8 @@ All 144 core lesson question arrays were structurally checked: parsed item count
 ### A1/A2 lesson-count decision — 9 December 2026
 
 A1's 25 pages include internal review lessons 08 and 19; the approved 24 core outcomes are mapped many-to-many and a few outcomes remain partial. A2 has 23 pages but documented mapping across all 24 core outcomes; no 24th page is needed just to match the count. Both levels have four separate end-of-level activities. Do not renumber or remove pages; preserve existing URLs and progress keys. See `docs/CURRICULUM-TRACKER.md` for exact mappings and gaps.
+
+
+### A1 communication outcome enrichment — 9 December 2026
+
+Strengthened A1 modules 22–24 inside existing pages: A1-15 now practises a simple day/time/place arrangement; A1-23 includes help and clarification phrases; A1-18 connects routine and neighbourhood description in a short model. No lesson was added or renumbered. Structural source checks passed; Spanish expert and live browser/TTS checks remain pending. See `docs/CURRICULUM-TRACKER.md`.
