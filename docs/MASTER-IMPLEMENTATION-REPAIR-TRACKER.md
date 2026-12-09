@@ -1147,3 +1147,12 @@ Each page now displays a clear save-failure message and exits the completion han
 
 
 **NAV-01 follow-up evidence:** Re-fetched all 11 repaired C1/C2 lesson pages after the successful Pages workflow #1458. Each expected next-lesson href is present with a Next label (11/11 source re-check passed). Live browser click-through remains pending; source presence is not recorded as runtime verification.
+
+
+### NAV-01 — Core lesson navigation continuity and A1 shared-shell review (9 December 2026)
+
+- Inspected lesson navigation in all 144 numbered core lessons across A1–C2.
+- Sequential previous/next links follow the adjacent lesson numbers; first/last lesson transitions are course-aware. All six level review targets exist in the repository tree.
+- C1 lesson 04 and final B2/C1 lessons include separate overview links; these are not missing next-lesson links.
+- Reviewed A1 shared shell: answer shuffling preserves `data-a` correctness values; retry is appended after submission; safe-save helper reports failures and preserves unreadable data.
+- Status: source-level navigation and shell audit clear. Live link traversal, keyboard/screen-reader behavior, mobile and runtime quiz tests remain pending.
