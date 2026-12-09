@@ -10,4 +10,29 @@
 ];
 let a={};const z=document.getElementById("quiz");
 z.innerHTML=Q.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q[0]+'</b><div class="quiz-options">'+q[1].map((v,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+v+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'" aria-live="polite"></p></article>').join("");
-z.addEventListener("click",e=>{let b=e.target.closest("button[data-q]");if(!b)return;a[b.dataset.q]=+b.dataset.a;z.querySelectorAll('[data-q="'+b.dataset.q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("explain"+b.dataset.q).textContent=Q[+b.dataset.q][3];if(Object.keys(a).length===8){let s=Q.reduce((n,q,i)=>n+(a[i]===q[2]),0);document.getElementById("result").textContent="Score: "+s+"/8. "+(s>=6?"Checkpoint passed.":"Review and retry after reloading.");if(s>=6){let d=JSON.parse(localStorage.getItem("ss-c2-end-done")||"[]");if(!d.includes("module-25"))d.push("module-25");localStorage.setItem("ss-c2-end-done",JSON.stringify(d));}}});</script><script src="../a1/app-shell.js"></script></body></html>
+z.addEventListener("click",e=>{
+  const b=e.target.closest("button[data-q]");
+  if(!b||b.disabled)return;
+  const question=+b.dataset.q;
+  if(Object.prototype.hasOwnProperty.call(a,question))return;
+  a[question]=+b.dataset.a;
+  z.querySelectorAll('[data-q="'+question+'"]').forEach(x=>{
+    x.disabled=true;
+    x.classList.toggle("selected",x===b);
+  });
+  if(Object.keys(a).length!==Q.length)return;
+  const score=Q.reduce((n,q,i)=>n+(a[i]===q[2]?1:0),0);
+  Q.forEach((q,i)=>{
+    document.getElementById("explain"+i).textContent=q[3];
+    const selected=z.querySelector('[data-q="'+i+'"][data-a="'+a[i]+'"]');
+    if(selected)selected.classList.add(a[i]===q[2]?"correct":"incorrect");
+  });
+  document.getElementById("result").textContent="Score: "+score+"/8. "+(score>=6?"Checkpoint passed.":"Review the explanations and retry after reloading.");
+  if(score>=6){
+    let done=[];
+    try{done=JSON.parse(localStorage.getItem("ss-c2-end-done")||"[]");}catch(error){done=[];}
+    if(!Array.isArray(done))done=[];
+    if(!done.includes("module-25"))done.push("module-25");
+    localStorage.setItem("ss-c2-end-done",JSON.stringify(done));
+  }
+});</script><script src="../a1/app-shell.js"></script></body></html>
