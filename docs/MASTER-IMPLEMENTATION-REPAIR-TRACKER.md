@@ -1074,3 +1074,22 @@ Each page now displays a clear save-failure message and exits the completion han
 - Re-fetched all seven changed files and verified the restore-on-load code, status labels and original safe-save calls remain present.
 
 **Verification status:** Source-level checks for all seven fixes **PASS**. The pre-fix browser run verified the quiz's normal completion path and exposed the missing reload UI. The corrected version still needs a new live deployment and post-deployment browser retest to confirm restored completion indicators. Malformed JSON/non-array/write-failure runtime tests and narrow mobile viewport QA remain **PENDING**.
+
+
+### PROG-R runtime verification — Spain Life completion restoration (9 December 2026)
+
+**Deployment gate:** GitHub Pages workflow run 1403 for commit `35b9c1f6ab386dd73f06630413bb6691efe363ae` completed with conclusion **success**. The workflow corresponds to the tracker and Spain Life restoration changes.
+
+**Post-deployment live browser test:** A fresh browser session opened the deployed Spain Offices scenario, answered all six questions correctly, submitted the quiz, reloaded the page, and checked the A1 index.
+
+**Observed results:**
+- Spain Offices page loaded at the correct deployed URL.
+- All six visible questions were answered correctly; the score displayed **6/6**.
+- The `✦ Done!` completion indicator appeared after submission.
+- After reloading, `✦ Done!` remained visible and the score remained `6/6`.
+- On `a1/index.html`, the Spain Life section displayed **Completed on this device ✓** for Public offices.
+- The other five Spain Life cards remained marked **Open practical module →**, as expected in the fresh test context.
+
+**Outcome:** The Spain Offices positive-path completion, reload restoration, and A1 index status are now **PASS on the deployed live site**. The correction is confirmed beyond source inspection.
+
+**Limitations / remaining QA:** This one scenario's positive path does not establish that all six scenarios have been individually completed and reloaded. Malformed JSON, valid non-array storage, storage write/quota failure, duplicate completion, narrow mobile viewport, keyboard/accessibility, audio playback and broader all-level browser checks remain **PENDING**. Do not mark PROG-R1–R8 fully complete.
