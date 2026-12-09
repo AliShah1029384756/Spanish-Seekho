@@ -847,3 +847,8 @@ Completed a source scan of all 1,131 numbered core quiz questions. The correct o
 ### QA-011 pilot update — C2 Lesson 03
 
 Applied a controlled source-level distractor rewrite to all eight questions in C2 Lesson 03. Answer keys, prompts, explanations and progress behavior are unchanged; static recheck retained all eight questions and reduced uniquely-longest correct answers from 8/8 to 0/8. This is a pilot only. QA-011 remains open across the remaining 1,123 core quiz items; browser and expert Spanish review are pending.
+
+
+### QA-011 C2 distractor repair batch 1 — 9 December 2026
+
+Six C2 lessons (03, 05, 06, 07, 09 and 11) received targeted distractor wording improvements across 48 quiz items. Static recheck: all 48 items remain, answer indexes are valid, and uniquely-longest correct answers fell from 47/48 to 0/48. Prompts, keys and explanations remain unchanged. Estimated post-batch source rates: C2 62.0%, all levels 50.6%. QA-011 remains open; next priority is C2 follow-on/C1 item review. Runtime and qualified Spanish review remain pending.
