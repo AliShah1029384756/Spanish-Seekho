@@ -1136,3 +1136,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - Enriched existing A1-23 with formal help and clarification phrases, including asking someone to repeat or speak more slowly (module 23).
 - Enriched existing A1-18 with a connected five-sentence model combining daily routine and neighbourhood description (module 24).
 - No new page, renumbering, URL or progress-key change. Structural tag counts are balanced on all three pages. Qualified Spanish review, TTS and browser QA remain pending.
+
+
+### QUIZ-02 — Structural answer-index validation (9 December 2026)
+
+- Extended quiz source validation to all 144 core lessons across both object and tuple question schemas.
+- Parsed question totals matched each lesson's top-level question-array count; each question had at least two options; every correct-answer index was within its option range.
+- Result: 144/144 structurally valid under these checks; no answer-index range or question-count mismatch detected.
+- This does not verify semantic answer correctness or runtime interaction. No answer keys were modified.
