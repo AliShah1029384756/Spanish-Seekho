@@ -1181,3 +1181,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - Prompts, answer indexes, explanations, objectives and progress keys were not changed.
 - Estimated post-batch unique-longest rate: C2 62.0%; all-level 50.6%. Initial baseline retained for comparison.
 - Status: source repair committed. Browser interaction and expert Spanish review pending; QA-011 remains open for unreviewed C2 items and C1–A1/A2.
+
+
+### QA-011-PILOT-02 — Eight additional C2 lessons repaired (9 December 2026)
+
+- Updated distractors in C2 Lessons 12, 13, 14, 15, 16, 18, 19 and 20 (64 questions).
+- Combined pilot status: 14 C2 lessons / 112 questions structurally rechecked; 112/112 records remain, all answer indexes valid, and uniquely-longest correct options reduced from 107/112 to 0/112.
+- Estimated remaining unique-longest rate: C2 30.7%, all-level 45.3% (derived from initial baseline minus documented repairs; not a fresh full-bank scan).
+- Status: source repair committed. Ten C2 lessons plus C1–A1/A2 remain; semantic distractor review, browser interaction and expert Spanish QA remain pending.
