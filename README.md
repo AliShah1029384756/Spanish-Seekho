@@ -93,7 +93,7 @@ Open `index.html` or serve the folder. Service worker needs HTTPS or localhost.
 GitHub Pages: Settings → Pages → Deploy from branch `main` / (root).
 
 ## Status
-The A1 starter pathway (25 lessons), four practice modes and six Spain Life modules are implemented. A2 has 23 core lessons and separate end-of-level activities 25–28; all 24 core outcomes have internal mapping evidence and the new quizzes/project/assessment/readiness flows have received limited live smoke testing. Deeper Android/RTL, accessibility, TTS and offline verification remain. B1 has eleven lessons (not a complete CEFR B1 syllabus).
+The current source tree contains A1 core lessons 01–25 plus four closing activities; A2 core lessons 01–23 plus four closing activities; and B1, B2, C1 and C2 each with 24 core lessons plus four closing activities. These counts describe implemented routes, not official CEFR accreditation or a claim that every pathway has passed release QA. Four practice modes and six Spain Life modules are also implemented. Android/RTL, accessibility, TTS, browser interaction and offline/PWA verification remain incomplete.
 
 ## License
 MIT — see [LICENSE](LICENSE).
