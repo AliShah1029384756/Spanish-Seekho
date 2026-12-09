@@ -675,3 +675,11 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - The existing `assets/social-preview.svg` artwork remains unchanged; no logo asset was touched.
 - **Partial only:** SVG social-card compatibility is still inconsistent across crawlers. A raster PNG/JPEG is still recommended. The current GitHub connector supports text-file updates but not a practical binary-file upload path in this workflow, so SEO-01 remains open until a verified raster asset can be committed and fetched publicly.
 - Metadata source commit: `a5ccbdc`. Validate actual social-card rendering with platform preview tools after deployment; source metadata alone is not proof of crawler rendering.
+
+
+### RTL-01 — homepage vocabulary direction correction (9 December 2026)
+
+- Source inspection confirmed the course stylesheet already isolates lesson Spanish examples, phrase translations and pronunciation text as LTR while preserving Urdu-script pronunciation as RTL.
+- The homepage's dynamically rendered five-word vocabulary cards were not covered by that course-only rule. Added explicit LTR direction, bidi isolation and left alignment for Spanish words, English meanings and Roman Urdu pronunciation in Urdu mode.
+- CSS source commit: `4b37f4b`.
+- Pending: verify homepage language switching on an actual mobile browser, including Urdu script pronunciation, mixed punctuation and layout. This is a targeted source repair, not full RTL QA.
