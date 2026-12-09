@@ -281,3 +281,18 @@ This validates structural consistency only. It does not establish that the selec
 
 
 **Navigation repair re-check:** After the successful Pages workflow #1458, fetched all 11 repaired lesson files from the repository and confirmed each contains the expected next-lesson href and a `Next` label (11/11 source checks pass). This confirms the links are present in the deployed branch source. A real browser click-through on the live site remains a separate pending test.
+
+
+### Core lesson navigation and shared quiz-shell review — 9 December 2026
+
+**Navigation scope:** Inspected the lesson-navigation block in all 144 numbered core lesson pages (A1 25, A2 23, B1–C2 24 each).
+
+- Every interior lesson inspected links to the immediately preceding and following numbered lesson in its level; no skipped or reversed lesson numbers were found.
+- First-lesson entry links return to the appropriate course index/previous-level index. Last-lesson transitions point to the corresponding review page for A1, A2, B1, B2, C1 and C2, or to the level overview where the navigation explicitly provides that route.
+- Repository tree confirms the six review targets exist: `a1/a1-review.html`, `a2/a2-review.html`, `b1/b1-review.html`, `b2/b2-review.html`, `c1/c1-review.html`, `c2/c2-review.html`.
+- C1 lesson 04 contains both the overview link and the next lesson link; the overview is an additional navigation item, not a missing next lesson.
+- B2 and C1 final lessons include an overview link plus their review transition; the nav audit distinguishes these rather than treating the overview as the next lesson.
+
+**Shared A1 quiz shell:** Source review confirms answer-option shuffling moves the existing buttons without changing their original `data-a` answer keys; a retry button is appended after quiz submission; and the shared `ssSaveProgress` helper returns true only after a successful write, alerting on invalid existing data or storage failure without overwriting the prior data. This source inspection does not replace runtime keyboard, screen-reader, or browser testing.
+
+**Status:** Static navigation continuity and A1 shared-shell behavior reviewed. Live clicking across all 144 lessons, B1–C2 quiz runtime behavior, keyboard/accessibility and mobile interaction remain pending consolidated QA.
