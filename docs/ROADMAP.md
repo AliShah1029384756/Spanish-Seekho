@@ -376,3 +376,8 @@ C2 Lesson 03 distractors were revised to improve plausibility and reduce answer-
 ### QA-011 C2 pilot batch 1 — 9 December 2026
 
 Targeted distractor revisions completed in C2 Lessons 03, 05, 06, 07, 09 and 11 (48 items). Static validation found no invalid answer indexes and reduced uniquely-longest correct options from 47/48 to 0/48. No prompts or answer keys changed. Continue with remaining C2 and C1 items; QA-011 is not closed. Browser and expert-language QA remain open.
+
+
+### QA-011 C2 pilot batch 2 — 9 December 2026
+
+Expanded targeted distractor repairs to C2 Lessons 12, 13, 14, 15, 16, 18, 19 and 20. Combined pilot now covers 112 questions across 14 lessons; static validation shows 0/112 uniquely-longest correct options and no invalid answer indexes. Estimated remaining C2 rate 30.7%; QA-011 stays open for remaining C2 and all other levels. Semantic and browser QA remain required.
