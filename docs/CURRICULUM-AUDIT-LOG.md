@@ -56,7 +56,7 @@ Priority: **Critical / High / Medium / Low**.
 
 | ID | Scope | Finding | Proposed direction | Priority | Status |
 |---|---|---|---|---|---|
-| QA-011 | A1–C2 | Reviewer reports the correct answer is the longest option at increasing rates: A1 36%, A2 43%, B1 51%, B2 64%, C1 74%, C2 90% | Measure across the full quiz bank; balance option length and structure without making options unnatural | High | Pending |
+| QA-011 | A1–C2 | Earlier reviewer reported longest-correct-option rates of A1 36%, A2 43%, B1 51%, B2 64%, C1 74%, C2 90%. Current source scan finds unique strictly-longest correct options at A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5% (method and scope documented below). | Item-level review and targeted option-length/distractor balancing; preserve natural Spanish and semantic validity | High | Measured; repair pending |
 | QA-012 | A1–C2 | Some distractors are invalid Spanish, allowing guessing without understanding | Prefer plausible, grammatically valid distractors that test the intended learning objective | High | Pending |
 | QA-013 | A1–C2 | Temporal-word clues such as `ayer` and `mañana` may make tense questions guessable | Review and diversify contexts so learners must understand tense/aspect | High | Pending |
 | QA-014 | A1 | Quizzes reportedly emphasize vocabulary recall over productive language use | Add appropriately scaffolded sentence construction, contextual completion and practical use | Medium | Pending |
@@ -448,3 +448,22 @@ This is a reviewer conclusion based on repository extraction and representative 
 ### 10.8 Audit collection status
 
 C1–C2 reviewer report received. Together with Sections 2–9, the audit log now contains reviewer reports for A1–C2. The remaining planned stage is a consolidated cross-level gap/progression analysis, followed by a prioritized repair plan. No fixes, code edits or deployment are authorized by this audit report; implementation remains deferred until the user starts the repair phase.
+
+
+### QA-011 current-source measurement — 9 December 2026
+
+A source scan measured the unique strictly-longest correct option in every numbered core lesson quiz (A1–C2), covering 1,131 questions. Option text length was measured by JavaScript string character count after removing quote delimiters; questions where the correct answer tied for longest were excluded from the numerator. This is a reproducible structural signal, not a complete psychometric analysis and not a semantic review of distractor quality.
+
+| Level | Questions scanned | Correct answer uniquely longest | Rate |
+|---|---:|---:|---:|
+| A1 | 189 | 57 | 30.2% |
+| A2 | 174 | 71 | 40.8% |
+| B1 | 192 | 96 | 50.0% |
+| B2 | 192 | 95 | 49.5% |
+| C1 | 192 | 134 | 69.8% |
+| C2 | 192 | 166 | 86.5% |
+| **Total** | **1,131** | **619** | **54.7%** |
+
+The current-source B2 result differs materially from the earlier reviewer report (49.5% vs 64%). Do not silently overwrite the reviewer finding: the content may have changed since that report, and the two measurements may use different tie/length rules. Reconcile the methods before treating the difference as a contradiction. The trend is still clear at C1/C2, where the correct option is uniquely longest in roughly seven or more questions per ten. The shared app shell randomises displayed option order while preserving original answer keys, which mitigates answer-position bias but does not mitigate answer-length cues.
+
+**Next action:** item-level content review, prioritising C2 then C1, followed by B1/B2 and A1/A2. Adjust only where distractors can be made comparably informative and grammatically plausible without making the correct answer ambiguous or the Spanish unnatural. Do not mass-pad distractors or change answer keys merely to equalise length.
