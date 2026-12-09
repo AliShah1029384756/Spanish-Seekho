@@ -757,3 +757,11 @@ This dated addendum supersedes older snapshot statements above where they confli
 - B2 intentionally combines the two sets into one 28-activity counter; its closing IDs are semantic (`review`, `project`, `assessment`, `readiness`). No key mismatch found.
 - Found one presentation inconsistency: A1/A2 showed closing completion text without a visual progress bar, while B1/C1/C2 showed both. Added matching closing bars to A1 and A2 using existing styling and the four-activity denominator. No storage or curriculum changes.
 - Source comparison and edit structure: **PASS**. Browser rendering, live completion updates, persistence, Android layout and offline behavior: **NOT TESTED**. No live deployment claim is made.
+
+
+## PROG-11 — progress storage input resilience — 9 December 2026
+
+- Hardened progress readers in all six course indexes against malformed JSON and non-array values using a non-destructive safe reader; invalid saved values display as empty progress and are not rewritten.
+- Core and closing progress counts now deduplicate and accept only IDs valid for that level. B2's combined counter is bounded to 24 core + 4 closing activities, preventing totals above 28.
+- Existing valid storage keys and IDs are preserved; no progress reset or migration. Lesson-page writers were not changed.
+- Source verification after re-fetch: **PASS**. Browser tests with corrupted storage, completion/reload persistence and Android rendering: **NOT TESTED**. No live deployment claim is made.
