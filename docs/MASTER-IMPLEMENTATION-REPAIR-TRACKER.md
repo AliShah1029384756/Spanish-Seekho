@@ -861,3 +861,19 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** BASE-6-04 is **not a current source defect**; the earlier baseline is historical and has been superseded by the current A2 index implementation. No code change made. Source inspection confirms the display and key wiring are present, but browser rendering, actual counter updates and reload persistence remain **NOT TESTED** under PROG-Runtime QA.
 
 **Next review:** B2 intentionally displays one combined 28-activity total, unlike levels that separate core and closing counters. Treat this as a presentation consistency question, not a defect, unless a concrete learner-impact or counting error is demonstrated.
+
+
+### PROG-07 — B2 combined progress counter review (9 December 2026)
+
+**Scope checked:** current `b2/index.html` plus representative B2 core and all four closing activity completion writers.
+
+**Findings:**
+- The B2 index intentionally presents one combined counter: `0 of 28 activities`. Its text and progress-bar percentage both use the sum of `ss-b2-done` and `ss-b2-end-done`.
+- The core key represents 24 lessons (`lesson-01` through `lesson-24`). The separate closing key represents four activities using the established semantic IDs: `review`, `project`, `assessment` and `readiness`.
+- The representative core lesson and all four closing pages write to the expected B2 keys and use duplicate-entry guards. This matches the previously completed PROG-02/03 inventories.
+- The combined total is therefore internally consistent: 24 core lessons + 4 closing activities = 28 activities. Unlike other levels, this is a presentation choice, not evidence of missing progress tracking.
+- The index adds stored array lengths directly rather than filtering/deduplicating at display time. The inspected completion writers prevent duplicate additions and use controlled IDs; no demonstrated learner-facing counting defect was found. Do not introduce a speculative migration or storage rewrite on this evidence.
+
+**Outcome:** PROG-07 source review complete. No application code change warranted. B2 combined counter retained as an intentional presentation difference.
+
+**Verification status:** Source wiring and representative writer paths **PASS**. Browser-visible counter updates, actual completion interaction, reload persistence and Android layout remain **NOT TESTED** under the consolidated PROG-R1–R8 runtime plan. No live deployment claim is made.
