@@ -829,3 +829,6 @@ Strengthened A1 modules 22–24 inside existing pages: A1-15 now practises a sim
 ### Phase 6 answer-index validation — 9 December 2026
 
 Structural quiz validation now covers all 144 core lesson files and both question schemas. Parsed question totals match each page's declared array count; every question has at least two options and each correct-answer index is in range. No structural mismatches were found. This does not verify semantic correctness or runtime behavior; content review and browser testing remain open. Details are recorded in the Phase 6 baseline and master repair tracker.
+
+
+**Navigation follow-up:** After Pages workflow #1458 passed, all 11 repaired C1/C2 lesson pages were re-fetched and their expected next hrefs confirmed (11/11). Browser click-through on the live site is still pending.
