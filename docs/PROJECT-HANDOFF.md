@@ -714,3 +714,10 @@ This dated addendum supersedes older snapshot statements above where they confli
 - A2's previously recorded missing core-progress counter and B2's combined counter presentation remain separate UI findings; neither should be reported as a passed counter test.
 - No application source changed. PROG-R1–R8 remain **NOT TESTED**; no new browser/device results are claimed. Tests should be run together in a dedicated test profile/session without clearing or overwriting real learner progress.
 - Next: continue with evidence-backed source repairs only where a verified defect remains; defer the consolidated Android/browser/offline QA session until it can be run properly.
+
+
+## PROG-06 — A2 core progress display re-verification — 9 December 2026
+
+- Re-fetched current `a2/index.html` from `main`. The previously reported missing core counter (BASE-6-04 in the 29 November baseline) is no longer present as a source gap: the page now displays `progressText` / `progressBar` and reads `ss-a2-done` with unique lesson-ID counting capped at 23. Closing activity progress remains separate under `ss-a2-end-done`.
+- Classified BASE-6-04 as a historical baseline finding superseded by current source; no duplicate repair was made. Browser rendering, live counter updates and reload persistence remain NOT TESTED.
+- Next: review B2's combined 28-activity counter as a presentation consistency decision; do not change it without a demonstrated counting defect or approved UX requirement.
