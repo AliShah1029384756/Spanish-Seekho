@@ -313,3 +313,8 @@ Measured the uniquely longest correct option across every numbered core quiz: **
 | Total | 1,131 | 619 | 54.7% |
 
 The trend is strongest in C1/C2. The shared shell randomises displayed option order and preserves `data-a` answer identity, so answer-position patterns are mitigated; option-length cues are not. This is a structural signal only, not a psychometric or semantic distractor review. The earlier reviewer report differs, particularly for B2 (64% vs current 49.5%); methods and source versions may differ, so retain both records pending reconciliation. Repair should be item-level and prioritise C2/C1. Avoid padding distractors or weakening Spanish naturalness just to equalise character counts.
+
+
+### QA-011 pilot repair — C2 Lesson 03 — 9 December 2026
+
+Revised the distractor wording in all eight questions of `c2/lesson-03.html` to improve plausibility and reduce the unique-longest-correct-answer cue. Prompts, correct-answer indexes, explanations, learning objectives and progress key were preserved. Static recheck: 8/8 question records remain; unique-longest correct answers fell from 8/8 to 0/8. Browser interaction and qualified Spanish-language review remain pending. This is a pilot repair, not a claim that QA-011 is resolved.
