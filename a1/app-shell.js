@@ -211,3 +211,22 @@
     finish.insertAdjacentElement("afterend", retry);
   });
 })();
+
+
+// Safely record a completed lesson/activity without destroying unreadable saved data.
+// Returns true only when the completion is confirmed written to localStorage.
+(() => {
+  window.ssSaveProgress = function (key, id) {
+    if (typeof key !== "string" || typeof id !== "string" || !key || !id) return false;
+    try {
+      const raw = localStorage.getItem(key);
+      const parsed = raw === null ? [] : JSON.parse(raw);
+      if (!Array.isArray(parsed)) return false;
+      if (!parsed.includes(id)) parsed.push(id);
+      localStorage.setItem(key, JSON.stringify(parsed));
+      return true;
+    } catch (error) {
+      return false;
+    }
+  };
+})();
