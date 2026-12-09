@@ -950,3 +950,20 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-11 resilience hardening applied to all six course indexes. This protects index display calculations only; lesson-page completion writers still have their own parsing behavior and are not changed by this step.
 
 **Verification status:** Current index scripts re-fetched after edits; expected keys, exact ID filters, deduplication, safe parse fallback and B2 28-activity bound **PASS** at source level. Browser tests with deliberately malformed localStorage, completion writes, reload persistence and Android rendering remain **NOT TESTED**. No live deployment claim is made.
+
+
+### PROG-12 — lesson-page completion writer resilience audit (9 December 2026)
+
+**Scope checked:** representative core lesson writers across A1–C2 (including A1/A2 differentiated starter checkpoints and final core lessons), representative closing checkpoint writers across levels, plus the prior exhaustive PROG-02/03 inventories covering all 24 closing pages and all 144 core lesson pages. Shared a1/app-shell.js was also inspected for a central progress-save helper.
+
+**Findings:**
+- Sampled core lesson completion handlers in all six levels directly call JSON.parse(localStorage.getItem(key) || "[]") before appending the lesson ID. They do not validate that the parsed value is an array or catch malformed JSON.
+- Malformed JSON can throw during successful quiz submission before the completion UI is shown. A valid but non-array JSON value can also fail at .includes() or .push().
+- Closing writers are mixed: some sampled pages wrap parsing in try/catch, but validation is inconsistent. Other closing flows still rely on direct parsing or do not validate the parsed value as an array.
+- Existing duplicate guards, level-specific keys and IDs remain consistent with PROG-02/03. No key/ID mismatch or reason to change quiz thresholds was found.
+- Shared a1/app-shell.js currently has no shared progress-save helper. It is loaded after inline lesson scripts but before learner interaction, so a central helper can be introduced deliberately.
+- Data-safety requirement for repair: silently treating malformed stored data as [] and writing it back on the next pass could overwrite corrupt/recoverable content. The repair should validate existing data and avoid claiming completion was saved when storage cannot be safely read; it must not reset valid progress.
+
+**Outcome:** PROG-12 audit complete. Confirmed a cross-level completion-writer resilience defect; no application code changed during this audit. Next: PROG-13 should implement a shared, non-destructive save path and migrate lesson/closing writers consistently, preserving exact keys and IDs.
+
+**Verification status:** Representative source patterns and shared-shell architecture PASS for audit coverage. Runtime malformed-storage behavior, actual completion saves, reload persistence and Android rendering remain NOT TESTED. No live deployment claim is made.
