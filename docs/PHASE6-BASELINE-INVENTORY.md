@@ -323,3 +323,8 @@ Revised the distractor wording in all eight questions of `c2/lesson-03.html` to 
 ### QA-011 C2 pilot batch 1 — post-repair checkpoint — 9 December 2026
 
 Applied targeted distractor revisions in C2 Lessons 03, 05, 06, 07, 09 and 11. Across 48 questions, static recheck confirms all 48 question records remain, all answer indexes are valid, and 0/48 correct answers are uniquely longest (47/48 before repair). No prompts, answer indexes, explanations, objectives or progress keys were changed. The estimated post-batch source rate is C2 119/192 (62.0%) and all-level 572/1,131 (50.6%); initial pre-repair rates remain recorded above as the baseline. QA-011 remains open; C1 is next priority. Runtime and expert language review remain pending.
+
+
+### QA-011 C2 pilot batch 2 — post-repair checkpoint — 9 December 2026
+
+Extended distractor revisions to C2 Lessons 12, 13, 14, 15, 16, 18, 19 and 20 (64 more questions). Static recheck across the combined 14 repaired C2 lessons confirms 112/112 question records, valid answer indexes and 0/112 uniquely-longest correct options; 107/112 had that cue before repair. Estimated current C2 rate is 59/192 (30.7%), and overall 512/1,131 (45.3%), based on subtracting only the documented repaired items from the initial baseline. QA-011 remains open for ten C2 lessons and all other levels. Structural length balance is not semantic validation; runtime and expert review remain pending.
