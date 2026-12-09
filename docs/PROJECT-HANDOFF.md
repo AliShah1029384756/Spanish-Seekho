@@ -794,3 +794,8 @@ The latest repository head is `2ca1d262e6bc424b44574243933d1d54b18e9bd3`. The cu
 The Spain Offices positive-path completion fix has now been verified on the deployed site: 6/6 quiz, completion indicator visible after submission and reload, and the A1 index reports Public offices as completed on this device. Pages workflow run 1403 passed for the application fix; documentation commit `2ca1d26` passed run 1404. This does not close programme-wide QA.
 
 **Current next task:** continue Phase 6.0 source inventory for all six level indexes, previous/next routes, progress keys/denominators and quiz schemas. Browser tests for malformed/non-array/write-failure storage, narrow mobile layout, accessibility, TTS and offline/PWA remain pending. See `docs/PHASE6-BASELINE-INVENTORY.md` and `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` for exact evidence and status.
+
+
+### Phase 6 source cross-check — 9 December 2026
+
+All six current level indexes were fetched and compared with the current repository tree. Core/closing link counts are A1 25+4, A2 23+4, B1–C2 24+4 each. All local HTML targets extracted from these six indexes resolve. All six indexes use their level-specific core and closing progress keys. A2's core progress counter is present now; the older baseline note that it was absent is superseded. Previous/next route graph and quiz inventory are the next source tasks; runtime/device gates remain open. See the latest Phase 6 baseline and master repair tracker entries.
