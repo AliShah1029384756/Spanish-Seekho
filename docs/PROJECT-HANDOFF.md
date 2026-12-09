@@ -824,3 +824,8 @@ A1's 25 pages include internal review lessons 08 and 19; the approved 24 core ou
 ### A1 communication outcome enrichment — 9 December 2026
 
 Strengthened A1 modules 22–24 inside existing pages: A1-15 now practises a simple day/time/place arrangement; A1-23 includes help and clarification phrases; A1-18 connects routine and neighbourhood description in a short model. No lesson was added or renumbered. Structural source checks passed; Spanish expert and live browser/TTS checks remain pending. See `docs/CURRICULUM-TRACKER.md`.
+
+
+### Phase 6 answer-index validation — 9 December 2026
+
+Structural quiz validation now covers all 144 core lesson files and both question schemas. Parsed question totals match each page's declared array count; every question has at least two options and each correct-answer index is in range. No structural mismatches were found. This does not verify semantic correctness or runtime behavior; content review and browser testing remain open. Details are recorded in the Phase 6 baseline and master repair tracker.
