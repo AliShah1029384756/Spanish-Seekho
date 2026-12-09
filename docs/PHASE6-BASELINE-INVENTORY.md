@@ -209,3 +209,25 @@ After the source fix and Pages deployment, a fresh browser session completed the
 - No application source was changed during this refresh. No learner data was reset or migrated.
 
 **Next Phase 6.0 task:** continue source-level route, progress-key and quiz inventory across all six levels, then reserve browser/device checks for a consolidated test session. Do not mark Phase 6.0 complete until its applicable runtime and live-site gates are evidenced.
+
+
+### 9.4 Six-level index route and progress-key source cross-check (9 December 2026)
+
+**Inspected source tree:** `c8ac0fdbc293122d1f392feaa26482f9bd1d213c`.
+
+Fetched all six current level index pages and compared their lesson/closing links against the recursive repository file tree.
+
+| Level | Core lesson links | Closing links | Core progress key | Closing progress key | Unresolved local HTML targets |
+|---|---:|---:|---|---|---:|
+| A1 | 25 | 4 | `ss-a1-done` | `ss-a1-end-done` | 0 |
+| A2 | 23 | 4 | `ss-a2-done` | `ss-a2-end-done` | 0 |
+| B1 | 24 | 4 | `ss-b1-done` | `ss-b1-end-done` | 0 |
+| B2 | 24 | 4 | `ss-b2-done` | `ss-b2-end-done` | 0 |
+| C1 | 24 | 4 | `ss-c1-done` | `ss-c1-end-done` | 0 |
+| C2 | 24 | 4 | `ss-c2-done` | `ss-c2-end-done` | 0 |
+
+**Results:** All six indexes expose their expected current core and four closing-module links, and every local HTML href extracted from those index pages resolves to a file in the repository tree. All six indexes reference distinct per-level core and closing progress keys. A2 currently **does** have a core progress counter reading `ss-a2-done`; this supersedes the older observation in section 7.1 that its core counter was absent. B2 intentionally presents its core and closing activity progress as one combined 28-activity counter; the other five indexes present separate core and closing progress.
+
+**Limit:** This is an index-to-file source check, not a full lesson-page previous/next navigation audit, browser route test, or proof that the stored progress values survive runtime reloads. It does not resolve the A2 23-page / 24-outcome curriculum mapping or A1 25-page / 24-outcome mapping.
+
+**Outcome:** Six-level index core/closing link inventory and local HTML target existence **PASS at source level**. Previous/next route graph, quiz schema/key inventory and browser/device regression remain **PENDING**.
