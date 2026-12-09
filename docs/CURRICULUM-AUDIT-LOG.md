@@ -56,7 +56,7 @@ Priority: **Critical / High / Medium / Low**.
 
 | ID | Scope | Finding | Proposed direction | Priority | Status |
 |---|---|---|---|---|---|
-| QA-011 | A1–C2 | Earlier reviewer reported longest-correct-option rates of A1 36%, A2 43%, B1 51%, B2 64%, C1 74%, C2 90%. Current source scan finds unique strictly-longest correct options at A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5% (method and scope documented below). | Item-level review and targeted option-length/distractor balancing; preserve natural Spanish and semantic validity | High | Measured; repair pending |
+| QA-011 | A1–C2 | Earlier reviewer reported longest-correct-option rates of A1 36%, A2 43%, B1 51%, B2 64%, C1 74%, C2 90%. Current source scan finds unique strictly-longest correct options at A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5%. | Item-level review and targeted option-length/distractor balancing; preserve natural Spanish and semantic validity | High | Baseline measured; C2 L03 pilot repaired; remaining items pending |
 | QA-012 | A1–C2 | Some distractors are invalid Spanish, allowing guessing without understanding | Prefer plausible, grammatically valid distractors that test the intended learning objective | High | Pending |
 | QA-013 | A1–C2 | Temporal-word clues such as `ayer` and `mañana` may make tense questions guessable | Review and diversify contexts so learners must understand tense/aspect | High | Pending |
 | QA-014 | A1 | Quizzes reportedly emphasize vocabulary recall over productive language use | Add appropriately scaffolded sentence construction, contextual completion and practical use | Medium | Pending |
@@ -467,3 +467,8 @@ A source scan measured the unique strictly-longest correct option in every numbe
 The current-source B2 result differs materially from the earlier reviewer report (49.5% vs 64%). Do not silently overwrite the reviewer finding: the content may have changed since that report, and the two measurements may use different tie/length rules. Reconcile the methods before treating the difference as a contradiction. The trend is still clear at C1/C2, where the correct option is uniquely longest in roughly seven or more questions per ten. The shared app shell randomises displayed option order while preserving original answer keys, which mitigates answer-position bias but does not mitigate answer-length cues.
 
 **Next action:** item-level content review, prioritising C2 then C1, followed by B1/B2 and A1/A2. Adjust only where distractors can be made comparably informative and grammatically plausible without making the correct answer ambiguous or the Spanish unnatural. Do not mass-pad distractors or change answer keys merely to equalise length.
+
+
+### QA-011 targeted pilot repair — C2 Lesson 03
+
+Updated only the distractor wording in all eight questions in `c2/lesson-03.html`. The distractors were made more plausible and closer in informational detail to the correct options; no prompt, correct-answer index, explanation, learning objective or progress key was changed. A repeat source-length check found **0/8 correct options uniquely longest**, compared with 8/8 before the repair. All eight question records remain present. This is a source-level check; browser interaction and expert language review remain pending. Use this as a controlled pilot for the next high-bias C2/C1 batches, not as a template for mechanically lengthening every distractor.
