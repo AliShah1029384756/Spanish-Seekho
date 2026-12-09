@@ -842,3 +842,8 @@ Static navigation review covered all 144 core lesson pages. Previous/next lesson
 ### Phase 6 answer-option length baseline — 9 December 2026
 
 Completed a source scan of all 1,131 numbered core quiz questions. The correct option is uniquely longest in A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8% and C2 86.5% (overall 54.7%). The shared app shell randomises answer positions, but length cues remain. QA-011 is measured, not fixed; next is item-level review, prioritising C2/C1 while preserving natural Spanish and plausible distractors. Earlier reviewer rates remain recorded because B2 differs materially and needs methodology reconciliation.
+
+
+### QA-011 pilot update — C2 Lesson 03
+
+Applied a controlled source-level distractor rewrite to all eight questions in C2 Lesson 03. Answer keys, prompts, explanations and progress behavior are unchanged; static recheck retained all eight questions and reduced uniquely-longest correct answers from 8/8 to 0/8. This is a pilot only. QA-011 remains open across the remaining 1,123 core quiz items; browser and expert Spanish review are pending.
