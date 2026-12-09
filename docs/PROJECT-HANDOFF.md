@@ -694,3 +694,13 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Every page writes to its matching level-specific core progress key, uses the expected lesson ID, and includes a duplicate-insertion guard. No structural key/ID mismatch was found.
 - No code change was warranted. This is a source-level structural inventory, not validation of every pedagogical completion condition or browser storage behavior.
 - Next: inspect the actual completion gates across all 144 lessons, then perform targeted runtime tests for pass/fail, reload persistence and visible progress counters. Runtime/device QA remains NOT TESTED.
+
+
+## PROG-04 — core lesson completion gate audit — 9 December 2026
+
+- Inspected quiz counts and actual score gates across all 144 core lessons.
+- A1 uses differentiated early checks and two starter checkpoints (7/10 and 9/12); A2 uses 4/6 in Lessons 01–07, a 9/12 checkpoint in Lesson 08, then 6/8. All B1–C2 lessons use 6/8 on eight questions.
+- No contradiction between the inspected score gates and their completion writers was confirmed; no code change was warranted.
+- Practical speaking/writing prompts are learner practice guidance, not automatically assessed by the quiz completion handlers.
+- This is source-level inspection only. Pedagogical review of question quality and browser/device pass/fail, reload-persistence and progress-counter testing remain pending. Runtime QA remains NOT TESTED.
+- Next: inspect any specific gate/content anomalies only if evidence warrants; otherwise move to focused runtime QA planning without repeating the completed 144-page inventory.
