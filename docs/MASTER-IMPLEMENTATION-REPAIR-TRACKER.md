@@ -983,3 +983,28 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Verification:** Shared helper and representative A1–C2 core/closing pages re-fetched from main. Sampled pages show helper calls and no direct parse/write of the corresponding completion keys. Source migration counts: 144 core + 24 closing. Browser/runtime tests with malformed localStorage, normal completion, reload persistence, Android display and live deployment remain NOT TESTED. No live deployment claim is made.
 
 **Outcome:** PROG-13 source implementation complete. Next: PROG-14 should perform a repository-wide residual-writer scan and targeted runtime test plan, then consolidate the remaining PROG-R1–R8 browser/device QA.
+
+
+### PROG-14 — residual completion-save caller audit (9 December 2026)
+
+**Scope checked:** repository code-search results for shared `window.ssSaveProgress` callers, followed by direct fetches of the current `main` versions of the surfaced closing-activity pages. This is a source audit; it does not replace browser/runtime QA.
+
+**Findings:**
+- The A1 and A2 project completion pages already check the helper's boolean result and show a failure message rather than claiming completion when saving fails.
+- The B1 project completion page also checks the helper result before showing its completion message.
+- A1 and A2 assessment pages and A1, A2 and B1 readiness pages called the helper but did not check its return value. Their UI could therefore report successful completion even when malformed progress data or a storage failure caused the helper to return `false`.
+- The B1 review page calls the helper after its review threshold; its score/result copy does not explicitly claim that progress was saved. No change was needed there.
+- No lesson IDs, module IDs, progress keys, score thresholds or saved draft formats needed changing.
+
+**Correction applied:** Added explicit failure handling to the five affected closing pages:
+- `a1/a1-assessment.html`
+- `a1/a1-readiness.html`
+- `a2/a2-assessment.html`
+- `a2/a2-readiness.html`
+- `b1/b1-readiness.html`
+
+Each page now displays a clear save-failure message and exits the completion handler when `ssSaveProgress` returns false. Success copy is shown only after the helper returns true. Existing draft autosave and completion storage remain unchanged.
+
+**Verification:** All five edited files were re-fetched from `main`; each contains the failure guard and the non-destructive save-failure message. The A1/A2 project and B1 project pages were also directly inspected and already had equivalent guards. This is source-level verification only. Runtime tests for malformed JSON, non-array values, storage write failures, successful completion, reload persistence, Android rendering and deployed live behavior remain **NOT TESTED**.
+
+**Outcome:** PROG-14 residual closing-activity caller corrections applied. Next: continue the remaining targeted source/runtime verification plan, then complete PROG-R1–R8 browser/device QA when an actual browser/device test session is available. Do not mark browser/device QA complete based on source inspection.
