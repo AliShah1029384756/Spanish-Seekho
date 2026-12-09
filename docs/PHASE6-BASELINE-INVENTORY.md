@@ -296,3 +296,20 @@ This validates structural consistency only. It does not establish that the selec
 **Shared A1 quiz shell:** Source review confirms answer-option shuffling moves the existing buttons without changing their original `data-a` answer keys; a retry button is appended after quiz submission; and the shared `ssSaveProgress` helper returns true only after a successful write, alerting on invalid existing data or storage failure without overwriting the prior data. This source inspection does not replace runtime keyboard, screen-reader, or browser testing.
 
 **Status:** Static navigation continuity and A1 shared-shell behavior reviewed. Live clicking across all 144 lessons, B1–C2 quiz runtime behavior, keyboard/accessibility and mobile interaction remain pending consolidated QA.
+
+
+### Answer-option length bias baseline — 9 December 2026
+
+Measured the uniquely longest correct option across every numbered core quiz: **1,131 questions scanned**. Using JavaScript string length on option text (quote delimiters excluded), and counting only cases where the correct option is strictly longer than every distractor (ties excluded), results are:
+
+| Level | Questions | Correct uniquely longest | Rate |
+|---|---:|---:|---:|
+| A1 | 189 | 57 | 30.2% |
+| A2 | 174 | 71 | 40.8% |
+| B1 | 192 | 96 | 50.0% |
+| B2 | 192 | 95 | 49.5% |
+| C1 | 192 | 134 | 69.8% |
+| C2 | 192 | 166 | 86.5% |
+| Total | 1,131 | 619 | 54.7% |
+
+The trend is strongest in C1/C2. The shared shell randomises displayed option order and preserves `data-a` answer identity, so answer-position patterns are mitigated; option-length cues are not. This is a structural signal only, not a psychometric or semantic distractor review. The earlier reviewer report differs, particularly for B2 (64% vs current 49.5%); methods and source versions may differ, so retain both records pending reconciliation. Repair should be item-level and prioritise C2/C1. Avoid padding distractors or weakening Spanish naturalness just to equalise character counts.
