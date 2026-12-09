@@ -739,3 +739,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Core Lesson 24 writes `lesson-24` to the core key. Closing Modules 25–28 write matching `module-25` through `module-28` IDs to the closing key; all inspected writers include duplicate-entry guards.
 - No source-level key/ID or total mismatch was found. No application code change was made.
 - Source wiring and representative writers: **PASS**. Browser-visible updates, interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
+
+
+## PROG-09 — C2 progress display review — 9 December 2026
+
+- Re-fetched current `c2/index.html`, core Lesson 24 and all four C2 closing activity pages.
+- C2 has separate core and closing counters: `ss-c2-done` capped at 24 and `ss-c2-end-done` capped at 4. Both text and progress-bar calculations use the corresponding denominator.
+- Core Lesson 24 writes `lesson-24` to the core key. Closing Modules 25–28 write matching module IDs to the closing key, with duplicate-entry guards.
+- No source-level counter/key/ID mismatch was found. No application code change was made.
+- Source wiring and representative writers: **PASS**. Browser-visible updates, interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
