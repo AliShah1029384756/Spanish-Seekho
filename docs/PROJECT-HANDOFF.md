@@ -804,3 +804,8 @@ All six current level indexes were fetched and compared with the current reposit
 ### Phase 6 previous/next navigation repair — 9 December 2026
 
 All 144 numbered core lesson pages were source-audited for sequential previous/next navigation. Eleven missing next links were found and repaired: C1 lessons 04, 08, 12, 16, 20–23; C2 lessons 04, 08, 12. Existing index, pathway, overview and review links were preserved. Source repair is applied; browser click-through after deployment remains pending. See `docs/PHASE6-BASELINE-INVENTORY.md` and `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` for evidence.
+
+
+### Phase 6 core quiz inventory — 9 December 2026
+
+All 144 numbered core lessons were source-audited for quiz question count, configured pass threshold, level progress key and shared save-helper usage. A1/A2 have documented early checkpoint variants; B1–C2 consistently use 8 questions with a 6/8 threshold. A1 feedback on lessons 01, 03–07 and 09 was corrected so the 4/6 passing score is not described as a failed/retry result. The shared helper already gives visible alerts for save failures. Answer-key semantic review and browser quiz interaction remain pending. See the Phase 6 baseline and master repair tracker.
