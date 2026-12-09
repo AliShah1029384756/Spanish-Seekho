@@ -47,10 +47,9 @@
   applyLanguage();
 
   if (!document.querySelector(".mobile-nav")) {
-    const inA2 = /\/a2(\/|$)/.test(location.pathname);
     const inB1 = /\/b1(\/|$)/.test(location.pathname);
     const inLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(location.pathname);
-    const a1base = inA2 ? "../a1/" : "";
+    const levelIndexPrefix = "";
     const practiceHref = inLaterLevel ? "../a1/practice.html" : "practice.html";
     const homeHref = "../index.html";
     const path = location.pathname;
@@ -61,9 +60,9 @@
     nav.setAttribute("aria-label", "Main navigation");
     nav.innerHTML =
       '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small>Home</small></a>' +
-      '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + a1base + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small>Learn</small></a>' +
+      '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small>Learn</small></a>' +
       '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small>Practice</small></a>' +
-      '<a href="' + a1base + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small>Progress</small></a>' +
+      '<a href="' + levelIndexPrefix + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small>Progress</small></a>' +
       '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small>Language</small></button>';
     document.body.append(nav);
     document.getElementById("navLanguage").addEventListener("click", openPicker);
