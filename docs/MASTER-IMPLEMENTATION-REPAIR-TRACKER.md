@@ -850,3 +850,14 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - A2's previously documented missing core-progress counter and B2's combined counter presentation are separate UI findings; do not silently treat either as a passed display test.
 
 **Outcome:** PROG-05 test preparation documented. No application source changed. All PROG-R1–R8 runtime checks remain **NOT TESTED** in this preparation step. Next: proceed with source-backed repair work only where a verified defect is outstanding; defer consolidated browser/device execution until the planned QA session.
+
+
+### PROG-06 — A2 core progress display re-verification (9 December 2026)
+
+**Historical finding:** the 29 November Phase 6 baseline recorded BASE-6-04 because the A2 index then appeared to lack a core-lesson progress counter.
+
+**Current source re-check:** fetched the current `a2/index.html` directly from `main` (blob SHA `83279eb306e54230ef4bbf61a0f4d12fa0e6f81d`). The current page contains the core progress UI (`progressText` and `progressBar`) and reads `ss-a2-done` to count unique IDs matching `lesson-\d{2}`, capped at 23. It also separately reads `ss-a2-end-done` for the four closing activities. The page loads the shared app shell.
+
+**Outcome:** BASE-6-04 is **not a current source defect**; the earlier baseline is historical and has been superseded by the current A2 index implementation. No code change made. Source inspection confirms the display and key wiring are present, but browser rendering, actual counter updates and reload persistence remain **NOT TESTED** under PROG-Runtime QA.
+
+**Next review:** B2 intentionally displays one combined 28-activity total, unlike levels that separate core and closing counters. Treat this as a presentation consistency question, not a defect, unless a concrete learner-impact or counting error is demonstrated.
