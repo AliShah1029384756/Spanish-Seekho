@@ -318,3 +318,8 @@ Created `docs/MASTER-EXECUTION-ROADMAP.md` as the end-to-end ten-phase programme
 - Spain Offices positive-path completion restoration has passed deployed browser verification (6/6, completion survives reload, A1 index shows completed). Pages run 1403 passed for the fix; run 1404 passed for the subsequent documentation commit.
 - Phase 6.0 remains open. Next: complete six-level route/previous-next, progress-key/denominator and quiz-schema source inventory; runtime malformed-storage, mobile, accessibility, TTS and offline checks remain pending.
 - Detailed evidence: `docs/PHASE6-BASELINE-INVENTORY.md`; repair log: `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`.
+
+
+### Phase 6.0 source-index checkpoint — 9 December 2026
+
+All six current level indexes now have a source cross-check against the repository tree: core/closing link counts are A1 25+4, A2 23+4, B1–C2 24+4; all extracted local HTML targets resolve. Each index uses its level-specific core and closing progress keys. A2's core progress counter is present in current source, superseding an older baseline note. Next source tasks: previous/next route graph and quiz inventory. Browser/device and offline gates remain pending.
