@@ -967,3 +967,19 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-12 audit complete. Confirmed a cross-level completion-writer resilience defect; no application code changed during this audit. Next: PROG-13 should implement a shared, non-destructive save path and migrate lesson/closing writers consistently, preserving exact keys and IDs.
 
 **Verification status:** Representative source patterns and shared-shell architecture PASS for audit coverage. Runtime malformed-storage behavior, actual completion saves, reload persistence and Android rendering remain NOT TESTED. No live deployment claim is made.
+
+
+### PROG-13 — shared non-destructive completion save (9 December 2026)
+
+**Scope changed:** shared a1/app-shell.js plus all 144 core lesson pages (A1 25, A2 23, B1–C2 24 each) and all 24 closing activity pages (review, project, assessment, readiness across six levels).
+
+**Implementation:**
+- Added window.ssSaveProgress(key, id) to the shared app shell. It reads the current value, accepts only a valid JSON array (or an absent key as a new empty array), preserves existing entries, avoids duplicate IDs, and confirms the localStorage write before returning true.
+- Malformed JSON, non-array JSON, and storage write failures are caught. The helper returns false and displays a clear warning; it does not replace unreadable data with an empty array or claim that the progress save succeeded.
+- Migrated all 144 core lesson completion writers to the shared helper while preserving their exact level keys, lesson IDs, score gates and existing completion UI behavior.
+- Migrated all 24 closing activity writers to the shared helper, preserving the existing module IDs and B2 semantic IDs (review, project, assessment, readiness). A1/A2 project writers use their canonical ss-a1-end-done / ss-a2-end-done keys.
+- Removed obsolete direct progress reads from A1/A2 project completion pages. No progress reset, migration, curriculum or quiz-threshold changes.
+
+**Verification:** Shared helper and representative A1–C2 core/closing pages re-fetched from main. Sampled pages show helper calls and no direct parse/write of the corresponding completion keys. Source migration counts: 144 core + 24 closing. Browser/runtime tests with malformed localStorage, normal completion, reload persistence, Android display and live deployment remain NOT TESTED. No live deployment claim is made.
+
+**Outcome:** PROG-13 source implementation complete. Next: PROG-14 should perform a repository-wide residual-writer scan and targeted runtime test plan, then consolidate the remaining PROG-R1–R8 browser/device QA.
