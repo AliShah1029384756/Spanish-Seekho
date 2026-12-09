@@ -645,3 +645,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - The C2 index status now distinguishes available source content from pending browser/device QA. The C2 review checkpoint and shared mobile Practice navigation were identified for correction in the 9 December follow-up batch; verify their latest commits and deployment before treating them as live-tested.
 - Real browser/device QA remains outstanding for mobile navigation, quiz interaction, Urdu RTL, accessibility, TTS, PWA installation, offline operation and cache-update behaviour. Source inspection alone must not be recorded as runtime verification.
 
+
+
+## NAV-03 implementation checkpoint — 9 December 2026
+
+- Added a visible sequential Next lesson link to A1 Lessons 01–24 and A2 Lessons 01–22. Existing previous/course/Home links were retained; lesson content, quizzes, progress keys and completion logic were not changed.
+- A1 Lesson 25 links directly to the existing A1 cumulative review activity; A2 Lesson 23 links directly to the existing A2 cumulative review activity. No out-of-range lesson links were added.
+- Source edits are committed and the detailed page/commit inventory is recorded in docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md under NAV-03.
+- **Not yet verified:** latest Pages workflow for this full batch, public route responses, mobile/browser navigation, and end-of-core learner flow. Do not describe NAV-03 as live until deployment and route checks pass.
+- Next: confirm deployment for the current main head; then continue the learner-journey source audit from course index → lesson → practice → progress → next lesson, reusing prior QA evidence and recording only new findings.
