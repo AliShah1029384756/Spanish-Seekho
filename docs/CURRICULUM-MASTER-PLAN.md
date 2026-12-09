@@ -153,7 +153,7 @@ The following is the approved proposed sequence. It is a planning map, not a sta
 27. A2 integrated listening, reading, speaking and writing assessment
 28. A2 final checkpoint, self-assessment and B1 readiness plan
 
-**Audit note:** 20 A2 lessons already exist according to the repository snapshot. Map them first; do not duplicate existing preferences, plans, travel, technology or everyday-problem content merely to fill the new map.
+**Audit note:** 23 A2 lesson pages currently exist. The 23-page count is not intended to equal the 24 approved core outcomes one-to-one; use the documented many-to-many mapping, preserve existing URLs and learner progress, and do not add a page merely to make the counts match.
 
 # B1 — Intermediate
 
