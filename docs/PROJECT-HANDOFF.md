@@ -832,3 +832,8 @@ Structural quiz validation now covers all 144 core lesson files and both questio
 
 
 **Navigation follow-up:** After Pages workflow #1458 passed, all 11 repaired C1/C2 lesson pages were re-fetched and their expected next hrefs confirmed (11/11). Browser click-through on the live site is still pending.
+
+
+### Phase 6 navigation checkpoint — 9 December 2026
+
+Static navigation review covered all 144 core lesson pages. Previous/next lesson paths follow the expected adjacent lesson sequence; course-entry and review transitions were checked, and all six level review targets exist in the repository. A1 shared quiz shell source was also checked for answer shuffling, retry handling and safe-save behavior. Runtime link traversal, mobile, keyboard/accessibility and B1–C2 quiz interaction remain open. See the Phase 6 baseline and master repair tracker.
