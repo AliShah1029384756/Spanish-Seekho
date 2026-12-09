@@ -1128,3 +1128,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - Parsed item count matched the question-array length on every page.
 - Checked every configured correct-answer index against the corresponding option count: zero out-of-range indexes found.
 - Scope is structural only; semantic answer correctness, distractor quality and browser interaction remain unverified.
+
+
+### CURR-A1-01 — Strengthen remaining A1 communication outcomes (9 December 2026)
+
+- Enriched existing A1-15 with a simple meeting arrangement using day/time/place (module 22).
+- Enriched existing A1-23 with formal help and clarification phrases, including asking someone to repeat or speak more slowly (module 23).
+- Enriched existing A1-18 with a connected five-sentence model combining daily routine and neighbourhood description (module 24).
+- No new page, renumbering, URL or progress-key change. Structural tag counts are balanced on all three pages. Qualified Spanish review, TTS and browser QA remain pending.
