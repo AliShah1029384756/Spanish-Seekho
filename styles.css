@@ -44,6 +44,8 @@
 .language-options button[aria-pressed=true]{border-color:var(--green);background:#f1f6ee}
 .language-options button[aria-pressed=true] b{color:var(--green)}
 html[dir="rtl"] .hero-copy,html[dir="rtl"] .section,html[dir="rtl"] .cta,html[dir="rtl"] footer{text-align:right}
+/* Keep Latin-script homepage learning content readable in Urdu RTL mode. */
+html[dir="rtl"] .word-card .spanish,html[dir="rtl"] .word-card .meaning,html[dir="rtl"] .word-card .pronounce{direction:ltr;unicode-bidi:isolate;text-align:left}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Spanish Seekho logo sizing */
