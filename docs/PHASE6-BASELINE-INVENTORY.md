@@ -231,3 +231,14 @@ Fetched all six current level index pages and compared their lesson/closing link
 **Limit:** This is an index-to-file source check, not a full lesson-page previous/next navigation audit, browser route test, or proof that the stored progress values survive runtime reloads. It does not resolve the A2 23-page / 24-outcome curriculum mapping or A1 25-page / 24-outcome mapping.
 
 **Outcome:** Six-level index core/closing link inventory and local HTML target existence **PASS at source level**. Previous/next route graph, quiz schema/key inventory and browser/device regression remain **PENDING**.
+
+
+### Previous/next lesson navigation audit and repair — 9 December 2026
+
+**Scope:** All 144 numbered core lesson pages across A1–C2 were fetched from the default branch and their `.lesson-nav` anchors inspected. Expected sequence is previous lesson `n-1` and next lesson `n+1`, with level entry/exit handled by the course pathway/review links. The first/last lesson boundaries were treated separately. The B2 lesson 01 link to the B1 pathway is an intentional cross-level pathway link, not a broken previous-lesson route.
+
+**Findings:** Eleven in-level next-lesson anchors were absent: C1 lessons 04, 08, 12, 16, 20, 21, 22, 23; C2 lessons 04, 08, 12. The affected pages still linked to their level index, but learners could not continue directly to the next numbered lesson from those pages. The C1/C2 indexes list all 24 lessons, so the missing sequential links were navigation gaps rather than absent lesson content.
+
+**Repair:** Added the expected next-lesson anchor to all eleven affected pages (C1 04→05, 08→09, 12→13, 16→17, 20→21, 21→22, 22→23, 23→24; C2 04→05, 08→09, 12→13). Existing previous links, index links, C1 overview link, and final review links were preserved. The C2 lesson 12 fix commit is `2a809e4193265863c14d687bd7c3a90408ceb304`; the other ten updates were applied in the preceding sequential write attempt.
+
+**Evidence level:** Repository source inspection and source edits only. A post-deploy browser click-through is still pending; this audit does not claim runtime browser verification. Continue with quiz schema/key/threshold inventory, then consolidate browser/mobile/accessibility/TTS/offline checks.
