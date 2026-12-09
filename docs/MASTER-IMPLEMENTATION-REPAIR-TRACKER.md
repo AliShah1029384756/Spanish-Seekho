@@ -877,3 +877,18 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-07 source review complete. No application code change warranted. B2 combined counter retained as an intentional presentation difference.
 
 **Verification status:** Source wiring and representative writer paths **PASS**. Browser-visible counter updates, actual completion interaction, reload persistence and Android layout remain **NOT TESTED** under the consolidated PROG-R1–R8 runtime plan. No live deployment claim is made.
+
+
+### PROG-08 — C1 progress display review (9 December 2026)
+
+**Scope checked:** current `c1/index.html`, representative core Lesson 24, and all four C1 closing activity writers.
+
+**Findings:**
+- C1 displays two independent counters: core progress (`ss-c1-done`, maximum 24) and closing-module progress (`ss-c1-end-done`, maximum 4). Both text counters and progress bars use the corresponding capped array length.
+- The representative core writer records `lesson-24` under `ss-c1-done`. The four closing writers record `module-25` through `module-28` under `ss-c1-end-done`, each with a duplicate-entry guard.
+- The index keys, totals and inspected writer IDs align with the completed PROG-02/03 inventories. No cross-level key, missing counter element or off-by-one mismatch was found.
+- Like other simple length-based displays, the index does not independently validate/deduplicate arbitrary manually altered localStorage arrays; inspected application writers guard duplicate additions and use controlled IDs. No demonstrated learner-facing defect justifies a speculative storage rewrite.
+
+**Outcome:** PROG-08 source review complete. No application code change warranted.
+
+**Verification status:** Counter elements, key wiring, totals and representative writer paths **PASS** at source level. Browser rendering, completion interaction, reload persistence and Android layout remain **NOT TESTED** under the consolidated PROG-R1–R8 runtime plan. No live deployment claim is made.
