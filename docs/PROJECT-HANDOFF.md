@@ -704,3 +704,13 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Practical speaking/writing prompts are learner practice guidance, not automatically assessed by the quiz completion handlers.
 - This is source-level inspection only. Pedagogical review of question quality and browser/device pass/fail, reload-persistence and progress-counter testing remain pending. Runtime QA remains NOT TESTED.
 - Next: inspect any specific gate/content anomalies only if evidence warrants; otherwise move to focused runtime QA planning without repeating the completed 144-page inventory.
+
+
+## PROG-05 — focused runtime QA preparation — 9 December 2026
+
+- Prepared a consolidated runtime test matrix after PROG-01–04, reusing the 28 November QA evidence rather than repeating completed source inventories.
+- Coverage: quiz fail/pass gates (including A1/A2 differentiated checkpoints), six-level progress writes, reload persistence, duplicate protection, preservation of existing learner data/language preference, closing activities, Android navigation/counters, and PWA offline/update behavior.
+- Representative coverage includes A1/A2 Lesson 01 and Lesson 08 checkpoints, one ordinary lesson in B1–C2, and one closing activity per level. This is targeted runtime testing, not a replacement for the completed 144-page source audits.
+- A2's previously recorded missing core-progress counter and B2's combined counter presentation remain separate UI findings; neither should be reported as a passed counter test.
+- No application source changed. PROG-R1–R8 remain **NOT TESTED**; no new browser/device results are claimed. Tests should be run together in a dedicated test profile/session without clearing or overwriting real learner progress.
+- Next: continue with evidence-backed source repairs only where a verified defect remains; defer the consolidated Android/browser/offline QA session until it can be run properly.
