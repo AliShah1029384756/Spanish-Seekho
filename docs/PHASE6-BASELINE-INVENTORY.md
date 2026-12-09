@@ -242,3 +242,17 @@ Fetched all six current level index pages and compared their lesson/closing link
 **Repair:** Added the expected next-lesson anchor to all eleven affected pages (C1 04→05, 08→09, 12→13, 16→17, 20→21, 21→22, 22→23, 23→24; C2 04→05, 08→09, 12→13). Existing previous links, index links, C1 overview link, and final review links were preserved. The C2 lesson 12 fix commit is `2a809e4193265863c14d687bd7c3a90408ceb304`; the other ten updates were applied in the preceding sequential write attempt.
 
 **Evidence level:** Repository source inspection and source edits only. A post-deploy browser click-through is still pending; this audit does not claim runtime browser verification. Continue with quiz schema/key/threshold inventory, then consolidate browser/mobile/accessibility/TTS/offline checks.
+
+
+### Core lesson quiz inventory — 9 December 2026
+
+**Scope:** Source-inspected the question-array structure, question count, pass threshold, level progress key and save-helper call in all 144 numbered core lessons.
+
+- **A1 (25 lessons):** lesson 02 has 5 questions; lessons 01, 03–07 and 09 have 6; lesson 08 has 10; lessons 10–18 and 20–25 have 8; lesson 19 has 12. Pass thresholds are 4/5 or 4/6 in the early lessons as configured, 7/10 at lesson 08, 6/8 in the later standard lessons, and 9/12 at lesson 19.
+- **A2 (23 lessons):** lessons 01–07 have 6 questions (pass 4/6); lesson 08 has 12 (pass 9/12); lessons 09–23 have 8 (pass 6/8).
+- **B1, B2, C1 and C2 (24 lessons each):** all 96 lessons have 8 questions and a 6/8 pass threshold.
+- All 144 lessons use the matching level progress key (`ss-a1-done` through `ss-c2-done`) and call the shared `window.ssSaveProgress` helper. The helper itself alerts when progress cannot be saved and leaves unreadable existing data unchanged.
+
+**Repair:** A1 lessons 01, 03–07 and 09 previously showed “review/try again” for 4/6 even though the configured pass threshold saved completion at 4/6. Updated the result feedback to show “Lesson passed — good work!” for 4/6, retaining “Excellent work!” for 5/6 or 6/6. A1 lesson 08 already had distinct “Excellent” (8+) and “checkpoint passed” (7+) feedback aligned with its 7/10 save threshold. No quiz answer keys or lesson content were changed.
+
+**Limits:** This is a static source inventory. It does not independently prove every answer key is pedagogically correct, that every quiz can be completed in a browser, or that pass/fail and storage behavior work on all devices. Runtime quiz interaction, accessibility, TTS, offline/PWA and mobile regression remain pending.
