@@ -371,3 +371,8 @@ Measured answer-option length bias across all 1,131 core quiz questions. Unique 
 ### QA-011 pilot repair — C2 Lesson 03 — 9 December 2026
 
 C2 Lesson 03 distractors were revised to improve plausibility and reduce answer-length cues. All eight question records remain and no correct-answer indexes were changed; unique-longest correct options fell from 8/8 to 0/8 on static recheck. Treat this as a pilot; continue item-level review across C2/C1, then other levels. Runtime and expert language QA remain pending.
+
+
+### QA-011 C2 pilot batch 1 — 9 December 2026
+
+Targeted distractor revisions completed in C2 Lessons 03, 05, 06, 07, 09 and 11 (48 items). Static validation found no invalid answer indexes and reduced uniquely-longest correct options from 47/48 to 0/48. No prompts or answer keys changed. Continue with remaining C2 and C1 items; QA-011 is not closed. Browser and expert-language QA remain open.
