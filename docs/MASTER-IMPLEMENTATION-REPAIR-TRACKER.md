@@ -659,3 +659,11 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - This was not a requested change. Treat as a regression requiring investigation against the user's intended/original logo.
 - **Do not replace, recolour, redesign, or otherwise modify logo assets without first establishing the intended original appearance.** Keep this item open; ask the user for the original logo/reference only if it is needed to restore accurately.
 - No logo asset was changed in this repair batch.
+
+
+### A11Y-01 — shared quiz answer semantics (9 December 2026)
+
+- Extended the shared `a1/app-shell.js` enhancement so dynamically rendered multiple-choice quiz groups across lesson pages receive an accessible group role/name where a question heading is present.
+- Each answer button exposes `aria-pressed` and the selected state is updated on answer selection. This complements the explicit C2 review fix; it does not convert the controls into native radio inputs.
+- Source commit: `6faa71c`.
+- Pending: audit all quiz templates for exceptions, keyboard and screen-reader testing, and real-device verification. Do not mark A11Y-01 closed on source inspection alone.
