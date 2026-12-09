@@ -266,3 +266,8 @@ A second static pass parsed all 144 lesson question arrays and checked each conf
 ### A1/A2 lesson-count reconciliation — 9 December 2026
 
 Do not force a one-page-per-outcome model. A1 currently has 25 numbered pages, including internal review/checkpoint lessons 08 and 19; the 24 approved core outcomes have a many-to-many mapping and some outcomes remain partial (notably simple arrangements, help/clarification dialogues and connected communication). The four A1 end-of-level activities are separate. A2 currently has 23 numbered pages; the curriculum tracker maps all 24 approved core outcomes across those pages, with some lessons supporting multiple outcomes. A2 lessons 08 and 19 are interim/review pages, while the four end-of-level activities remain separate. No page should be added, deleted or renumbered solely to equalize counts. Preserve routes and progress keys. Detailed mapping and remaining gaps are in `docs/CURRICULUM-TRACKER.md`.
+
+
+### A1 core-outcome enrichment — 9 December 2026
+
+Three existing A1 pages were enriched instead of adding or renumbering lessons: A1-15 now includes a simple day/time/place meeting arrangement; A1-23 adds formal help and clarification phrases; A1-18 adds a connected five-sentence model linking daily routine and neighbourhood. These strengthen the mapping to approved A1 modules 22, 23 and 24. Source structure checks passed (balanced `div` and `section` tags on all three edited pages). Qualified Spanish review and live browser/TTS testing remain pending. Detailed content and mapping are in `docs/CURRICULUM-TRACKER.md`.
