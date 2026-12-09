@@ -278,3 +278,6 @@ Three existing A1 pages were enriched instead of adding or renumbering lessons: 
 A follow-up parser check covered all 144 core lesson question arrays, including both observed schemas (object-based questions and tuple-based questions). For every lesson, the number of parsed question records matched the top-level question-array count. Every parsed question had at least two answer options, and every configured correct-answer index fell within the corresponding option array. **Result: 144/144 lesson files passed this structural check; no out-of-range answer indexes or question-count/parser mismatches were found.**
 
 This validates structural consistency only. It does not establish that the selected answer is semantically correct, that distractors are pedagogically sound, or that feedback/explanations are accurate. Those require content review and browser interaction. No answer keys were changed during this check.
+
+
+**Navigation repair re-check:** After the successful Pages workflow #1458, fetched all 11 repaired lesson files from the repository and confirmed each contains the expected next-lesson href and a `Next` label (11/11 source checks pass). This confirms the links are present in the deployed branch source. A real browser click-through on the live site remains a separate pending test.
