@@ -361,3 +361,8 @@ Completed structural validation of all 144 core quiz question arrays: question c
 ### Phase 6.0 navigation checkpoint — 9 December 2026
 
 Completed static previous/next navigation audit across all 144 core lessons; adjacent lesson routing and six level review destinations are consistent. Reviewed A1 shared quiz-shell answer shuffling, retry and safe-save behavior. Browser traversal, mobile, accessibility and runtime quiz checks remain pending.
+
+
+### Phase 6.0 assessment-quality checkpoint — 9 December 2026
+
+Measured answer-option length bias across all 1,131 core quiz questions. Unique strictly-longest correct-option rates rise from 30.2% in A1 to 86.5% in C2 (54.7% overall). This is a structural source metric; ties excluded. Shared option shuffling addresses answer-position bias, not length cues. Next: item-level review and careful C2/C1 distractor improvements; no bulk padding or unverified answer-key changes.
