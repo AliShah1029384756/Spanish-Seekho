@@ -221,11 +221,12 @@
     try {
       const raw = localStorage.getItem(key);
       const parsed = raw === null ? [] : JSON.parse(raw);
-      if (!Array.isArray(parsed)) return false;
+      if (!Array.isArray(parsed)) { alert("Progress could not be saved because existing progress data is unreadable. Your saved data was left unchanged."); return false; }
       if (!parsed.includes(id)) parsed.push(id);
       localStorage.setItem(key, JSON.stringify(parsed));
       return true;
     } catch (error) {
+      alert("Progress could not be saved on this device. Your existing saved data was left unchanged.");
       return false;
     }
   };
