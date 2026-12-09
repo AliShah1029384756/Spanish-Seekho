@@ -654,3 +654,10 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Source edits are committed and the detailed page/commit inventory is recorded in docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md under NAV-03.
 - **Not yet verified:** latest Pages workflow for this full batch, public route responses, mobile/browser navigation, and end-of-core learner flow. Do not describe NAV-03 as live until deployment and route checks pass.
 - Next: confirm deployment for the current main head; then continue the learner-journey source audit from course index → lesson → practice → progress → next lesson, reusing prior QA evidence and recording only new findings.
+
+
+## NAV-03 follow-up — B1–C2 final lesson review navigation — 9 December 2026
+
+- Extended the final-lesson-to-review handoff to B1, B2, C1 and C2: each Lesson 24 now links directly to its existing cumulative review activity. C2's outdated “Closing modules coming soon” message was replaced with the review link.
+- Detailed finding, exact commits and scope are recorded in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`.
+- These are source-level navigation repairs only. Do not claim live deployment or runtime QA until the corresponding Pages workflow and public routes are verified.
