@@ -765,3 +765,13 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Core and closing progress counts now deduplicate and accept only IDs valid for that level. B2's combined counter is bounded to 24 core + 4 closing activities, preventing totals above 28.
 - Existing valid storage keys and IDs are preserved; no progress reset or migration. Lesson-page writers were not changed.
 - Source verification after re-fetch: **PASS**. Browser tests with corrupted storage, completion/reload persistence and Android rendering: **NOT TESTED**. No live deployment claim is made.
+
+
+## PROG-12 — lesson-page completion writer resilience audit — 9 December 2026
+
+- Reviewed representative core completion handlers across A1–C2, including differentiated A1/A2 checkpoints and final core lessons; cross-checked against earlier exhaustive inventories of all 144 core lesson pages and 24 closing activity pages.
+- Core handlers sampled across all six levels directly parse localStorage and assume an array. Malformed JSON can throw during successful quiz submission; valid non-array JSON can fail on .includes() / .push().
+- Closing checkpoint handling is inconsistent: some sampled flows use try/catch, while others still parse directly or do not validate the array shape.
+- Existing progress keys, IDs, duplicate guards and quiz thresholds are not implicated. Shared a1/app-shell.js currently has no progress-save helper.
+- No app code changed in this audit. Next: PROG-13 should add a shared, non-destructive completion-save path and migrate writers without resetting valid progress. Invalid stored data must not be silently replaced with an empty array or shown as saved when it was not.
+- Source audit: PASS. Malformed-storage runtime behavior, completion interaction, reload persistence and Android rendering: NOT TESTED. No live deployment claim is made.
