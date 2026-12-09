@@ -1102,3 +1102,12 @@ Each page now displays a clear save-failure message and exits the completion han
 - All extracted local HTML hrefs in the six index pages resolve to repository files; no unresolved local HTML target was found.
 - All six indexes reference their own core and closing progress keys. A2 currently has a core progress counter using `ss-a2-done`; the older Phase 6 note that A2 lacked a core counter is superseded. B2's combined 28-activity display remains a presentation distinction, not a key collision.
 - This is source-only evidence. Previous/next route graph, quiz schemas, runtime storage, mobile, accessibility, TTS and offline checks remain pending. A2 23-file / 24-outcome and A1 25-file / 24-outcome mappings remain unresolved and must not be “fixed” by renumbering.
+
+
+### NAV-01 — Repair missing sequential lesson links (9 December 2026)
+
+- Audited `.lesson-nav` anchors across all 144 numbered core lessons in A1–C2.
+- Found 11 missing `Next lesson` anchors: C1 lessons 04, 08, 12, 16, 20–23 and C2 lessons 04, 08, 12. Their level indexes still listed all lessons; the gap was direct in-lesson navigation.
+- Added the correct next numbered lesson link on all 11 pages while preserving previous/index/overview/review links.
+- B2 lesson 01's link to the B1 pathway is intentional cross-level navigation and was not treated as a broken previous lesson.
+- Status: source repair applied; post-deploy browser click-through pending. Do not mark runtime verification complete until tested.
