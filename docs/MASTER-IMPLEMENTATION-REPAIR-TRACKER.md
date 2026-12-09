@@ -892,3 +892,18 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-08 source review complete. No application code change warranted.
 
 **Verification status:** Counter elements, key wiring, totals and representative writer paths **PASS** at source level. Browser rendering, completion interaction, reload persistence and Android layout remain **NOT TESTED** under the consolidated PROG-R1–R8 runtime plan. No live deployment claim is made.
+
+
+### PROG-09 — C2 progress display review (9 December 2026)
+
+**Scope checked:** current `c2/index.html`, core Lesson 24 and all four C2 closing activity writers.
+
+**Findings:**
+- C2 displays separate core and closing progress counters. Core reads `ss-c2-done`, caps the displayed count at 24 and calculates the bar against 24. Closing reads `ss-c2-end-done`, caps the displayed count at 4 and calculates the bar against 4.
+- Core Lesson 24 writes `lesson-24` to `ss-c2-done`. Closing Modules 25–28 write their matching `module-25` through `module-28` IDs to `ss-c2-end-done`; inspected writers use duplicate-entry guards.
+- Counter element IDs, storage keys, denominators and writer IDs align. No source-level off-by-one, missing element or cross-key mismatch was found.
+- The index caps displayed lengths but does not independently validate arbitrary manually altered localStorage contents. The inspected application writers use controlled IDs and duplicate guards; no demonstrated learner-facing defect justifies a speculative storage rewrite.
+
+**Outcome:** PROG-09 source review complete. No application code change warranted.
+
+**Verification status:** Counter elements, key wiring, totals and representative writer paths **PASS** at source level. Browser rendering, completion interaction, reload persistence and Android layout remain **NOT TESTED** under consolidated PROG-R1–R8 runtime QA. No live deployment claim is made.
