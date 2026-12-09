@@ -691,3 +691,11 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - The install handler still uses `cache.addAll(FILES)`, so a transient fetch failure during installation can still reject the batch. Navigation remains cache-first. Do not switch navigation to network-first until offline navigation and update behaviour have been exercised on a real device.
 - `manifest.webmanifest` still declares only the SVG app icon. PNG 192×192 and 512×512 variants remain an open compatibility improvement; no icon asset has been fabricated or replaced in this audit.
 - This is a source/tree audit only. Install, offline, update and icon rendering checks remain pending.
+
+
+### Deployment verification checkpoint — 9 December 2026
+
+- The current `main` branch head is `daa5517edb65b4c4c4be3ba7c16455f721540575` (PWA precache/icon audit record).
+- GitHub Pages workflow run `48228372457` for that exact head completed with **success**. This supersedes the earlier cancelled Pages runs for intermediate commits: the successful deployment builds the complete current `main` snapshot, including the earlier source repairs.
+- This confirms the Pages build/deployment workflow completed; it does not replace live browser checks for Practice navigation, C2 answer locking, Urdu RTL, offline/install behaviour, or social-card rendering.
+- Social preview remains SVG-only. The existing app icon remains SVG-only in the manifest. Both raster compatibility improvements remain open; no logo or icon artwork was modified.
