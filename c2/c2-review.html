@@ -9,7 +9,7 @@
 ["What follows self-assessment?",["A targeted learning plan","An unsupported claim","No practice"],0,"Self-assessment becomes useful when it leads to a specific next step, practice target and later review of evidence."]
 ];
 let a={};const z=document.getElementById("quiz");
-z.innerHTML=Q.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q[0]+'</b><div class="quiz-options">'+q[1].map((v,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+v+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'" aria-live="polite"></p></article>').join("");
+z.innerHTML=Q.map((q,i)=>'<article class="quiz-question"><b id="question'+i+'">'+(i+1)+'. '+q[0]+'</b><div class="quiz-options" role="group" aria-labelledby="question'+i+'">'+q[1].map((v,j)=>'<button type="button" aria-pressed="false" data-q="'+i+'" data-a="'+j+'">'+v+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'" aria-live="polite"></p></article>').join("");
 z.addEventListener("click",e=>{
   const b=e.target.closest("button[data-q]");
   if(!b||b.disabled)return;
@@ -18,6 +18,7 @@ z.addEventListener("click",e=>{
   a[question]=+b.dataset.a;
   z.querySelectorAll('[data-q="'+question+'"]').forEach(x=>{
     x.disabled=true;
+    x.setAttribute("aria-pressed",String(x===b));
     x.classList.toggle("selected",x===b);
   });
   if(Object.keys(a).length!==Q.length)return;
