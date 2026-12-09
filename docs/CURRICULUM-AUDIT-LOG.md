@@ -56,7 +56,7 @@ Priority: **Critical / High / Medium / Low**.
 
 | ID | Scope | Finding | Proposed direction | Priority | Status |
 |---|---|---|---|---|---|
-| QA-011 | A1–C2 | Earlier reviewer reported longest-correct-option rates of A1 36%, A2 43%, B1 51%, B2 64%, C1 74%, C2 90%. Current source scan finds unique strictly-longest correct options at A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5%. | Item-level review and targeted option-length/distractor balancing; preserve natural Spanish and semantic validity | High | Baseline measured; C2 L03 pilot repaired; remaining items pending |
+| QA-011 | A1–C2 | Initial current-source rates: A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5% uniquely-longest correct options. Six C2 pilot lessons now rechecked at 0/48. | Continue item-level review and targeted option-length/distractor balancing; preserve natural Spanish and semantic validity | High | Baseline measured; C2 pilot batch applied; remaining items pending |
 | QA-012 | A1–C2 | Some distractors are invalid Spanish, allowing guessing without understanding | Prefer plausible, grammatically valid distractors that test the intended learning objective | High | Pending |
 | QA-013 | A1–C2 | Temporal-word clues such as `ayer` and `mañana` may make tense questions guessable | Review and diversify contexts so learners must understand tense/aspect | High | Pending |
 | QA-014 | A1 | Quizzes reportedly emphasize vocabulary recall over productive language use | Add appropriately scaffolded sentence construction, contextual completion and practical use | Medium | Pending |
@@ -472,3 +472,10 @@ The current-source B2 result differs materially from the earlier reviewer report
 ### QA-011 targeted pilot repair — C2 Lesson 03
 
 Updated only the distractor wording in all eight questions in `c2/lesson-03.html`. The distractors were made more plausible and closer in informational detail to the correct options; no prompt, correct-answer index, explanation, learning objective or progress key was changed. A repeat source-length check found **0/8 correct options uniquely longest**, compared with 8/8 before the repair. All eight question records remain present. This is a source-level check; browser interaction and expert language review remain pending. Use this as a controlled pilot for the next high-bias C2/C1 batches, not as a template for mechanically lengthening every distractor.
+
+
+### QA-011 C2 pilot batch 1 — 9 December 2026
+
+Extended the controlled distractor repair to six C2 core lessons: `c2/lesson-03.html`, `lesson-05.html`, `lesson-06.html`, `lesson-07.html`, `lesson-09.html` and `lesson-11.html`. Across 48 questions, the static recheck confirms 48 question records, valid answer indexes, and **0/48 uniquely-longest correct options**, down from 47/48 in these same lessons before repair. Only distractor wording was changed; question prompts, correct-answer indexes, explanations, learning outcomes and progress keys were preserved.
+
+After this batch, the source-based C2 rate is estimated at 119/192 (62.0%) and the all-level rate at 572/1,131 (50.6%), assuming no other quiz edits beyond the six documented pages. The original baseline table above remains the pre-repair reference. QA-011 remains open: C2 still has unreviewed items, and C1 is the next priority. This is source validation only; browser quiz testing and qualified Spanish-language review are pending.
