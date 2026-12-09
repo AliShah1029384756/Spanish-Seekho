@@ -271,3 +271,10 @@ Do not force a one-page-per-outcome model. A1 currently has 25 numbered pages, i
 ### A1 core-outcome enrichment — 9 December 2026
 
 Three existing A1 pages were enriched instead of adding or renumbering lessons: A1-15 now includes a simple day/time/place meeting arrangement; A1-23 adds formal help and clarification phrases; A1-18 adds a connected five-sentence model linking daily routine and neighbourhood. These strengthen the mapping to approved A1 modules 22, 23 and 24. Source structure checks passed (balanced `div` and `section` tags on all three edited pages). Qualified Spanish review and live browser/TTS testing remain pending. Detailed content and mapping are in `docs/CURRICULUM-TRACKER.md`.
+
+
+### Answer-index structural validation — 9 December 2026
+
+A follow-up parser check covered all 144 core lesson question arrays, including both observed schemas (object-based questions and tuple-based questions). For every lesson, the number of parsed question records matched the top-level question-array count. Every parsed question had at least two answer options, and every configured correct-answer index fell within the corresponding option array. **Result: 144/144 lesson files passed this structural check; no out-of-range answer indexes or question-count/parser mismatches were found.**
+
+This validates structural consistency only. It does not establish that the selected answer is semantically correct, that distractors are pedagogically sound, or that feedback/explanations are accurate. Those require content review and browser interaction. No answer keys were changed during this check.
