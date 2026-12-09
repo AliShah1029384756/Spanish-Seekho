@@ -677,3 +677,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Sampled thresholds vary by activity (A1/A2 4/6; B1/B2/C1 6/8). This is not a mismatch by itself.
 - No confirmed defect was found in this sample, so no source changes were made. This is not a complete audit of every lesson/review writer or runtime storage test.
 - Still pending: full writer inventory, pass/fail + reload browser tests, malformed-storage handling and live progress counter verification.
+
+
+## PROG-02 — closing-activity completion writer inventory — 9 December 2026
+
+- Fetched and inspected all 24 closing activity pages (Modules 25–28) across A1–C2. No confirmed completion-key or ID mismatch was found.
+- A1/A2/B1/C1/C2 use the expected level-specific end-progress keys and module IDs. B2 uses semantic IDs (`review`, `project`, `assessment`, `readiness`) under its separate end key; its index intentionally combines both arrays into the 28-activity total.
+- C1's four pages do write `ss-c1-end-done`; the earlier apparent absence came from incomplete GitHub code-search indexing, not missing implementation.
+- No code change was warranted. Browser completion, reload persistence and visible counter updates remain NOT TESTED.
+- Next: complete the core-lesson writer inventory across all 144 pages, then run focused runtime tests.
