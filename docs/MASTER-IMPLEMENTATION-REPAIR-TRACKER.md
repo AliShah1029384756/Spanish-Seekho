@@ -781,3 +781,19 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** no confirmed closing-activity key/ID mismatch found across the 24 pages; no code change made. Source audit only; browser pass/fail, persistence and counter display remain NOT TESTED.
 
 **Remaining:** complete the core-lesson writer inventory for all 144 lesson pages, compare IDs against index counting rules, then perform targeted runtime tests for pass/fail and reload persistence.
+
+
+### PROG-03 — core lesson completion writer inventory (9 December 2026)
+
+**Scope checked:** all 144 core lesson pages: A1 (25), A2 (23), and B1–C2 (24 each). Files were fetched directly from the repository in level-wise batches.
+
+**Structural findings:**
+- Every A1 lesson writes to `ss-a1-done` with its matching `lesson-01` through `lesson-25` identifier.
+- Every A2 lesson writes to `ss-a2-done` with its matching `lesson-01` through `lesson-23` identifier.
+- Every B1/B2/C1/C2 lesson writes to its matching level key (`ss-b1-done`, `ss-b2-done`, `ss-c1-done`, `ss-c2-done`) and matching `lesson-01` through `lesson-24` identifier.
+- All 144 inspected pages contain a duplicate-insertion guard using `includes()` before saving the completion array.
+- No cross-level completion-key mismatch, missing lesson writer, or unexpected lesson ID was found in this structural inventory.
+
+**Outcome:** PROG-03 structural inventory complete (144/144). No code change was warranted. This result verifies the presence and alignment of writer keys, IDs and duplicate guards; it does **not** prove that each lesson's pedagogical completion gate is appropriate or that localStorage works at runtime.
+
+**Remaining:** audit the actual completion conditions/gates across all 144 lessons, then test representative pass/fail flows, reload persistence and visible progress counters in a browser/device. Keep runtime status NOT TESTED until exercised.
