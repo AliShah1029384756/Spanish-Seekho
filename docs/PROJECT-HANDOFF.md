@@ -748,3 +748,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Core Lesson 24 writes `lesson-24` to the core key. Closing Modules 25–28 write matching module IDs to the closing key, with duplicate-entry guards.
 - No source-level counter/key/ID mismatch was found. No application code change was made.
 - Source wiring and representative writers: **PASS**. Browser-visible updates, interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
+
+
+## PROG-10 — six-level consolidated progress comparison — 9 December 2026
+
+- Compared current A1–C2 index totals, core/closing storage keys, counter presentation and calculation patterns against the completed writer inventories.
+- Core totals: A1 25, A2 23, B1–C2 24 each. Every level has four closing activities and separate core/closing storage keys.
+- B2 intentionally combines the two sets into one 28-activity counter; its closing IDs are semantic (`review`, `project`, `assessment`, `readiness`). No key mismatch found.
+- Found one presentation inconsistency: A1/A2 showed closing completion text without a visual progress bar, while B1/C1/C2 showed both. Added matching closing bars to A1 and A2 using existing styling and the four-activity denominator. No storage or curriculum changes.
+- Source comparison and edit structure: **PASS**. Browser rendering, live completion updates, persistence, Android layout and offline behavior: **NOT TESTED**. No live deployment claim is made.
