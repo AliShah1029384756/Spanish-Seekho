@@ -1093,3 +1093,12 @@ Each page now displays a clear save-failure message and exits the completion han
 **Outcome:** The Spain Offices positive-path completion, reload restoration, and A1 index status are now **PASS on the deployed live site**. The correction is confirmed beyond source inspection.
 
 **Limitations / remaining QA:** This one scenario's positive path does not establish that all six scenarios have been individually completed and reloaded. Malformed JSON, valid non-array storage, storage write/quota failure, duplicate completion, narrow mobile viewport, keyboard/accessibility, audio playback and broader all-level browser checks remain **PENDING**. Do not mark PROG-R1–R8 fully complete.
+
+
+### PROG-R source follow-up — six-level index link and key cross-check (9 December 2026)
+
+- Fetched all six current level index pages and compared their core lesson and closing-module links against the current recursive Git tree.
+- A1: 25 core + 4 closing; A2: 23 + 4; B1–C2: 24 + 4 each.
+- All extracted local HTML hrefs in the six index pages resolve to repository files; no unresolved local HTML target was found.
+- All six indexes reference their own core and closing progress keys. A2 currently has a core progress counter using `ss-a2-done`; the older Phase 6 note that A2 lacked a core counter is superseded. B2's combined 28-activity display remains a presentation distinction, not a key collision.
+- This is source-only evidence. Previous/next route graph, quiz schemas, runtime storage, mobile, accessibility, TTS and offline checks remain pending. A2 23-file / 24-outcome and A1 25-file / 24-outcome mappings remain unresolved and must not be “fixed” by renumbering.
