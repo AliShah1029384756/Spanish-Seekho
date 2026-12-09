@@ -366,3 +366,8 @@ Completed static previous/next navigation audit across all 144 core lessons; adj
 ### Phase 6.0 assessment-quality checkpoint — 9 December 2026
 
 Measured answer-option length bias across all 1,131 core quiz questions. Unique strictly-longest correct-option rates rise from 30.2% in A1 to 86.5% in C2 (54.7% overall). This is a structural source metric; ties excluded. Shared option shuffling addresses answer-position bias, not length cues. Next: item-level review and careful C2/C1 distractor improvements; no bulk padding or unverified answer-key changes.
+
+
+### QA-011 pilot repair — C2 Lesson 03 — 9 December 2026
+
+C2 Lesson 03 distractors were revised to improve plausibility and reduce answer-length cues. All eight question records remain and no correct-answer indexes were changed; unique-longest correct options fell from 8/8 to 0/8 on static recheck. Treat this as a pilot; continue item-level review across C2/C1, then other levels. Runtime and expert language QA remain pending.
