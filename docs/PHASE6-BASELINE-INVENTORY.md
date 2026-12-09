@@ -256,3 +256,8 @@ Fetched all six current level index pages and compared their lesson/closing link
 **Repair:** A1 lessons 01, 03–07 and 09 previously showed “review/try again” for 4/6 even though the configured pass threshold saved completion at 4/6. Updated the result feedback to show “Lesson passed — good work!” for 4/6, retaining “Excellent work!” for 5/6 or 6/6. A1 lesson 08 already had distinct “Excellent” (8+) and “checkpoint passed” (7+) feedback aligned with its 7/10 save threshold. No quiz answer keys or lesson content were changed.
 
 **Limits:** This is a static source inventory. It does not independently prove every answer key is pedagogically correct, that every quiz can be completed in a browser, or that pass/fail and storage behavior work on all devices. Runtime quiz interaction, accessibility, TTS, offline/PWA and mobile regression remain pending.
+
+
+### Quiz answer-index structural validation — 9 December 2026
+
+A second static pass parsed all 144 lesson question arrays and checked each configured correct-answer index against that question's option count. The number of parsed question items matched the declared question-array length on every page, and no out-of-range answer index was found. This confirms structural index validity only; it does **not** establish that the selected answer is semantically correct, that distractors are unambiguous, or that quiz interaction works in a browser. Those remain separate content-review and runtime-test gates.
