@@ -683,3 +683,11 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - The homepage's dynamically rendered five-word vocabulary cards were not covered by that course-only rule. Added explicit LTR direction, bidi isolation and left alignment for Spanish words, English meanings and Roman Urdu pronunciation in Urdu mode.
 - CSS source commit: `4b37f4b`.
 - Pending: verify homepage language switching on an actual mobile browser, including Urdu script pronunciation, mixed punctuation and layout. This is a targeted source repair, not full RTL QA.
+
+
+### PWA-01 / PWA-02 — precache and install-icon source audit (9 December 2026)
+
+- Compared all 195 paths in the current `sw.js` precache list against the complete recursive `main` repository tree. All 195 paths currently exist; no missing precache file was found.
+- The install handler still uses `cache.addAll(FILES)`, so a transient fetch failure during installation can still reject the batch. Navigation remains cache-first. Do not switch navigation to network-first until offline navigation and update behaviour have been exercised on a real device.
+- `manifest.webmanifest` still declares only the SVG app icon. PNG 192×192 and 512×512 variants remain an open compatibility improvement; no icon asset has been fabricated or replaced in this audit.
+- This is a source/tree audit only. Install, offline, update and icon rendering checks remain pending.
