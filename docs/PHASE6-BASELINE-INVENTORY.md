@@ -261,3 +261,8 @@ Fetched all six current level index pages and compared their lesson/closing link
 ### Quiz answer-index structural validation — 9 December 2026
 
 A second static pass parsed all 144 lesson question arrays and checked each configured correct-answer index against that question's option count. The number of parsed question items matched the declared question-array length on every page, and no out-of-range answer index was found. This confirms structural index validity only; it does **not** establish that the selected answer is semantically correct, that distractors are unambiguous, or that quiz interaction works in a browser. Those remain separate content-review and runtime-test gates.
+
+
+### A1/A2 lesson-count reconciliation — 9 December 2026
+
+Do not force a one-page-per-outcome model. A1 currently has 25 numbered pages, including internal review/checkpoint lessons 08 and 19; the 24 approved core outcomes have a many-to-many mapping and some outcomes remain partial (notably simple arrangements, help/clarification dialogues and connected communication). The four A1 end-of-level activities are separate. A2 currently has 23 numbered pages; the curriculum tracker maps all 24 approved core outcomes across those pages, with some lessons supporting multiple outcomes. A2 lessons 08 and 19 are interim/review pages, while the four end-of-level activities remain separate. No page should be added, deleted or renumbered solely to equalize counts. Preserve routes and progress keys. Detailed mapping and remaining gaps are in `docs/CURRICULUM-TRACKER.md`.
