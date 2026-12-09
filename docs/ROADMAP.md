@@ -338,3 +338,8 @@ Completed static quiz inventory across all 144 core lessons: question counts, pa
 ### Phase 6.0 quiz-structure checkpoint — 9 December 2026
 
 Completed structural validation of all 144 core lesson question arrays: question item counts match and no correct-answer index falls outside its option list. Semantic answer-key review and runtime quiz testing remain open.
+
+
+### Curriculum count reconciliation — 9 December 2026
+
+A1 25 pages and A2 23 pages are repository page counts, not required CEFR outcome counts. A1 includes two internal review pages and has a few partial core outcomes; A2's 23 pages map across all 24 approved core outcomes. Do not add, delete or renumber lessons merely to force equal counts. Next curriculum task is targeted enrichment of A1's remaining partial outcomes after detailed content review.
