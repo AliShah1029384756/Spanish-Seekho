@@ -1164,3 +1164,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - Shared app-shell option shuffling mitigates answer-position bias, but not answer-length cues.
 - Earlier reviewer results remain in the audit log; B2 differs (64% earlier vs 49.5% current), requiring methodology/source-version reconciliation.
 - Status: baseline measured; item-level review and targeted distractor repair pending. Prioritise C2/C1. Preserve natural, valid Spanish; do not mass-pad options or alter keys without semantic verification.
+
+
+### QA-011-PILOT — C2 Lesson 03 distractor repair (9 December 2026)
+
+- Revised distractors in all eight quiz questions to improve plausibility and balance option length.
+- Preserved every question prompt, answer index, explanation and progress behavior.
+- Static validation: 8/8 question records retained; unique-longest correct options reduced from 8/8 to 0/8.
+- Status: source change committed; runtime/browser and expert language review pending. QA-011 remains open for the rest of the bank.
