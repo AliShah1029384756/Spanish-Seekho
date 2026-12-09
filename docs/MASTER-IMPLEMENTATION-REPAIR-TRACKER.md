@@ -813,3 +813,40 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-04 gate inventory complete (144/144). No confirmed defect justified a code change. This is source-level logic inspection, not an assessment of the academic validity of every quiz item or proof of runtime behavior.
 
 **Remaining:** content/pedagogical review of quiz quality and task expectations; browser/device tests for pass/fail, reload persistence and progress-counter display. Runtime status remains NOT TESTED.
+
+
+### PROG-05 — focused runtime QA preparation (9 December 2026)
+
+**Purpose:** prepare one consolidated browser/Android test cycle after the completed PROG-01–04 source audits. This is a test plan only; no runtime tests were executed in this step.
+
+**Existing evidence reused (28 November QA):**
+- A1/A2 runtime checks were previously recorded PASS.
+- B1's 28 routes returned HTTP 200; quiz, progress, navigation, speech and Urdu RTL checks were recorded PASS.
+- B2 structure/deployment was recorded PASS, while deep content QA was not tested.
+- C1/C2 had structure/basic live checks recorded PASS, but full interaction/mobile/RTL coverage was limited.
+- Prior offline checks were source/presence checks only. They do not prove real offline operation.
+- These older results are retained as historical evidence; they do not verify the 9 December navigation/progress changes.
+
+**Focused runtime test matrix:**
+
+| Test ID | Coverage | Procedure | Expected evidence |
+|---|---|---|---|
+| PROG-R1 | Quiz fail/pass | On a representative core lesson, submit a failing attempt, then a passing attempt. Include an early A1/A2 threshold sample and a standard 6/8 sample. | Failure does not mark completion; passing threshold marks the lesson once. |
+| PROG-R2 | Six-level write-path | Exercise one representative core lesson in A1, A2, B1, B2, C1 and C2. | Each level updates only its own existing core key and expected lesson ID. |
+| PROG-R3 | Reload persistence | Reload after a successful completion and revisit the course index. | Completion remains saved and the displayed counter reflects it. |
+| PROG-R4 | Duplicate protection | Reopen/recomplete an already completed lesson where the UI permits it. | No duplicate completion entry or inflated count. |
+| PROG-R5 | Existing learner-data preservation | Begin with non-empty progress and language preference; complete one additional lesson. | Existing entries and language preference remain intact; only the intended new completion is added. No reset/migration is performed. |
+| PROG-R6 | Closing activities | Exercise one representative closing activity per level, respecting each activity's own completion criteria and B2 semantic IDs. | Correct level-specific end key/identifier is saved once and the index reflects it. |
+| PROG-R7 | Mobile navigation/counters | On Android portrait, tap Learn, Progress, Practice and Next lesson; inspect visible progress displays. | Correct level-local destinations, Progress anchor, shared Practice destination and next-step route. Record any missing counter UI as a separate source/UI issue, not a runtime pass. |
+| PROG-R8 | Offline/PWA | Install or load once online, then test cached homepage, index and representative lesson while offline; reconnect and check update behavior. | Cached routes open offline; reconnect/update does not erase learner progress. Record browser/device and cache version. |
+
+**Representative page selection:** include A1 Lesson 01 plus its Lesson 08 checkpoint; A2 Lesson 01 plus its Lesson 08 checkpoint; one ordinary lesson in B1–C2; and one closing activity per level. The standard 6/8 gate and differentiated A1/A2 checkpoint gates must both be represented. This is targeted runtime coverage, not a repeat of the 144-page source inventory.
+
+**Safety and execution rules:**
+- Use a dedicated test browser profile or clearly identified test progress where possible; do not clear or overwrite a learner's real progress.
+- Capture before/after progress-key values, visible counter, route, browser/device and result for each test.
+- Keep PASS / FAIL / NOT TESTED explicit. A source check, HTTP response or successful Pages workflow is not a substitute for interaction testing.
+- Run the Android/mobile and offline checks in the same consolidated session. User is not being asked to execute tests now.
+- A2's previously documented missing core-progress counter and B2's combined counter presentation are separate UI findings; do not silently treat either as a passed display test.
+
+**Outcome:** PROG-05 test preparation documented. No application source changed. All PROG-R1–R8 runtime checks remain **NOT TESTED** in this preparation step. Next: proceed with source-backed repair work only where a verified defect is outstanding; defer consolidated browser/device execution until the planned QA session.
