@@ -323,3 +323,8 @@ Created `docs/MASTER-EXECUTION-ROADMAP.md` as the end-to-end ten-phase programme
 ### Phase 6.0 source-index checkpoint — 9 December 2026
 
 All six current level indexes now have a source cross-check against the repository tree: core/closing link counts are A1 25+4, A2 23+4, B1–C2 24+4; all extracted local HTML targets resolve. Each index uses its level-specific core and closing progress keys. A2's core progress counter is present in current source, superseding an older baseline note. Next source tasks: previous/next route graph and quiz inventory. Browser/device and offline gates remain pending.
+
+
+### Phase 6.0 navigation checkpoint — 9 December 2026
+
+Completed source audit of previous/next navigation across all 144 core lessons. Repaired 11 missing next-lesson links across C1 and C2 (C1: 04, 08, 12, 16, 20–23; C2: 04, 08, 12). Browser click-through and all remaining runtime/device gates remain pending. Next source task: quiz schema, answer-key, pass-threshold and progress-handler inventory.
