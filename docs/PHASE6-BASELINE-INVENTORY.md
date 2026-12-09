@@ -12,7 +12,7 @@
 
 ## 1. Programme structure observed
 
-The recursive Git tree contained **221 files** at the inspected commit.
+The recursive Git tree contained **221 entries** at the inspected commit: **212 file blobs and 9 directory tree entries**. The earlier wording '221 files' was imprecise.
 
 | Level | Core lesson HTML files | Separate closing modules | Notes |
 |---|---:|---:|---|
@@ -173,3 +173,39 @@ This is a boundary sample, not a full previous/next route audit or runtime test.
 - Replaced the contradictory eyebrow label `CEFR C2 · IN DEVELOPMENT` with `CEFR C2 · CONTENT AVAILABLE · QA PENDING`.
 - This distinguishes source availability from unfinished browser/device QA; it does not claim CEFR accreditation or runtime validation.
 - Only the visible status label changed. Lesson routes, progress keys, completion logic and curriculum content were not changed.
+
+
+## 9. Current source inventory refresh and live progress QA (9 December 2026)
+
+**Current repository head inspected:** `2ca1d262e6bc424b44574243933d1d54b18e9bd3` — `Record live verification of Spain Life completion restoration`.
+
+### 9.1 Recursive Git tree reconciliation
+
+The current recursive tree contains **229 entries: 220 file blobs and 9 directory entries**. Compared with the original baseline commit `c2b81831356397c5bee04a45847a4544de725c21`, no paths were removed; eight files were added (the social-preview asset and seven UX/pronunciation/Phase 6 documentation files). The difference between 221 and 229 is therefore explained by eight additions; the earlier count is clarified above as tree entries, not files.
+
+| Level | Core lesson files | Core numbering | Closing modules | Other level HTML pages |
+|---|---:|---|---:|---:|
+| A1 | 25 | 01–25 | 4 | 8 |
+| A2 | 23 | 01–23 | 4 | 1 |
+| B1 | 24 | 01–24 | 4 | 1 |
+| B2 | 24 | 01–24 | 4 | 1 |
+| C1 | 24 | 01–24 | 4 | 1 |
+| C2 | 24 | 01–24 | 4 | 1 |
+| **Total** | **144** | — | **24** | **13** |
+
+The six level folders contain 183 HTML files in total. The extra pages include level indexes and A1 practice/Spain Life pages; they are not additional core or closing modules. The A2 23-file inventory remains a mapping issue against the approved 24 core outcomes; do not invent a Lesson 24 or renumber anything.
+
+### 9.2 Live positive-path verification after restoration fix
+
+After the source fix and Pages deployment, a fresh browser session completed the Spain Offices quiz (6/6), confirmed `✦ Done!`, reloaded the page and confirmed the completion indicator and score remained visible. The A1 index displayed `Completed on this device ✓` for Public offices. Other five Spain Life cards remained open in that fresh test context.
+
+**Deployment evidence:** Pages workflow run **1403** for commit `35b9c1f6ab386dd73f06630413bb6691efe363ae` completed successfully. The subsequent documentation-only commit `2ca1d262e6bc424b44574243933d1d54b18e9bd3` also passed Pages workflow run **1404** (completed/success).
+
+### 9.3 Scope and remaining gates
+
+- **PASS:** current recursive source-tree inventory and core/closing file counts.
+- **PASS:** Spain Offices positive quiz completion, page reload restoration and A1 index status on deployed live site.
+- **PENDING:** all-level index link and previous/next route comparison; full quiz schema/key/threshold inventory; complete localStorage key and progress denominator reconciliation; A2 23-file-to-24-outcome mapping; malformed/non-array/write-failure storage tests; mobile/Android, keyboard/accessibility, TTS and offline/PWA runtime checks.
+- No application source was changed during this refresh. No learner data was reset or migrated.
+
+**Next Phase 6.0 task:** continue source-level route, progress-key and quiz inventory across all six levels, then reserve browser/device checks for a consolidated test session. Do not mark Phase 6.0 complete until its applicable runtime and live-site gates are evidenced.
