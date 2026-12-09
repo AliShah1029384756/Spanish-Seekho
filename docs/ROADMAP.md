@@ -333,3 +333,8 @@ Completed source audit of previous/next navigation across all 144 core lessons. 
 ### Phase 6.0 quiz checkpoint — 9 December 2026
 
 Completed static quiz inventory across all 144 core lessons: question counts, pass thresholds, progress keys and safe-save helper calls. Corrected A1 result messaging on lessons 01, 03–07 and 09 to match the 4/6 pass threshold. Next: targeted answer-key/quiz logic review, followed by consolidated browser, mobile, accessibility, TTS and offline tests. Source audit is not a substitute for runtime testing.
+
+
+### Phase 6.0 quiz-structure checkpoint — 9 December 2026
+
+Completed structural validation of all 144 core lesson question arrays: question item counts match and no correct-answer index falls outside its option list. Semantic answer-key review and runtime quiz testing remain open.
