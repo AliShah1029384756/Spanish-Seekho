@@ -1111,3 +1111,12 @@ Each page now displays a clear save-failure message and exits the completion han
 - Added the correct next numbered lesson link on all 11 pages while preserving previous/index/overview/review links.
 - B2 lesson 01's link to the B1 pathway is intentional cross-level navigation and was not treated as a broken previous lesson.
 - Status: source repair applied; post-deploy browser click-through pending. Do not mark runtime verification complete until tested.
+
+
+### QUIZ-01 — Core quiz schema/threshold inventory and A1 feedback alignment (9 December 2026)
+
+- Source-audited question count, configured pass threshold, per-level progress key and shared save-helper use across all 144 core lessons.
+- A1 and A2 contain early 5/6/10/12-question variants; B1–C2 consistently use 8 questions per lesson. Full distribution and thresholds are recorded in `docs/PHASE6-BASELINE-INVENTORY.md`.
+- All 144 pages use the correct level key and call `window.ssSaveProgress`; the shared helper provides visible alert feedback on write/parse failure.
+- Fixed inconsistent A1 feedback on lessons 01, 03–07 and 09: the 4/6 pass score now receives pass messaging instead of “review/try again”, matching the existing completion threshold. No answer keys changed.
+- Status: static inventory and source feedback repair applied. Semantic answer-key review and browser quiz interaction remain pending.
