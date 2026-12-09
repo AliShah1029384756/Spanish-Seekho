@@ -1120,3 +1120,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - All 144 pages use the correct level key and call `window.ssSaveProgress`; the shared helper provides visible alert feedback on write/parse failure.
 - Fixed inconsistent A1 feedback on lessons 01, 03–07 and 09: the 4/6 pass score now receives pass messaging instead of “review/try again”, matching the existing completion threshold. No answer keys changed.
 - Status: static inventory and source feedback repair applied. Semantic answer-key review and browser quiz interaction remain pending.
+
+
+### QUIZ-02 — Answer-index structural validation (9 December 2026)
+
+- Parsed all 144 core lesson question arrays.
+- Parsed item count matched the question-array length on every page.
+- Checked every configured correct-answer index against the corresponding option count: zero out-of-range indexes found.
+- Scope is structural only; semantic answer correctness, distractor quality and browser interaction remain unverified.
