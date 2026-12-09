@@ -686,3 +686,11 @@ This dated addendum supersedes older snapshot statements above where they confli
 - C1's four pages do write `ss-c1-end-done`; the earlier apparent absence came from incomplete GitHub code-search indexing, not missing implementation.
 - No code change was warranted. Browser completion, reload persistence and visible counter updates remain NOT TESTED.
 - Next: complete the core-lesson writer inventory across all 144 pages, then run focused runtime tests.
+
+
+## PROG-03 — core lesson completion writer inventory — 9 December 2026
+
+- Completed direct source inspection of all 144 core lesson pages: A1 25, A2 23, and B1–C2 24 each.
+- Every page writes to its matching level-specific core progress key, uses the expected lesson ID, and includes a duplicate-insertion guard. No structural key/ID mismatch was found.
+- No code change was warranted. This is a source-level structural inventory, not validation of every pedagogical completion condition or browser storage behavior.
+- Next: inspect the actual completion gates across all 144 lessons, then perform targeted runtime tests for pass/fail, reload persistence and visible progress counters. Runtime/device QA remains NOT TESTED.
