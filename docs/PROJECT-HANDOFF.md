@@ -730,3 +730,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Closing activities use the established semantic IDs `review`, `project`, `assessment` and `readiness`. The inspected core and closing writers use the correct keys and duplicate-entry guards.
 - No counting mismatch was demonstrated; this is a presentation difference from levels with separate core/closing displays. No application code change was made.
 - Source wiring and representative writer paths: **PASS**. Browser-visible updates, completion interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
+
+
+## PROG-08 — C1 progress display review — 9 December 2026
+
+- Re-fetched current `c1/index.html`, representative core Lesson 24 and all four C1 closing activity pages.
+- C1 correctly presents separate core and closing counters: `ss-c1-done` capped at 24 and `ss-c1-end-done` capped at 4. Their progress bars use the same respective capped values.
+- Core Lesson 24 writes `lesson-24` to the core key. Closing Modules 25–28 write matching `module-25` through `module-28` IDs to the closing key; all inspected writers include duplicate-entry guards.
+- No source-level key/ID or total mismatch was found. No application code change was made.
+- Source wiring and representative writers: **PASS**. Browser-visible updates, interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
