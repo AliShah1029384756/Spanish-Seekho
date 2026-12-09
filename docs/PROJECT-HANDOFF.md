@@ -633,3 +633,15 @@ Added `docs/SPAIN-SPANISH-FEATURE-MAP.md` covering the verified introduction/reu
 ### MIR-041–046 — current status
 
 The sampled obligation, gustar, future-plan and argument sequences show purposeful progression rather than redundant teaching. B1 L06 and B2 L24 received targeted phrase variation. Capstone tasks now differ by level while the core navigation shell remains consistent. C2 review has one additional evidence-calibration model and duplicate audio controls removed. The Spain Spanish feature map is committed. C1/C2 prose samples did not show a clear source defect; retain advanced nuance pending qualified native-speaker review.
+
+
+## Current-state correction — 9 December 2026
+
+This dated addendum supersedes older snapshot statements above where they conflict with the current repository. The older handoff sections are retained as historical notes; do not use their 26 November cache version or B1 lesson-count statements as current facts.
+
+- Current service-worker cache constant: `spanish-seekho-v108` (source inspected 9 December 2026). This is a configured cache version, not evidence of successful offline or update-flow testing.
+- Current source route inventory recorded by the independent 8 December audit: A1 has 25 core lessons plus four closing activities; A2 has 23 core lessons plus four closing activities; B1, B2, C1 and C2 each have 24 core lessons plus four closing activities. These are route counts, not CEFR accreditation or release-QA claims.
+- SEO metadata and a dedicated 1200×630 SVG social-preview asset are present. The SVG format remains a known compatibility risk for social-card crawlers; a raster PNG/JPEG is still required for broad support.
+- The C2 index status now distinguishes available source content from pending browser/device QA. The C2 review checkpoint and shared mobile Practice navigation were identified for correction in the 9 December follow-up batch; verify their latest commits and deployment before treating them as live-tested.
+- Real browser/device QA remains outstanding for mobile navigation, quiz interaction, Urdu RTL, accessibility, TTS, PWA installation, offline operation and cache-update behaviour. Source inspection alone must not be recorded as runtime verification.
+
