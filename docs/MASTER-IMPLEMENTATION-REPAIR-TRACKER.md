@@ -737,3 +737,16 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - Commits: B1 `b3c02548ede920860d09f0ac2fe6f79e89945949`; B2 `3d6fd2b0470c86078ca67a0b958ec5d2504594b1`; C1 `5e9a7ce4c96a93b8a960a47839780a17fd20552b`; C2 `59ece91f20fed89c5359a6984c821d6b13550cef`.
 - Scope: navigation-only. No lesson content, quizzes, scoring, progress keys or review activity logic changed.
 - Source changes committed; public deployment and browser/device navigation remain unverified until a matching Pages workflow and live route checks are confirmed.
+
+
+### NAV-04 — shared Practice / Learn / Progress navigation audit (9 December 2026)
+
+**Scope checked:** shared `a1/app-shell.js`; A1–C2 course indexes; representative Lesson 01 pages for all six levels; shared A1 Practice page.
+
+**Source findings:**
+- The shared mobile navigation builds Learn as the current level's local `index.html`, Progress as that same local index's `#progressText` anchor, and Practice as the shared `a1/practice.html` route for A2–C2. A1 course pages and A1 Practice correctly use local `index.html` / `practice.html` paths.
+- The shared shell is loaded by all six sampled lesson pages and the shared Practice page. Each sampled lesson reads/writes its own level-specific completion key (`ss-a1-done` through `ss-c2-done`); no cross-level progress-key collision was observed in this sample.
+- All six course indexes contain the `progressText` target used by the mobile Progress link. A1/A2/B1/B2/C1/C2 sample pages therefore have a matching source-level Progress anchor.
+- No verified broken Practice, Learn or Progress URL was found in this targeted source audit. No code change was warranted; avoid changing stable navigation without a reproduced defect.
+
+**Evidence limit:** this is source inspection, not browser/device interaction testing. Actual tap navigation, scroll-to-progress behavior, persisted progress after reload, mobile layout and offline behavior remain unverified. NAV-04 source audit recorded; live deployment/runtime QA still pending.
