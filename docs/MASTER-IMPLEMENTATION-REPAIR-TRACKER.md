@@ -667,3 +667,11 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - Each answer button exposes `aria-pressed` and the selected state is updated on answer selection. This complements the explicit C2 review fix; it does not convert the controls into native radio inputs.
 - Source commit: `6faa71c`.
 - Pending: audit all quiz templates for exceptions, keyboard and screen-reader testing, and real-device verification. Do not mark A11Y-01 closed on source inspection alone.
+
+
+### SEO-01 — social preview metadata completion (9 December 2026)
+
+- Added explicit Open Graph image dimensions (1200×630), MIME type, descriptive alt text, and a matching Twitter image URL/alt text to the homepage metadata.
+- The existing `assets/social-preview.svg` artwork remains unchanged; no logo asset was touched.
+- **Partial only:** SVG social-card compatibility is still inconsistent across crawlers. A raster PNG/JPEG is still recommended. The current GitHub connector supports text-file updates but not a practical binary-file upload path in this workflow, so SEO-01 remains open until a verified raster asset can be committed and fetched publicly.
+- Metadata source commit: `a5ccbdc`. Validate actual social-card rendering with platform preview tools after deployment; source metadata alone is not proof of crawler rendering.
