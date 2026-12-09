@@ -1172,3 +1172,12 @@ Each page now displays a clear save-failure message and exits the completion han
 - Preserved every question prompt, answer index, explanation and progress behavior.
 - Static validation: 8/8 question records retained; unique-longest correct options reduced from 8/8 to 0/8.
 - Status: source change committed; runtime/browser and expert language review pending. QA-011 remains open for the rest of the bank.
+
+
+### QA-011-PILOT-01 — Six C2 lessons repaired (9 December 2026)
+
+- Updated distractor wording in C2 Lessons 03, 05, 06, 07, 09 and 11 (48 questions total).
+- Static validation: 48/48 question records retained; answer indexes remain valid; uniquely-longest correct options reduced from 47/48 to 0/48.
+- Prompts, answer indexes, explanations, objectives and progress keys were not changed.
+- Estimated post-batch unique-longest rate: C2 62.0%; all-level 50.6%. Initial baseline retained for comparison.
+- Status: source repair committed. Browser interaction and expert Spanish review pending; QA-011 remains open for unreviewed C2 items and C1–A1/A2.
