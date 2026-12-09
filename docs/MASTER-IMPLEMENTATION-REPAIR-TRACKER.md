@@ -728,3 +728,12 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - **Deployment/live status:** pending confirmation of the latest GitHub Pages workflow and public route checks. Browser/device interaction and mobile layout verification remain pending; source edits alone are not runtime QA.
 - **Implementation commits:** A1 L01–05 e4590f6, f38d1b6, f3443a1, 7bafbe5, 164bd27; A1 L06–10 e85383f, 3e29f6c, 58719de, e4e4026, ab24329; A1 L11–15 4c479f4, 837dbd7, aa7edb3, e5d3475, 82c8556; A1 L16–20 897c1db, b5ec504, 04dbba3, bbc1a3a, 046bd97; A1 L21–24 3cd679e, 96c2b8b, 87c719e, 080f689; A1 L25 review link e3df1ee; A2 L01–05 aa7bf38, 0b28278, accbf91, 220ae2c, 00ae63e; A2 L06–10 1474a51, fc60253, 76c7ea3, 3f923c5, ea196ed; A2 L11–15 74fd544, ff18d85, 5ab0c1a, 55a9557, 3a94d5a; A2 L16–20 0e4e493, 85f837e, 2d21b6e, fb3f087, ff94156; A2 L21–22 df09a87, 6281374; A2 L23 review link 56850b1.
 - **NAV-03 status:** source repair complete; deployment and runtime verification pending.
+
+
+### NAV-03 follow-up — B1–C2 final lesson review links (9 December 2026)
+
+- The learner-journey source audit found that B1, B2, C1 and C2 Lesson 24 pages returned learners to the course index but did not provide a direct route into the existing cumulative review activity. C2 Lesson 24 also displayed an outdated “Closing modules coming soon” message despite the review route being present in the course index.
+- Added a direct final-lesson review link on each level: B1 → `b1-review.html`, B2 → `b2-review.html`, C1 → `c1-review.html`, C2 → `c2-review.html`. Replaced the outdated C2 closing-modules message with the review link.
+- Commits: B1 `b3c02548ede920860d09f0ac2fe6f79e89945949`; B2 `3d6fd2b0470c86078ca67a0b958ec5d2504594b1`; C1 `5e9a7ce4c96a93b8a960a47839780a17fd20552b`; C2 `59ece91f20fed89c5359a6984c821d6b13550cef`.
+- Scope: navigation-only. No lesson content, quizzes, scoring, progress keys or review activity logic changed.
+- Source changes committed; public deployment and browser/device navigation remain unverified until a matching Pages workflow and live route checks are confirmed.
