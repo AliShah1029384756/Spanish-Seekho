@@ -1156,3 +1156,11 @@ Each page now displays a clear save-failure message and exits the completion han
 - C1 lesson 04 and final B2/C1 lessons include separate overview links; these are not missing next-lesson links.
 - Reviewed A1 shared shell: answer shuffling preserves `data-a` correctness values; retry is appended after submission; safe-save helper reports failures and preserves unreadable data.
 - Status: source-level navigation and shell audit clear. Live link traversal, keyboard/screen-reader behavior, mobile and runtime quiz tests remain pending.
+
+
+### QA-011 — Full-bank answer-option length measurement (9 December 2026)
+
+- Measured all 1,131 numbered core quiz questions. Unique strictly-longest correct answer rates: A1 30.2%, A2 40.8%, B1 50.0%, B2 49.5%, C1 69.8%, C2 86.5%; total 54.7%. Ties excluded; metric uses option text character count.
+- Shared app-shell option shuffling mitigates answer-position bias, but not answer-length cues.
+- Earlier reviewer results remain in the audit log; B2 differs (64% earlier vs 49.5% current), requiring methodology/source-version reconciliation.
+- Status: baseline measured; item-level review and targeted distractor repair pending. Prioritise C2/C1. Preserve natural, valid Spanish; do not mass-pad options or alter keys without semantic verification.
