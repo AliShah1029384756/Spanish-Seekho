@@ -318,3 +318,8 @@ The trend is strongest in C1/C2. The shared shell randomises displayed option or
 ### QA-011 pilot repair — C2 Lesson 03 — 9 December 2026
 
 Revised the distractor wording in all eight questions of `c2/lesson-03.html` to improve plausibility and reduce the unique-longest-correct-answer cue. Prompts, correct-answer indexes, explanations, learning objectives and progress key were preserved. Static recheck: 8/8 question records remain; unique-longest correct answers fell from 8/8 to 0/8. Browser interaction and qualified Spanish-language review remain pending. This is a pilot repair, not a claim that QA-011 is resolved.
+
+
+### QA-011 C2 pilot batch 1 — post-repair checkpoint — 9 December 2026
+
+Applied targeted distractor revisions in C2 Lessons 03, 05, 06, 07, 09 and 11. Across 48 questions, static recheck confirms all 48 question records remain, all answer indexes are valid, and 0/48 correct answers are uniquely longest (47/48 before repair). No prompts, answer indexes, explanations, objectives or progress keys were changed. The estimated post-batch source rate is C2 119/192 (62.0%) and all-level 572/1,131 (50.6%); initial pre-repair rates remain recorded above as the baseline. QA-011 remains open; C1 is next priority. Runtime and expert language review remain pending.
