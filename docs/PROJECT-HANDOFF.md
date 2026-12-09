@@ -661,3 +661,11 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Extended the final-lesson-to-review handoff to B1, B2, C1 and C2: each Lesson 24 now links directly to its existing cumulative review activity. C2's outdated “Closing modules coming soon” message was replaced with the review link.
 - Detailed finding, exact commits and scope are recorded in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`.
 - These are source-level navigation repairs only. Do not claim live deployment or runtime QA until the corresponding Pages workflow and public routes are verified.
+
+
+## NAV-04 — shared Practice / Learn / Progress navigation source audit — 9 December 2026
+
+- Audited the shared mobile navigation shell, all six course indexes, representative Lesson 01 pages for A1–C2, and the shared Practice page.
+- Source paths are consistent: Learn opens the current level index; Progress opens that level index at `#progressText`; A2–C2 Practice opens the shared A1 Practice page; A1 uses its local Practice page. All six indexes expose the Progress anchor, and sampled lessons use their own level-specific progress keys.
+- No reproducible source-level broken route was found, so no navigation code was changed. This is not browser/device verification. Tap behavior, scroll position, persistence after reload, mobile rendering and offline operation remain pending.
+- Detailed evidence and limits are recorded in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` under NAV-04.
