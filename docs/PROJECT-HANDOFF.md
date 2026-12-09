@@ -852,3 +852,8 @@ Applied a controlled source-level distractor rewrite to all eight questions in C
 ### QA-011 C2 distractor repair batch 1 — 9 December 2026
 
 Six C2 lessons (03, 05, 06, 07, 09 and 11) received targeted distractor wording improvements across 48 quiz items. Static recheck: all 48 items remain, answer indexes are valid, and uniquely-longest correct answers fell from 47/48 to 0/48. Prompts, keys and explanations remain unchanged. Estimated post-batch source rates: C2 62.0%, all levels 50.6%. QA-011 remains open; next priority is C2 follow-on/C1 item review. Runtime and qualified Spanish review remain pending.
+
+
+### QA-011 C2 distractor repair batch 2 — 9 December 2026
+
+Eight additional C2 lessons (12, 13, 14, 15, 16, 18, 19 and 20) were repaired, bringing the pilot to 14 lessons / 112 questions. Static recheck confirms 112/112 records and valid answer indexes, with 0/112 uniquely-longest correct options (107/112 before repair). Estimated remaining rate: C2 30.7%, all levels 45.3%, derived from the initial baseline minus documented repairs. QA-011 remains open; ten C2 lessons and all other levels still need item-level review. Runtime and expert Spanish QA remain pending.
