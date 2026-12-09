@@ -328,3 +328,8 @@ All six current level indexes now have a source cross-check against the reposito
 ### Phase 6.0 navigation checkpoint — 9 December 2026
 
 Completed source audit of previous/next navigation across all 144 core lessons. Repaired 11 missing next-lesson links across C1 and C2 (C1: 04, 08, 12, 16, 20–23; C2: 04, 08, 12). Browser click-through and all remaining runtime/device gates remain pending. Next source task: quiz schema, answer-key, pass-threshold and progress-handler inventory.
+
+
+### Phase 6.0 quiz checkpoint — 9 December 2026
+
+Completed static quiz inventory across all 144 core lessons: question counts, pass thresholds, progress keys and safe-save helper calls. Corrected A1 result messaging on lessons 01, 03–07 and 09 to match the 4/6 pass threshold. Next: targeted answer-key/quiz logic review, followed by consolidated browser, mobile, accessibility, TTS and offline tests. Source audit is not a substitute for runtime testing.
