@@ -49,8 +49,9 @@
   if (!document.querySelector(".mobile-nav")) {
     const inA2 = /\/a2(\/|$)/.test(location.pathname);
     const inB1 = /\/b1(\/|$)/.test(location.pathname);
+    const inLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(location.pathname);
     const a1base = inA2 ? "../a1/" : "";
-    const practiceHref = inB1 ? "../a1/practice.html" : a1base + "practice.html";
+    const practiceHref = inLaterLevel ? "../a1/practice.html" : "practice.html";
     const homeHref = "../index.html";
     const path = location.pathname;
     const isLesson = /lesson-\d+\.html$/.test(path);
