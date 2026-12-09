@@ -669,3 +669,11 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Source paths are consistent: Learn opens the current level index; Progress opens that level index at `#progressText`; A2–C2 Practice opens the shared A1 Practice page; A1 uses its local Practice page. All six indexes expose the Progress anchor, and sampled lessons use their own level-specific progress keys.
 - No reproducible source-level broken route was found, so no navigation code was changed. This is not browser/device verification. Tap behavior, scroll position, persistence after reload, mobile rendering and offline operation remain pending.
 - Detailed evidence and limits are recorded in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` under NAV-04.
+
+
+## PROG-01 — quiz completion write-path sample — 9 December 2026
+
+- Sampled Lesson 01 quiz completion logic across A1–C2 and C1/C2 closing checkpoints. Core and closing progress use separate level-specific keys; sampled writers guard duplicate IDs and save only after the activity's pass threshold.
+- Sampled thresholds vary by activity (A1/A2 4/6; B1/B2/C1 6/8). This is not a mismatch by itself.
+- No confirmed defect was found in this sample, so no source changes were made. This is not a complete audit of every lesson/review writer or runtime storage test.
+- Still pending: full writer inventory, pass/fail + reload browser tests, malformed-storage handling and live progress counter verification.
