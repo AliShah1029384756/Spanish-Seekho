@@ -765,3 +765,19 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** no confirmed write-path inconsistency in the sampled pages; no code change made. This does not establish that every lesson/review writer is consistent or that browser storage succeeds on every device.
 
 **Remaining:** full-repository audit of all quiz completion writers and closing activities; browser tests for pass/fail, reload persistence, malformed localStorage and progress counter display. Keep runtime/device status as NOT TESTED until exercised.
+
+
+### PROG-02 — closing-activity completion writer inventory (9 December 2026)
+
+**Scope checked:** all 24 closing activity source pages (Modules 25–28) across A1, A2, B1, B2, C1 and C2, including each review, project, assessment and readiness page. Source files were fetched directly; this closes the earlier search-index ambiguity for C1.
+
+**Findings:**
+- A1, A2 and B1 closing pages write to their matching `ss-*-end-done` key and use the expected `module-25` through `module-28` IDs. Their insertion is guarded with `includes()`.
+- C1 review, project, assessment and readiness pages also write to `ss-c1-end-done` with the correct `module-25` through `module-28` IDs after the page's completion quiz reaches its 6/8 pass threshold. The earlier apparent missing-key result was a GitHub code-search indexing limitation, not a source defect.
+- C2 closing pages write to `ss-c2-end-done` with the matching module IDs after a 6/8 pass threshold, with duplicate guards.
+- B2 uses the same separate `ss-b2-end-done` key but stores the semantic IDs `review`, `project`, `assessment`, and `readiness`; the B2 index intentionally combines the core and closing arrays into a 28-activity total. The activity-specific completion conditions are retained. No mismatch was confirmed in this source sample.
+- A1/A2/B1 closing project, assessment and readiness pages use task/self-review criteria rather than quiz score alone where appropriate. This is intentional and is not treated as a mismatch.
+
+**Outcome:** no confirmed closing-activity key/ID mismatch found across the 24 pages; no code change made. Source audit only; browser pass/fail, persistence and counter display remain NOT TESTED.
+
+**Remaining:** complete the core-lesson writer inventory for all 144 lesson pages, compare IDs against index counting rules, then perform targeted runtime tests for pass/fail and reload persistence.
