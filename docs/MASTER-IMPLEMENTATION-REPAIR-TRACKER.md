@@ -907,3 +907,29 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-09 source review complete. No application code change warranted.
 
 **Verification status:** Counter elements, key wiring, totals and representative writer paths **PASS** at source level. Browser rendering, completion interaction, reload persistence and Android layout remain **NOT TESTED** under consolidated PROG-R1–R8 runtime QA. No live deployment claim is made.
+
+
+### PROG-10 — six-level consolidated progress comparison (9 December 2026)
+
+**Scope checked:** current A1–C2 course index pages, consolidated against the completed PROG-02/03 closing/core writer inventories and PROG-06–09 level reviews.
+
+**Cross-level baseline:**
+| Level | Core total/key | Closing total/key | Index presentation |
+|---|---|---|---|
+| A1 | 25 / `ss-a1-done` | 4 / `ss-a1-end-done` | Separate counters |
+| A2 | 23 / `ss-a2-done` | 4 / `ss-a2-end-done` | Separate counters |
+| B1 | 24 / `ss-b1-done` | 4 / `ss-b1-end-done` | Separate counters |
+| B2 | 24 / `ss-b2-done` | 4 / `ss-b2-end-done` | Combined 28-activity counter |
+| C1 | 24 / `ss-c1-done` | 4 / `ss-c1-end-done` | Separate counters |
+| C2 | 24 / `ss-c2-done` | 4 / `ss-c2-end-done` | Separate counters |
+
+**Findings and decisions:**
+- All six levels use distinct core and closing storage keys. Core totals are 25, 23, then 24 for B1–C2; each level has four closing activities.
+- B2 intentionally combines its 24 core lessons and four closing activities into one 28-activity counter. Its closing writers use the established semantic IDs `review`, `project`, `assessment`, and `readiness`; this is a presentation difference, not a key mismatch.
+- A1/A2/B1 use lesson-prefix or lesson-ID filtering for core counts; C1/C2 use the lengths of their dedicated core arrays. Existing controlled writers and duplicate guards were verified in PROG-02/03. No demonstrated cross-level storage defect was found.
+- A1/A2 closing progress previously had a text counter but no visual bar, unlike B1/C1/C2. This was a genuine UI feedback inconsistency. Added a closing progress bar to A1 and A2 using the existing `progress-track` styling and the same validated four-module count/denominator. No logo, curriculum, completion keys or lesson gates changed.
+- A1/A2/B1/C1/C2 display core and closing progress separately; B2 remains combined by design.
+
+**Outcome:** PROG-10 comparison complete. A1/A2 closing progress-bar parity fix applied. Other differences retained where source evidence supports intentional design.
+
+**Verification status:** Cross-level totals, keys, index elements and calculation patterns **PASS** at source level. A1/A2 markup and script edits require runtime confirmation. Browser rendering, actual progress updates, reload persistence, Android layout and offline behavior remain **NOT TESTED**. No live deployment claim is made.
