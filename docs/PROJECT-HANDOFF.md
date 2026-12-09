@@ -721,3 +721,12 @@ This dated addendum supersedes older snapshot statements above where they confli
 - Re-fetched current `a2/index.html` from `main`. The previously reported missing core counter (BASE-6-04 in the 29 November baseline) is no longer present as a source gap: the page now displays `progressText` / `progressBar` and reads `ss-a2-done` with unique lesson-ID counting capped at 23. Closing activity progress remains separate under `ss-a2-end-done`.
 - Classified BASE-6-04 as a historical baseline finding superseded by current source; no duplicate repair was made. Browser rendering, live counter updates and reload persistence remain NOT TESTED.
 - Next: review B2's combined 28-activity counter as a presentation consistency decision; do not change it without a demonstrated counting defect or approved UX requirement.
+
+
+## PROG-07 — B2 combined progress counter review — 9 December 2026
+
+- Re-fetched current `b2/index.html` and inspected one representative core writer plus all four B2 closing activity pages.
+- B2 intentionally combines 24 core lessons (`ss-b2-done`) and four closing activities (`ss-b2-end-done`) into one `of 28 activities` counter and matching progress bar.
+- Closing activities use the established semantic IDs `review`, `project`, `assessment` and `readiness`. The inspected core and closing writers use the correct keys and duplicate-entry guards.
+- No counting mismatch was demonstrated; this is a presentation difference from levels with separate core/closing displays. No application code change was made.
+- Source wiring and representative writer paths: **PASS**. Browser-visible updates, completion interaction, reload persistence and Android layout: **NOT TESTED**. No live deployment claim is made.
