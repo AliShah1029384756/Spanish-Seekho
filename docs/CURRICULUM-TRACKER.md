@@ -64,22 +64,22 @@ The URLs below are existing public lesson paths. Preserve them and existing lear
 | [A1-12](../a1/lesson-12.html) | Regular present-tense verbs | 10 | Existing — mapping candidate |
 | [A1-13](../a1/lesson-13.html) | Essential irregular verbs | 09 | Partial / overlap with A1-07; reconcile scope and avoid duplicate teaching |
 | [A1-14](../a1/lesson-14.html) | Negation and simple sentences | 12 | Existing — mapping candidate; question words also appear elsewhere |
-| [A1-15](../a1/lesson-15.html) | Days, dates and schedules | 04, 22 | Partial / overlap; candidate for simple arrangements |
+| [A1-15](../a1/lesson-15.html) | Days, dates, schedules, appointments and simple meeting arrangements | 04, 22 | Strengthened mapping candidate; added a day/time/place arrangement dialogue while retaining appointment booking |
 | [A1-16](../a1/lesson-16.html) | Town and directions | 16 | Existing — mapping candidate |
 | [A1-17](../a1/lesson-17.html) | Shopping, prices and quantities | 14 | Existing — mapping candidate |
-| [A1-18](../a1/lesson-18.html) | Daily routines, frequency, free time and me gusta | 11, 21, 24 | Partial / overlap; useful existing preference content, but connected communication needs review |
+| [A1-18](../a1/lesson-18.html) | Daily routines, frequency, free time, me gusta and connected day/neighbourhood description | 11, 21, 24 | Strengthened mapping candidate; added a connected five-sentence model combining routine and surroundings |
 | [A1-19](../a1/lesson-19.html) | A1 review and checkpoint | 25 candidate | Needs review; not automatically modules 27 or 28 |
 | [A1-20](../a1/lesson-20.html) | Weather and seasons | 17 | Existing — mapping candidate |
 | [A1-21](../a1/lesson-21.html) | Home and household | 15 | Existing — mapping candidate |
 | [A1-22](../a1/lesson-22.html) | Clothes and what you wear | 18 | Existing — mapping candidate |
-| [A1-23](../a1/lesson-23.html) | Body parts and basic health | 19 | Existing — mapping candidate; inspect asking for help and symptom language |
+| [A1-23](../a1/lesson-23.html) | Body parts, basic health, asking for help and clarification | 19, 23 | Expanded mapping candidate; added formal help, repeat and slow-speech phrases alongside symptom language |
 | [A1-24](../a1/lesson-24.html) | Jobs and professions | 20 | Partial / overlap with education/studies |
 | [A1-25](../a1/lesson-25.html) | Education, school and studies | 20 | Partial / overlap with jobs; preserve as separate useful page |
 
 ### A1 initial gap picture
 
 - Existing content candidates cover most of the everyday topic map, but some outcomes are spread across multiple pages.
-- Dedicated A1 content was not identified for **simple arrangements** as a complete communication outcome, **asking for help and clarification** as a dedicated mini-dialogue outcome, and **connected A1 communication** as a coherent production task. Existing pages may contain partial examples; confirm during detailed review.
+- Targeted enrichment has now been added within existing pages: A1-15 includes a simple meeting arrangement using day/time/place; A1-23 includes formal help and clarification phrases; A1-18 includes a connected model describing both daily routine and neighbourhood. These are stronger mapping candidates for modules 22–24, but still need qualified Spanish review and runtime/browser QA.
 - The approved A1 modules 26–28 (practical project, integrated four-skill assessment, final readiness checkpoint) are not verified as implemented.
 - A1-08 and A1-19 are review/checkpoint pages. Their presence is useful, but their coverage and assessment design must be reviewed before mapping either to module 25, 27 or 28.
 - Do not create duplicate standalone lessons for topics already taught. First decide whether existing pages need enrichment, cross-linking or a new integrated activity.
@@ -977,3 +977,11 @@ The approved 24 core outcomes are not a required one-page-per-outcome URL count.
 - Preserve all current routes and the `ss-a1-done` / `ss-a2-done` progress keys. Page counts are implementation inventory, not a CEFR completeness score.
 
 **Evidence basis:** Current A1/A2 indexes, lesson headings/content samples, `docs/CURRICULUM-MASTER-PLAN.md` and the existing mapping tables in this tracker. This is internal mapping, not external CEFR validation.
+
+
+### A1 outcome enrichment — source update 9 December 2026
+
+- `a1/lesson-15.html`: added a simple friend-meeting dialogue that combines day, time and place, complementing the existing appointment-booking dialogue (module 22).
+- `a1/lesson-18.html`: added a connected five-sentence model linking daily routine and neighbourhood/surroundings, with `y` and `después` as simple connectors (module 24).
+- `a1/lesson-23.html`: added formal help/clarification phrases (`¿Puede ayudarme, por favor?`, `No entiendo`, `¿Puede repetirlo, por favor?`, `¿Puede hablar más despacio?`) with English and Roman Urdu pronunciation support (module 23).
+- These additions strengthen existing outcomes without creating new pages or changing lesson IDs, URLs or progress keys. Spanish naturalness and actual browser/TTS behavior still require later QA.
