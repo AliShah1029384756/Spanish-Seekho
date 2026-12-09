@@ -708,3 +708,12 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - Source checks: all six level indexes contain `progressText`; all six levels load the shared app shell; Learn/Progress resolve to the local level index; the A1-specific redirect is absent. No lesson routes, progress keys, quiz logic or curriculum content changed.
 - Code commit: `7342c9fc2caf168d5f5306891824ed78aa21a639`.
 - Pending: verify actual mobile navigation and Progress scroll behavior on a browser/device after Pages deployment. This is source verification, not live runtime QA.
+
+
+### NAV-03 — A1/A2 sequential lesson navigation gap found (9 December 2026)
+
+- Learner-journey source review compared lesson navigation across levels. Sampled A1 lessons 01, 02, 03, 10, 24 and 25, and A2 lessons 01, 02, 03, 10, 22 and 23.
+- The sampled A1/A2 pages provide course/previous-lesson links but do not expose a visible Next lesson link. By contrast, sampled B1, B2, C1 and C2 Lesson 01 pages expose a next-lesson link.
+- This is a confirmed navigation consistency gap in the sampled A1/A2 lesson templates/pages; it is not evidence that lesson access is blocked, because all lessons remain directly accessible from the course index.
+- Proposed repair: add a consistent, correctly bounded next-lesson link to A1 lessons 01–24 and A2 lessons 01–22, while keeping A1 Lesson 25 and A2 Lesson 23 as end-of-core boundaries that link to the course index/end-of-level activities rather than a nonexistent next core lesson. Preserve existing previous/course links and progress logic.
+- Scope before implementation: inspect the closing markup and lesson-specific navigation structure in representative early, middle and final core lessons; then apply the smallest repeatable change and verify every generated destination exists. Runtime/mobile QA remains a separate gate.
