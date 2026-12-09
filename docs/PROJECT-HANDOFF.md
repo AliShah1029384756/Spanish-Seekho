@@ -814,3 +814,8 @@ All 144 numbered core lessons were source-audited for quiz question count, confi
 ### Quiz answer-index validation — 9 December 2026
 
 All 144 core lesson question arrays were structurally checked: parsed item counts matched array lengths and every correct-answer index was within its question's option range. No structural index defect was found. This does not prove semantic answer correctness or browser behavior; those remain pending. Detailed evidence is in the Phase 6 baseline and master repair tracker.
+
+
+### A1/A2 lesson-count decision — 9 December 2026
+
+A1's 25 pages include internal review lessons 08 and 19; the approved 24 core outcomes are mapped many-to-many and a few outcomes remain partial. A2 has 23 pages but documented mapping across all 24 core outcomes; no 24th page is needed just to match the count. Both levels have four separate end-of-level activities. Do not renumber or remove pages; preserve existing URLs and progress keys. See `docs/CURRICULUM-TRACKER.md` for exact mappings and gaps.
