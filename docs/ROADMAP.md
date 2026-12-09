@@ -353,3 +353,6 @@ Enriched existing A1-15, A1-18 and A1-23 to strengthen approved outcomes 22–24
 ### Phase 6.0 quiz validation checkpoint — 9 December 2026
 
 Completed structural validation of all 144 core quiz question arrays: question counts match parsed records, each item has at least two options, and all answer indexes are in range. No structural errors found. Semantic answer-key/explanation review and runtime browser testing remain pending.
+
+
+**Navigation verification note:** All 11 repaired C1/C2 next-lesson links were re-checked in source after successful Pages workflow #1458 (11/11 present). Live browser click-through remains a separate QA gate.
