@@ -1,6 +1,6 @@
 # Roadmap
 
-_Last updated: 26 November 2026_
+_Last updated: 9 December 2026_
 
 ## Implemented learning content (documented snapshot)
 
@@ -309,3 +309,12 @@ C2 now has 24 core lessons across six units plus four closing modules (review, p
 ## Master execution roadmap adopted — 29 November 2026
 
 Created `docs/MASTER-EXECUTION-ROADMAP.md` as the end-to-end ten-phase programme plan. Phases 1–5 are audit/planning stages; Phases 6–10 are controlled execution and release stages. The immediate next task is Phase 6.0 baseline inventory and evidence freeze. No curriculum implementation is authorized by this planning update. See the master roadmap for phase objectives, batch mapping, dependencies, deliverables, exit gates, preservation controls and deployment workflow.
+
+
+## Phase 6.0 continuation update — 9 December 2026
+
+- Current source head: `2ca1d262e6bc424b44574243933d1d54b18e9bd3`; recursive tree: 220 file blobs / 229 entries including directories.
+- Current core lesson inventory: A1 25, A2 23, B1–C2 24 each; 24 separate closing modules across six levels. The A2 23-file versus 24-outcome mapping remains open.
+- Spain Offices positive-path completion restoration has passed deployed browser verification (6/6, completion survives reload, A1 index shows completed). Pages run 1403 passed for the fix; run 1404 passed for the subsequent documentation commit.
+- Phase 6.0 remains open. Next: complete six-level route/previous-next, progress-key/denominator and quiz-schema source inventory; runtime malformed-storage, mobile, accessibility, TTS and offline checks remain pending.
+- Detailed evidence: `docs/PHASE6-BASELINE-INVENTORY.md`; repair log: `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`.
