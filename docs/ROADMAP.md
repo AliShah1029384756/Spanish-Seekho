@@ -356,3 +356,8 @@ Completed structural validation of all 144 core quiz question arrays: question c
 
 
 **Navigation verification note:** All 11 repaired C1/C2 next-lesson links were re-checked in source after successful Pages workflow #1458 (11/11 present). Live browser click-through remains a separate QA gate.
+
+
+### Phase 6.0 navigation checkpoint — 9 December 2026
+
+Completed static previous/next navigation audit across all 144 core lessons; adjacent lesson routing and six level review destinations are consistent. Reviewed A1 shared quiz-shell answer shuffling, retry and safe-save behavior. Browser traversal, mobile, accessibility and runtime quiz checks remain pending.
