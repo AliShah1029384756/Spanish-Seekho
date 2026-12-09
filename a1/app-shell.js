@@ -158,6 +158,31 @@
   window.ssSpeakSpanish = speakSpanish;
 })();
 
+// Give dynamically rendered multiple-choice quiz buttons an accessible group
+// name and expose the selected answer state to assistive technology.
+(() => {
+  document.querySelectorAll(".quiz-options").forEach((group, index) => {
+    const question = group.closest(".quiz-question")?.querySelector("b, strong, h2, h3");
+    if (question) {
+      if (!question.id) question.id = "ss-quiz-question-" + index;
+      group.setAttribute("role", "group");
+      group.setAttribute("aria-labelledby", question.id);
+    }
+    group.querySelectorAll('button[data-q][data-a]').forEach(button => {
+      if (!button.hasAttribute("aria-pressed")) button.setAttribute("aria-pressed", "false");
+    });
+  });
+  document.addEventListener("click", event => {
+    const button = event.target.closest('.quiz-options button[data-q][data-a]');
+    if (!button) return;
+    const group = button.closest(".quiz-options");
+    if (!group) return;
+    group.querySelectorAll('button[data-q="' + button.dataset.q + '"]').forEach(option => {
+      option.setAttribute("aria-pressed", String(option === button));
+    });
+  }, true);
+})();
+
 (() => {
   // Shuffle displayed answer buttons without changing their original data-a answer keys.
   // This reduces predictable correct-option positions across every lesson using the shared shell.
