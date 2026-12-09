@@ -348,3 +348,8 @@ A1 25 pages and A2 23 pages are repository page counts, not required CEFR outcom
 ### A1 communication outcomes checkpoint — 9 December 2026
 
 Enriched existing A1-15, A1-18 and A1-23 to strengthen approved outcomes 22–24 without adding or renumbering pages. Next validation: qualified Spanish review, then live browser/TTS and learner-facing checks. Full mapping is in `docs/CURRICULUM-TRACKER.md`.
+
+
+### Phase 6.0 quiz validation checkpoint — 9 December 2026
+
+Completed structural validation of all 144 core quiz question arrays: question counts match parsed records, each item has at least two options, and all answer indexes are in range. No structural errors found. Semantic answer-key/explanation review and runtime browser testing remain pending.
