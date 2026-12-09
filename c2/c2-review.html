@@ -30,10 +30,6 @@ z.addEventListener("click",e=>{
   });
   document.getElementById("result").textContent="Score: "+score+"/8. "+(score>=6?"Checkpoint passed.":"Review the explanations and retry after reloading.");
   if(score>=6){
-    let done=[];
-    try{done=JSON.parse(localStorage.getItem("ss-c2-end-done")||"[]");}catch(error){done=[];}
-    if(!Array.isArray(done))done=[];
-    if(!done.includes("module-25"))done.push("module-25");
-    localStorage.setItem("ss-c2-end-done",JSON.stringify(done));
+    window.ssSaveProgress("ss-c2-end-done","module-25");
   }
 });</script><script src="../a1/app-shell.js"></script></body></html>
