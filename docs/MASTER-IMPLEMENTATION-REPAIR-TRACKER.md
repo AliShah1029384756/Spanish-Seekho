@@ -645,3 +645,17 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - **HTML-01:** B2 lesson cards 01–24 now share one correctly closed `.path-grid`; removed invalid paragraph nesting around the B2 grid/link. Source structure inspected; formal HTML validator still pending.
 - Commits: `748c91a` (NAV-01), `a17b0a3` (QUIZ-02), `c503c38` (CONT-01/HTML-01). README and handoff documentation refreshes: `581f6a8`, `dd77c7b`.
 - Deployment and public-site verification are separate gates; do not mark these fixes live until the latest Pages workflow completes and the deployed routes are checked.
+
+
+### A11Y-01 — C2 checkpoint answer-state semantics (9 December 2026)
+
+- C2 review answer options now sit in a labelled answer group; each option exposes its pressed state through `aria-pressed`, and the chosen option is updated when a response is locked.
+- This is a button-group interaction, not a native radio form. Keyboard/screen-reader testing and a broader quiz accessibility audit remain pending.
+- Source commit: `cfddf67`.
+
+### USER-REPORTED BRAND ASSET REGRESSION — LOGO (9 December 2026)
+
+- User reports the Spanish Seekho logo has become visually damaged: its colours appear to have disappeared/been removed and the logo is now effectively invisible or otherwise degraded.
+- This was not a requested change. Treat as a regression requiring investigation against the user's intended/original logo.
+- **Do not replace, recolour, redesign, or otherwise modify logo assets without first establishing the intended original appearance.** Keep this item open; ask the user for the original logo/reference only if it is needed to restore accurately.
+- No logo asset was changed in this repair batch.
