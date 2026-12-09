@@ -699,3 +699,12 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - GitHub Pages workflow run `48228372457` for that exact head completed with **success**. This supersedes the earlier cancelled Pages runs for intermediate commits: the successful deployment builds the complete current `main` snapshot, including the earlier source repairs.
 - This confirms the Pages build/deployment workflow completed; it does not replace live browser checks for Practice navigation, C2 answer locking, Urdu RTL, offline/install behaviour, or social-card rendering.
 - Social preview remains SVG-only. The existing app icon remains SVG-only in the manifest. Both raster compatibility improvements remain open; no logo or icon artwork was modified.
+
+
+### NAV-02 — keep mobile Learn and Progress within the current level (9 December 2026)
+
+- Source inspection found that the shared mobile navigation used an A1-specific base path for both Learn and Progress when opened from A2 pages. As a result, A2 learners were sent to the A1 course index instead of their current A2 index.
+- Updated the shared `a1/app-shell.js` navigation templates to use the local `index.html` for Learn and Progress in every level folder. The Practice destination remains shared at `../a1/practice.html` for A2–C2 and local for A1; Home remains `../index.html`.
+- Source checks: all six level indexes contain `progressText`; all six levels load the shared app shell; Learn/Progress resolve to the local level index; the A1-specific redirect is absent. No lesson routes, progress keys, quiz logic or curriculum content changed.
+- Code commit: `7342c9fc2caf168d5f5306891824ed78aa21a639`.
+- Pending: verify actual mobile navigation and Progress scroll behavior on a browser/device after Pages deployment. This is source verification, not live runtime QA.
