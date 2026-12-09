@@ -1032,3 +1032,25 @@ Each page now displays a clear save-failure message and exits the completion han
 **Verification status:** Shared helper logic and all seven corrections **PASS** at source-inspection level. Browser tests for malformed JSON, valid non-array values, storage write exceptions/quota failures, successful completion, duplicate completion, reload persistence, Android rendering and deployed live behavior remain **NOT TESTED**. The source changes are committed to `main`; a commit alone does not establish GitHub Pages deployment or live verification.
 
 **Outcome:** PROG-15 source audit and targeted completion-writer corrections complete. Next: prepare/execute the explicit PROG-R1–R8 browser/device QA matrix in a real browser session, then verify the GitHub Pages deployment and live behavior. Do not mark those gates complete based on source inspection alone.
+
+
+
+### PROG-R smoke test — deployed live-site check (9 December 2026)
+
+**Deployment gate:** GitHub Pages workflow run 1394 for commit `41059c5624353f2fc0d7f0e698c094422de44ddb` completed with conclusion `success`. This confirms the deployment workflow succeeded for the PROG-15 tracker commit.
+
+**Live browser smoke test:** A browser session visited the deployed site at `https://alishah1029384756.github.io/Spanish-Seekho/` and verified these eight pages:
+1. Homepage — `/`
+2. A1 lesson — `/a1/lesson-01.html`
+3. Spain practical: offices — `/a1/spain-offices.html`
+4. Spain practical: shopping — `/a1/spain-shopping.html`
+5. Spain practical: airport — `/a1/spain-airport.html`
+6. Spain practical: housing — `/a1/spain-housing.html`
+7. Spain practical: healthcare — `/a1/spain-healthcare.html`
+8. Spain practical: transport — `/a1/spain-transport.html`
+
+**Observed result:** All eight pages loaded and rendered their expected main content, vocabulary/phrase and mini-quiz sections where applicable. No visible broken-page state, missing content blocks or layout errors were reported. Homepage title and main navigation were present.
+
+**Limitations:** The browser session remained at desktop width; it could not select a narrow mobile viewport. No quizzes were submitted and no learner progress was modified. This was a visual/navigation smoke test only. It did not exercise malformed localStorage, non-array progress, storage quota/write failure, duplicate completion, successful save/reload persistence, audio playback, keyboard/accessibility behavior or every curriculum page.
+
+**Status:** Deployment workflow **PASS**. Eight-page desktop live smoke test **PASS**. Mobile viewport and progress-storage runtime tests **PENDING**. PROG-R1–R8 must not be marked fully complete on the basis of this limited smoke test.
