@@ -933,3 +933,20 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 **Outcome:** PROG-10 comparison complete. A1/A2 closing progress-bar parity fix applied. Other differences retained where source evidence supports intentional design.
 
 **Verification status:** Cross-level totals, keys, index elements and calculation patterns **PASS** at source level. A1/A2 markup and script edits require runtime confirmation. Browser rendering, actual progress updates, reload persistence, Android layout and offline behavior remain **NOT TESTED**. No live deployment claim is made.
+
+
+### PROG-11 — progress storage input resilience (9 December 2026)
+
+**Scope checked:** current A1–C2 course-index progress readers and count/bar calculations, including malformed JSON, non-array values, duplicate IDs, unknown IDs and out-of-range lesson IDs.
+
+**Findings:**
+- Previously, each index called `JSON.parse` directly. Malformed saved JSON could throw before progress UI initialization; valid JSON with a non-array value could also break array operations.
+- B2 previously counted raw array lengths, so duplicates or unknown IDs could inflate its combined total above 28 and its bar above 100%.
+- C1/C2 counted raw array lengths, so duplicate or stale IDs could inflate the displayed completion count. A1/B1 prefix checks could also accept unrelated lesson-like IDs.
+- A2 already filtered lesson-shaped IDs and deduplicated core lessons; all levels' closing counters now use the exact four expected module IDs.
+- Updated all six index readers to use a non-destructive safe JSON reader: malformed or non-array values are treated as an empty display-only result; stored values are not overwritten or deleted.
+- Core and closing counts now use unique, level-valid IDs. B2's combined total is bounded by its 24 core + 4 closing activities. Valid existing keys and IDs are unchanged; no migration or reset is performed.
+
+**Outcome:** PROG-11 resilience hardening applied to all six course indexes. This protects index display calculations only; lesson-page completion writers still have their own parsing behavior and are not changed by this step.
+
+**Verification status:** Current index scripts re-fetched after edits; expected keys, exact ID filters, deduplication, safe parse fallback and B2 28-activity bound **PASS** at source level. Browser tests with deliberately malformed localStorage, completion writes, reload persistence and Android rendering remain **NOT TESTED**. No live deployment claim is made.
