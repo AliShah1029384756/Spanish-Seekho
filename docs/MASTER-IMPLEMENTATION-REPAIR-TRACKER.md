@@ -750,3 +750,18 @@ Created `docs/SPAIN-SPANISH-FEATURE-MAP.md` with verified curriculum locations f
 - No verified broken Practice, Learn or Progress URL was found in this targeted source audit. No code change was warranted; avoid changing stable navigation without a reproduced defect.
 
 **Evidence limit:** this is source inspection, not browser/device interaction testing. Actual tap navigation, scroll-to-progress behavior, persisted progress after reload, mobile layout and offline behavior remain unverified. NAV-04 source audit recorded; live deployment/runtime QA still pending.
+
+
+### PROG-01 — quiz completion write-path consistency sample (9 December 2026)
+
+**Scope checked:** representative core Lesson 01 quiz pages in A1–C2, plus the C1 and C2 closing review checkpoints. This is a targeted source sample, not a full 144-lesson audit.
+
+**Findings:**
+- A1 and A2 core quiz pass conditions are score >= 4/6; B1 and B2 samples use >= 6/8. C1 core and closing checkpoint samples use >= 6/8. Thresholds differ by activity design, so they are not treated as a defect by themselves.
+- Each sampled core lesson writes its own level-specific core key (ss-a1-done through ss-c2-done) and guards insertion with includes() before adding the lesson ID. The sampled closing checkpoints write to the corresponding ss-*-end-done key and guard module insertion in the same way.
+- The quiz finish handler marks the attempt as finished and disables answer buttons in the sampled core pages; completion is only written when the pass threshold is met. Failed attempts do not write completion in these samples.
+- C2 closing checkpoint additionally catches malformed JSON while reading its completion array. Other sampled pages use the existing localStorage JSON pattern. This sample did not reproduce a failure, and no speculative storage abstraction was introduced.
+
+**Outcome:** no confirmed write-path inconsistency in the sampled pages; no code change made. This does not establish that every lesson/review writer is consistent or that browser storage succeeds on every device.
+
+**Remaining:** full-repository audit of all quiz completion writers and closing activities; browser tests for pass/fail, reload persistence, malformed localStorage and progress counter display. Keep runtime/device status as NOT TESTED until exercised.
