@@ -812,3 +812,63 @@ These are repository-tree observations, not a claim that no manual testing has e
 - Never run destructive tests against the owner's real browser storage or learner account. Use isolated test contexts and synthetic data.
 
 **Current status:** Zero-budget policy and test-tool strategy documented. No workflow or product code has been added yet. Next action is to finish the source audit, then introduce only the smallest useful free QA harness and verify it on the public repository.
+
+
+---
+
+## 13. External first-time learner UX review — Gemini findings triage (11 December 2026)
+
+**Source:** The project owner supplied an external Gemini review describing issues a first-time learner may encounter. This section reconciles those suggestions against the current repository source, the existing UX audit evidence and the master repair tracker. The external review is a useful hypothesis list, not proof that every feature is absent or every reported issue is a confirmed defect.
+
+### 13.1 Evidence-based status of the external observations
+
+| External observation / suggestion | Current project evidence | Assessment | Decision |
+|---|---|---|---|
+| Internal developer/QA notes appear on public level cards | The 10 December homepage browser audit recorded internal QA wording on B1/B2/C1/C2 pathway cards. | **Confirmed public-facing UX defect — P1** | Remove internal planning/QA sentences from public cards. Replace only where useful with a truthful, concise learner-facing status label. Do not imply a level is fully QA-verified if it is not. |
+| Homepage lesson directory is inconsistent and too long | Live audit confirmed detailed directory sections for A1/A2/B2, only a pathway link for B1, and no C1/C2 detail sections. All six level pathways exist; C1/C2 hubs each contain 24 core and four closing routes. | **Confirmed discoverability and consistency defect — P1** | Make the homepage directory compact and consistent across A1–C2. Show a small, consistent preview or summary per level and link to the corresponding full level hub. Preserve direct access and all existing lesson routes. |
+| Audio / native pronunciation is missing | Homepage `app.js` already implements browser speech synthesis with `es-ES` and Listen controls for its five daily words. MIR-034–039 and QA-038 already track pronunciation/TTS coverage and parity across lesson content. | **Not globally missing; coverage and quality remain open — P1 verification** | Do not rebuild TTS. Inventory existing Listen controls and `data-say` text across A1–C2 and Spain Life; fix only evidenced gaps or text/audio mismatches. Explain that browser TTS is device/browser-generated, not professionally recorded native audio. |
+| Roman Urdu, Urdu and English tone is inconsistent | Homepage `app.js` has a three-language selector and a finite `data-i18n` copy map. Existing MIR-048 already records that whole-site translation scope and persistence require verification. | **Partial implementation / whole-site consistency unverified — P1/P2** | Build a page-type coverage matrix, then align visible language labels and translated strings where the UI promises support. Preserve Spanish text direction and correct Urdu RTL. Do not assume the homepage selector translates every lesson page. |
+| Lesson-by-lesson completion and resume are missing | Existing level scripts, progress keys and `window.ssSaveProgress` are documented across all 144 core lessons; indexes have core/closing progress counters. MIR-050 protects storage keys. | **Progress tracking exists; learner-facing resume experience needs verification — P1** | Preserve all existing keys and completion data. Verify completion badges/counters and whether a reliable “Continue learning” destination can be derived. Add or improve the resume entry point only after testing real route/progress behavior. |
+| Active recall and listening practice are missing | A1 practice source has Flashcards, Matching, Listening and Sentence Building modes; all 144 core lessons have quiz structures. Functional behavior and equivalent practice depth across levels have not been fully tested. | **Existing foundations; depth and discoverability gaps remain — P1/P2** | Test the four A1 modes and map practice types across A1–C2. Prioritise surfacing existing tools and repairing broken interactions before adding new exercise systems. Do not equate TTS playback alone with listening-comprehension assessment. |
+| CEFR placement / level finder is absent | No dedicated placement-test route or implementation has been established in the inspected route inventory. | **Potential new feature — P2** | Defer until core navigation and existing learning journeys are clear. If approved later, make it a diagnostic recommendation, not an official CEFR assessment or certificate. Preserve open access to every level. |
+| Grammar and verb-conjugation quick-reference tables are missing | The curriculum contains grammar explanations and existing grammar progression findings; a dedicated, consistent quick-reference feature has not been established. | **Potential enhancement / coverage to verify — P2** | First map existing grammar explanations and tables. Add concise reference tables only where a learner task demonstrates a genuine lookup need; keep them level-appropriate and mobile-readable. |
+| Daily streak and spaced repetition are missing | Existing flashcard/practice foundations are present, but no verified daily streak or spaced-repetition scheduler has been identified. | **New enhancement — P3** | Defer. Design only after practice interactions and progress persistence are verified. Keep it local-first and optional; do not add accounts or paid APIs. |
+| Spain Life roleplay mode is missing | Six A1 Spain Life scenario pages are in the source inventory and include practical scenario content; a dedicated interactive roleplay mode has not been confirmed. | **Content exists; interactive mode is a separate enhancement — P2/P3** | Audit the existing dialogues and scenarios first. Improve discoverability and interaction only where evidence shows a real gap; no duplicate scenario content. |
+| Offline / PWA support is missing | `manifest.webmanifest`, `sw.js` and service-worker registration in `app.js` are present. MIR-049 already records cache/offline behavior as unverified. | **Implemented in source; runtime/device verification pending** | Do not add a second PWA implementation. Verify manifest/icon, cached routes, offline revisit, cache version/update behavior and a real supported mobile browser. |
+
+### 13.2 Agreed repair order
+
+**Batch UX-A — First-time visitor clarity (do first; P1)**
+
+1. Remove public-facing internal QA/developer notes from homepage pathway cards.
+2. Replace the inconsistent, scroll-heavy homepage lesson directory with a compact, consistent A1–C2 overview and clear links to each full level hub.
+3. Ensure the six level pathways, recommended starting point and practice entry point are immediately understandable.
+4. Recheck homepage and all six hubs for consistent labels, brand/navigation affordances and learner-facing status language.
+
+**Batch UX-B — Make existing learning features visible and trustworthy (P1)**
+
+1. Map existing progress storage and visible progress UI; verify completion, reload persistence and resume destinations without resetting or renaming any key.
+2. Map existing TTS/Listen controls and pronunciation text parity across levels; repair evidenced omissions/mismatches, not duplicate the speech engine.
+3. Test and surface existing A1 practice modes; create a cross-level practice coverage map before deciding what genuinely needs building.
+4. Complete the Roman Urdu / Urdu / English coverage matrix and fix only confirmed scope, translation, direction or label mismatches.
+5. Verify existing PWA/offline implementation; do not rebuild a feature that already exists in source.
+
+**Batch UX-C — Learning enhancements (after UX-A/UX-B; P2/P3)**
+
+1. Decide whether a CEFR diagnostic placement tool is justified and define its limitations.
+2. Add grammar quick references only for mapped gaps.
+3. Consider optional spaced repetition/streaks after existing progress and practice are reliable.
+4. Evaluate interactive Spain Life roleplay after reviewing existing scenario content.
+
+### 13.3 Implementation constraints and acceptance gates
+
+- Zero-budget only: no paid APIs, browser automation credits, subscriptions, wallets or paid plugins.
+- Keep the static HTML/CSS/JavaScript and GitHub Pages architecture; do not introduce a build framework without a demonstrated need.
+- Preserve lesson URLs, DOM/quiz identifiers, progress keys (`ss-language`, `ss-completed`, `ss-a1-done` and all discovered level keys), learner data, lesson ordering and offline behavior.
+- Do not remove direct lesson access when compacting the homepage directory.
+- Distinguish source-present, discoverable, interaction-tested, deployed/live-verified, physical-device-tested and linguistically reviewed states.
+- Do not claim native recorded audio, official CEFR placement, full trilingual coverage, or verified offline support unless the relevant evidence exists.
+- Complete a before-change snapshot and update the master implementation tracker before product-code edits.
+- Test every changed journey with isolated/synthetic progress data; never clear or overwrite a real learner's local storage.
+
+**Current decision:** The external review is accepted as a useful learner-experience checklist. The confirmed first repair batch is UX-A (public QA copy and homepage directory/discoverability). UX-B reuses existing implementation and tracker work wherever possible. UX-C is deliberately deferred. No product code was changed by this documentation update.
