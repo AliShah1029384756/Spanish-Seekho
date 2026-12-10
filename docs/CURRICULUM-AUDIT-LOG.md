@@ -715,3 +715,31 @@ A read-only browser walkthrough of the public homepage was completed. The browse
 6. Append evidence-based findings with UX IDs and then cross-reference confirmed repair items in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`. Do not begin broad redesign or modify lesson content during the baseline audit.
 
 **Pass 1 conclusion:** The project has a substantial route/content footprint, including C1 and C2 lesson hubs and a four-mode A1 practice page. The primary learner-facing risks now visible from the baseline are the missing C1/C2 detail-directory entries, public-facing internal QA notes, inconsistent level CTA wording, C2 logo omission, and weak homepage discoverability of the practice modes. Actual mobile experience, all page templates and interactive functionality remain unverified.
+
+
+### F. UX-AUDIT-01 — C1/C2 advanced-level discovery browser journey (10 December 2026)
+
+**Method:** Read-only live browser session starting at the public homepage; navigated to C1 and C2 hubs; inspected course links and return navigation. The browser report did not provide a verified viewport width or a clear screenshot-based mobile test, so mobile responsiveness remains pending.
+
+**Observed results:**
+
+- Homepage pathway cards for C1 and C2 were visible in the browser session, numbered 05 and 06, with “START C1 →” and “START C2 →” links. Both opened their respective level hubs.
+- The homepage “Complete Lesson Directory” had no C1 or C2 detail sections and no individual lesson links for either advanced level. B1 also had only a “View course pathway” link, while A1, A2 and B2 had directory sections. This confirms a split between pathway discoverability and detailed lesson-directory discoverability.
+- C1 hub loaded. Browser inspection reported all 24 core lessons across six units, all four closing modules, a visible logo and multiple routes back to the homepage. C1 lesson cards were described as unit-card style controls rather than plain underlined links.
+- C2 hub loaded. Browser inspection reported all 24 core lessons across six units, all four closing modules and multiple homepage return routes. The browser report described the topbar brand mark as partially/uncertainly visible; source inspection did not find the same `logo-horizontal.svg` reference in C2 as in A1–C1. Treat C2 brand visibility as unresolved until direct visual evidence is captured.
+- The browser report identified the fixed bottom navigation labels Home, Learn, Practice, Progress and Language on these pages. It did not confirm a measured narrow viewport or actual Android device rendering.
+- No source or live product changes were made during this browser session.
+
+**Additional finding IDs:**
+
+| Finding ID | Observation | Severity | Status |
+|---|---|---|---|
+| UX-019 | The homepage pathway and homepage lesson directory expose different levels of detail: C1/C2 are discoverable as pathway cards but absent from the detailed directory; B1 has no individual lesson listing there. | P1 | Confirmed by live browser journey and source inspection |
+| UX-020 | C1 and C2 hubs do contain 24 lesson links and four closing-module links each; the advanced content is not absent from the repository or level hubs. | — | Confirmed in source and live browser journey |
+| UX-021 | C1 lesson cards were observed as unit-card controls with directional affordances; the specific reported B1/B2 “click here”/legacy presentation concern has not yet been tested in a browser. | P2 | C1 observed; B1/B2 pending |
+| UX-022 | C2 brand/logo visibility is inconsistent between source inspection and the browser report: C2 source does not reference the shared horizontal logo asset, while the browser report could confirm a brand link but not the image's exact rendering. | P2 | Discrepancy — unresolved |
+| UX-023 | A fixed bottom navigation structure is present in the inspected C1/C2 pages, but real narrow-screen and Android usability has not been measured. | P2 | Source/browser structure observed; device verification pending |
+
+**Learner-impact interpretation:** Do not tell users that C1/C2 are missing entirely: their hubs and lesson routes exist and opened in the browser. The confirmed problem is that C1/C2 are omitted from the homepage's detailed lesson directory, and the route to them depends on noticing the separate pathway cards. This can reasonably feel like advanced content is “missing” to a learner using the directory as the main navigation method.
+
+**Next required checks:** inspect B1/B2 hubs and lesson entry controls; verify A2 directory labels and direct routes; test all A1 practice modes; perform actual mobile/Android visual QA; inspect lesson templates and tools. No broad redesign or feature repair should begin until the baseline findings are consolidated.
