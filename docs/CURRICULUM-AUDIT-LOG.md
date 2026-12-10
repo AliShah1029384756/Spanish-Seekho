@@ -743,3 +743,22 @@ A read-only browser walkthrough of the public homepage was completed. The browse
 **Learner-impact interpretation:** Do not tell users that C1/C2 are missing entirely: their hubs and lesson routes exist and opened in the browser. The confirmed problem is that C1/C2 are omitted from the homepage's detailed lesson directory, and the route to them depends on noticing the separate pathway cards. This can reasonably feel like advanced content is “missing” to a learner using the directory as the main navigation method.
 
 **Next required checks:** inspect B1/B2 hubs and lesson entry controls; verify A2 directory labels and direct routes; test all A1 practice modes; perform actual mobile/Android visual QA; inspect lesson templates and tools. No broad redesign or feature repair should begin until the baseline findings are consolidated.
+
+
+### G. B1/B2 and practice page static follow-up (10 December 2026)
+
+A focused source inspection was completed after the C1/C2 browser journey:
+
+- B1 and B2 hub pages use `primary-btn` anchors for their main actions and `unit-card available` anchors for the lesson list. Their source does not contain the literal phrase “click here” in the inspected hub files. This does **not** invalidate the owner/user report: the concern may refer to lesson pages, mobile rendering, or another entry point. B1/B2 browser and lesson-page inspection remains pending.
+- C2 uses a text-based brand treatment (`¡` plus “spanishseekho”) rather than the shared `logo-horizontal.svg` image used by A1–C1. This is a confirmed cross-level brand inconsistency; whether the alternative is sufficiently visible/readable still requires visual comparison.
+- A1 `practice.html` source exposes four mode selectors: **Flashcards**, **Matching**, **Listening**, and **Sentence building**. It also contains mode controls such as Flip, I know this, Next, New round, Play, Check and Clear. These controls and mode names exist in source; no claim is made that each mode works correctly until interaction testing is completed.
+- The homepage has a generic “Practice” link but does not name the four modes on the homepage itself. This is a discoverability issue even if the practice page is functional.
+- Repository code search did not return an exact “click here” match for the inspected search query. Treat “old-style click here” as a user-reported visual/content concern pending inspection of actual lesson pages and screenshots; do not close it based on this search.
+
+| Finding ID | Observation | Severity | Status |
+|---|---|---|---|
+| UX-024 | B1/B2 hub source uses shared primary-button and unit-card classes rather than literal “click here” text; user-reported outdated presentation may be in lesson pages or rendered mobile UI. | P2 | Source observation; browser/lesson verification pending |
+| UX-025 | C2 uses a text-based brand mark instead of the horizontal logo image used by A1–C1, creating a brand-system inconsistency. | P2 | Confirmed in source; visual impact pending |
+| UX-026 | A1 practice page contains four mode selectors and related controls, but actual interaction outcomes have not yet been tested. | P1 | Source-confirmed; functional QA pending |
+
+**Scope reminder:** The current pass is still a baseline audit. Do not repair or redesign these items until the corresponding route, viewport and interaction evidence has been captured and cross-referenced.
