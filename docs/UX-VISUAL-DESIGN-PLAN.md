@@ -1,6 +1,6 @@
 # Spanish Seekho — UX & Visual Design Improvement Plan
 
-**Status:** UX-0 source audit completed; UX-1 design-system foundation documented and semantic CSS tokens and shared keyboard-focus treatment added; component migration pending  
+**Status:** UX-0 source audit completed; UX-1 foundation in place; UX-2 homepage first-visit source refresh implemented on 11 December 2026; live/browser/device verification pending  
 **Approved:** 29 November 2026  
 **Design direction:** Modern + Friendly  
 **First priority:** Visual design  
@@ -125,3 +125,18 @@ Current checkpoint: UX-0 source audit is documented. UX-1 semantic tokens, focus
 - 29 November 2026: Owner selected **visual design** as the first priority.
 - 29 November 2026: Owner clarified that the platform is still under development; final-launch user feedback does not yet exist. The goal is to make the finished product immediately understandable, similar to familiar learning apps.
 - 29 November 2026: Product framing confirmed as a **specialized learning platform**, not simply a website.
+
+
+---
+
+## 7. UX-2 implementation checkpoint — homepage first-visit journey (11 December 2026)
+
+The owner reaffirmed that the primary product priority is the real learner-facing experience: a visitor should understand Spanish Seekho, find a level, start learning and discover practice without confusion. The homepage source was updated accordingly.
+
+**Implemented:** a clearer Roman Urdu-first hero and A1 CTA; internal QA wording removed from public cards; one compact six-level course directory replaces the long uneven selected-lesson list; Learn → Practice → Check & continue guidance; existing A1 practice modes surfaced; Spain Life and Word Explorer cards aligned; homepage copy expanded across Roman Urdu, Urdu and English; responsive card layouts and focus styling added; mobile navigation points to the full course directory rather than A1-only progress.
+
+**Preservation:** no lesson URL, lesson page, level-specific progress key or quiz schema was changed. Existing homepage `ss-language` and `ss-completed` storage keys and es-ES browser speech behavior were retained. Service-worker cache advanced to v109 without removing existing precache entries.
+
+**Source checks:** all six level destinations present; six level cards; no public QA-note phrases; 89 translation keys mapped; HTML nesting and CSS braces balanced. These checks do not prove rendered browser behavior.
+
+**Pending:** verify the GitHub Pages deployment, real first-visit desktop/mobile rendering, language picker interaction, TTS playback, keyboard/touch navigation and service-worker cache refresh/offline behavior. Do not mark UX-2 complete until those checks are evidenced.
