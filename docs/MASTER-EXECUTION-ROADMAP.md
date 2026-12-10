@@ -567,3 +567,14 @@ The external report's counts/status descriptions are time-sensitive observations
 
 **Overlay exit condition:** XCEFR-01–07 are either closed with evidence or explicitly left open with a reason and next action. No claim of official CEFR accreditation, certification or guaranteed proficiency is permitted without an appropriate basis.
 
+
+
+---
+
+## 11 December 2026 — Owner-prioritised homepage UX implementation
+
+The owner directed that immediate effort focus on what a real learner sees and uses, before lower-priority planning. The homepage first-visit source refresh is committed: remove internal QA notes; replace the long inconsistent selected-lesson list with a compact six-level directory; clarify the A1 starting action and practice entry; explain the lesson flow; surface existing A1 practice modes; reorganise Spain Life and Word Explorer; improve Roman Urdu/Urdu/English homepage copy coverage; correct the mobile course-navigation destination; add responsive card styles; and increment the service-worker cache to v109.
+
+Implementation evidence and limitations are in `docs/CURRICULUM-AUDIT-LOG.md` Section 14 and `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` Section 13. Source checks passed for six level links, QA-note removal, translation-key coverage, HTML nesting and CSS brace balance. GitHub Pages deployment/live rendering, real-device/mobile, TTS and offline runtime checks remain pending; no live-fix claim is made.
+
+The next priority is to inspect the deployed homepage as a first-time learner and close any rendered issues, then continue existing-feature verification. This UX track does not replace or renumber the ten-phase curriculum/engineering roadmap.
