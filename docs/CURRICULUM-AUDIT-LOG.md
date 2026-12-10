@@ -486,3 +486,154 @@ After this batch, the source-based C2 rate is estimated at 119/192 (62.0%) and t
 Extended the targeted distractor repair to eight additional C2 lessons: `c2/lesson-12.html`, `lesson-13.html`, `lesson-14.html`, `lesson-15.html`, `lesson-16.html`, `lesson-18.html`, `lesson-19.html` and `lesson-20.html`. Across these 64 questions, static recheck confirms all question records remain, all answer indexes are valid, and 0/64 correct answers are uniquely longest. Combined with batch 1, **14 C2 lessons / 112 questions now pass the option-length structural check at 0/112**; before repair, 107/112 in these same lessons had a uniquely-longest correct answer.
 
 Estimated post-batch source rate: C2 59/192 (30.7%) and all-level 512/1,131 (45.3%). These estimates subtract only the documented 107 repaired cases from the original source baseline; the remaining questions have not been remeasured after any semantic revisions. QA-011 remains open for the other ten C2 lessons and the entire C1–A1/A2 bank. Structural balance is not a substitute for checking whether each distractor is genuinely plausible and unambiguously incorrect. Browser testing and qualified Spanish review remain pending.
+
+
+---
+
+# Learner-Perspective Product UX & Usability Audit Plan
+
+**Audit ID:** UX-AUDIT-01  
+**Added:** 10 December 2026  
+**Status:** PLANNED — user-reported concerns recorded; systematic live/browser audit not yet performed  
+**Purpose:** Extend the existing audit programme from curriculum/source correctness to the complete learner-facing experience. This is an addition to the existing audit log, not a replacement for A1–C2 curriculum reviews or the Phase 5 implementation tracker.
+
+## 1. Audit principle
+
+Evaluate Spanish Seekho as a first-time learner would experience it, not as its developer or maintainer understands its file structure. The primary test persona is a Pakistani learner opening the public link for the first time on a mobile phone, with no prior explanation of the project.
+
+The first-visit test question is:
+
+> Can a new learner quickly understand what Spanish Seekho offers, identify where to begin, find the right level and lesson, understand the available learning tools, and successfully use the visible controls without outside guidance?
+
+A feature or destination does not count as discoverable merely because its file, route, link or code exists. It must be visible, understandable, reachable and usable in the rendered product.
+
+## 2. Initial user-reported concerns (not yet independently confirmed)
+
+The project owner reports that users have struggled to understand the site and have described the experience as confusing. The following are recorded as audit inputs, not yet as verified defects:
+
+| ID | User-reported concern | Audit question | Initial status |
+|---|---|---|---|
+| UX-001 | A first-time visitor cannot quickly understand what the website is or where to start. | Is the purpose, audience, value and primary next action clear within the first screen/first 10–15 seconds? | Reported — verify |
+| UX-002 | Homepage lesson order and presentation do not feel properly arranged. | Are levels, units, lessons and closing activities presented in a clear, consistent learning sequence? | Reported — verify |
+| UX-003 | Buttons and overall appearance feel inconsistent or unfinished. | Are button styles, labels, hierarchy, spacing, cards and interaction states consistent across the product? | Reported — verify |
+| UX-004 | Logo/brand mark is not visibly apparent to users. | Does the logo actually render at useful size and contrast on common mobile and desktop viewports? | Reported — verify |
+| UX-005 | C1 and C2 are effectively invisible to users. | Can learners discover and enter both advanced levels from the main learner journey and relevant course navigation? | Reported — verify |
+| UX-006 | B1 and B2 feel awkward and use outdated “click here” style links/buttons. | Do their landing pages provide the same modern, clear navigation and interaction patterns as the intended shared experience? | Reported — verify |
+| UX-007 | Other pages also look inconsistent. | Do home, level, unit, lesson, practice, tool and closing pages feel like one coherent product? | Reported — verify |
+| UX-008 | Games, flashcards and other learning tools are missing or incomplete. | Which tools exist, which are linked, which are functional, which are partial, and which are only planned? | Reported — verify |
+| UX-009 | Users cannot reliably understand how to navigate the product. | Can users move between levels, units, lessons, practice and tools without dead ends or guesswork? | Reported — verify |
+
+### Important source-versus-experience note
+
+A preliminary source inspection of the current `main` homepage found an image element referencing `assets/logo-horizontal.svg`, six A1–C2 pathway cards, and a complete-lesson-directory section in the HTML. This does **not** establish that the logo or cards are visible, legible, correctly ordered, responsive or usable in a real browser. The reported visibility problem must therefore be tested at the rendered UI/CSS/device level; do not mark it resolved merely because markup or hrefs exist.
+
+## 3. Audit scope — the whole learner-facing product
+
+The audit must cover every public-facing page and user journey, not just the homepage:
+
+1. **First impression and homepage:** brand visibility, purpose, audience, value proposition, primary CTA, first lesson preview, level overview, content order, visual hierarchy and page length.
+2. **Global navigation and information architecture:** header, footer, menus, breadcrumbs, back/next controls, course directory, cross-links, active states and route consistency.
+3. **All six level hubs:** A1, A2, B1, B2, C1 and C2. Check level identity, prerequisites/positioning, unit structure, lesson ordering, progress cues, closing modules and route discoverability.
+4. **All unit and lesson pages:** titles, orientation, lesson objectives, content hierarchy, previous/next links, return-to-level route, practice controls, quiz flow, feedback and progress state.
+5. **Practice and learning tools:** flashcards, games, quizzes, vocabulary practice, word explorer, audio/listen controls, review activities and any other tool surfaced in navigation or page content.
+6. **Closing/review modules:** end-of-unit and end-of-level activities, assessment instructions, completion feedback and onward navigation.
+7. **Supporting pages:** about/help/how-to, offline/PWA information, language settings, accessibility information and any other learner-facing route discovered in the site inventory.
+8. **Shared visual system:** typography, color tokens, spacing, cards, buttons, links, icons, illustrations, logo use, focus/hover/pressed/disabled states and responsive behavior.
+9. **Functional and technical experience:** internal/external links, route loading, browser console/runtime errors, local progress persistence, quiz state, audio/TTS fallback, offline behavior, install flow and slow-network behavior.
+10. **Accessibility and inclusivity:** readable text, contrast, touch target size, keyboard navigation, visible focus, semantic labels, screen-reader names, Urdu/RTL rendering and language-toggle behavior.
+
+## 4. Required user journeys
+
+Run these journeys as a new learner, without relying on repository knowledge:
+
+- **Journey A — first visit:** open the public homepage from a clean browser state; identify the product, audience, free/paid status, language support and first action.
+- **Journey B — beginner start:** homepage → A1 → first lesson → complete a practice/quiz interaction → receive understandable feedback → move to the next lesson → return to the A1 overview.
+- **Journey C — level discovery:** find and open A2, B1, B2, C1 and C2 from the normal navigation; understand what each level means and how its lessons are organised.
+- **Journey D — direct lesson entry:** open a lesson from a shared/direct URL; understand its level, unit, position and available next action; navigate back without getting lost.
+- **Journey E — practice tools:** discover each advertised tool, open it, complete its main interaction, receive feedback and return to the course.
+- **Journey F — progress continuity:** complete an activity, navigate away, reload and return; verify what progress is saved and how the learner can see it.
+- **Journey G — mobile use:** repeat the key journeys on a narrow mobile viewport and a real Android device where available, including portrait layout, touch controls, menus and Urdu/RTL content.
+- **Journey H — offline/PWA:** test only after recording the online baseline; install/cache where supported, disconnect, reopen and identify which learning functions genuinely work offline.
+
+## 5. Audit method and evidence standard
+
+### Pass 1 — inventory and route map
+- Enumerate every public HTML route, level index, lesson, practice page, tool, closing activity and support page from the repository.
+- Build a route map showing how a learner can reach each page from the homepage and from related pages.
+- Identify orphan pages, duplicate entry points, missing links, inconsistent naming and routes that exist but are not exposed to learners.
+
+### Pass 2 — first-time learner walkthrough
+- Start from a clean browser state and use only visible interface cues.
+- Record time-to-understand, time-to-first-lesson, number of taps/clicks, dead ends, unclear labels and points where help would be needed.
+- Do not explain the interface to the tester during the task.
+
+### Pass 3 — visual and responsive review
+- Inspect the same page types at mobile-first and desktop widths.
+- Capture screenshots/evidence for logo visibility, hierarchy, alignment, clipping, overflow, typography, spacing, button consistency, card consistency and responsive navigation.
+- Check rendered appearance; source markup alone is insufficient.
+
+### Pass 4 — interaction and link verification
+- Click every visible primary CTA and representative repeated controls; systematically validate all internal navigation targets.
+- Verify buttons do what their labels promise, links have descriptive labels, disabled states are clear, and no control is decorative or inert while appearing interactive.
+- Test quizzes, flashcards, games, audio, progress and settings as real interactions, not merely as present HTML elements.
+
+### Pass 5 — cross-page consistency
+- Compare homepage, all six level hubs, representative lessons from each level, closing modules and every tool page.
+- Record inconsistent page templates, legacy “click here” links, competing button styles, different navigation models and inconsistent terminology.
+- Preserve useful level-specific teaching differences; consistency means a coherent design system, not forcing every lesson to have identical content.
+
+### Pass 6 — learner outcome and accessibility checks
+- Confirm a learner can tell what to do next, what happened after an action, whether progress was saved and how to recover from an error.
+- Check touch targets, contrast, focus, keyboard operation, semantic labels, screen-reader naming, language direction and Urdu/Roman Urdu readability.
+
+## 6. Severity and evidence rules
+
+| Severity | Meaning | Examples |
+|---|---|---|
+| P0 — Critical blocker | A core journey cannot be completed or the product is inaccessible/broken for a major user group. | Homepage fails to load; primary route broken; essential interaction unusable. |
+| P1 — Major | A learner is likely to get lost, misunderstand the product or fail to find a core level/feature. | C1/C2 not discoverable; unclear start action; broken course navigation; logo/brand identity effectively absent. |
+| P2 — Moderate | Friction or inconsistency materially harms confidence, clarity or task completion. | Legacy links, inconsistent buttons, unclear progress feedback, awkward page hierarchy. |
+| P3 — Polish | Minor visual or wording issue with limited task impact. | Small spacing, icon or microcopy inconsistency. |
+
+Every finding must include:
+- Unique ID (UX-###), page/route and affected level or feature.
+- Device/viewport and browser where observed.
+- Entry route and exact steps to reproduce.
+- Expected learner experience versus actual experience.
+- Evidence (screenshot, URL, test result, console/runtime note where relevant).
+- Severity, affected audience, frequency/scope and proposed outcome.
+- Status: Reported / Not yet tested / Confirmed / Fix planned / Fixed in source / Verified live.
+- Links to any existing curriculum or implementation-tracker item to prevent duplicate work.
+
+Never promote a user report to “confirmed” without reproducible evidence. Never mark a fix “verified” based only on a source edit or successful deployment.
+
+## 7. Deliverables to add to the existing audit system
+
+1. This section remains the audit charter and initial report register inside `docs/CURRICULUM-AUDIT-LOG.md`.
+2. During execution, append dated evidence-based UX findings to this log using the UX-### IDs.
+3. After the whole-site audit is complete, create a consolidated learner-journey scorecard and route coverage matrix in the existing documentation system; link it here rather than duplicating all evidence.
+4. Merge confirmed repair work into `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`, preserving the original UX-### ID as the cross-reference.
+5. Update `docs/MASTER-EXECUTION-ROADMAP.md` only after audit findings are consolidated and priorities are agreed.
+
+## 8. Audit-first constraints
+
+- This phase is **audit and documentation only**. Do not redesign, rewrite, remove, rename, reorder or deploy pages while the baseline audit is still in progress.
+- Do not treat missing visibility as proof that a route or feature does not exist; distinguish “not implemented”, “implemented but not linked”, “linked but not visible”, “visible but broken” and “working but confusing”.
+- Do not mark C1/C2 complete or absent based solely on homepage source; inspect their rendered entry points and actual lesson journeys.
+- Do not replace existing A1–C2 curriculum findings or repeat completed source audits. Cross-reference existing IDs where issues overlap.
+- Preserve lesson URLs, progress keys, existing learner data and offline behavior as protected areas during any later repair phase.
+- Browser/device QA must be explicitly marked pending when it has not been performed. If owner-side testing is needed, list the exact steps and evidence required rather than silently treating it as passed.
+- Audit all page types and all six levels before starting broad visual redesign or feature implementation. Fixes will follow a prioritized, evidence-backed plan.
+
+## 9. Exit criteria — when this audit can be called complete
+
+- Every public-facing route is inventoried and classified.
+- All six levels and representative/full lesson navigation paths have been walked.
+- Every advertised learning tool has an implementation/discoverability/functionality status.
+- First-visit, mobile, desktop, progress, quiz, audio and offline journeys have evidence or an explicit limitation.
+- Findings have severity, reproduction steps, evidence and unique IDs.
+- Duplicate curriculum/technical findings are cross-referenced rather than copied.
+- A consolidated, ordered repair backlog exists in the master implementation tracker.
+- No item is described as fixed or verified without live/runtime evidence appropriate to that item.
+
+**Current status:** Audit plan added. The actual whole-site learner-perspective walkthrough, rendered UI inspection, device checks and feature-by-feature verification remain NOT STARTED / PENDING. No product code or live site was changed by this plan.
