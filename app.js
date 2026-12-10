@@ -7,7 +7,7 @@ const words=[
 ];
 const copy={
  roman:{
-  wordExplorerLink:"Word Explorer ↗",heroEyebrow:"PAKISTAN KE LIYE FREE SPANISH LEARNING",headline:"Spanish seekhna<br><em>ab asaan hai.</em>",intro:"Bilkul zero se shuru karein. Roman Urdu mein samjhein, Urdu aur English support ke saath rozmarrah Spanish seekhein.",start:"A1 se shuru karein",explorePractice:"Practice dekhein",trustLine:"Free core learning · Roman Urdu first · Pakistan ke liye",
+  wordExplorerLink:"Word Explorer ↗",continueEyebrow:"AAP KA AGLA QADAM",continueProgress:"Aap ne {done} mein se {total} lessons complete kiye. Agla lesson kholein.",continueDone:"Aap ne {level} ke tamam core lessons complete kar liye hain. Course page par closing activities dekhein.",continueAction:"Continue →",heroEyebrow:"PAKISTAN KE LIYE FREE SPANISH LEARNING",headline:"Spanish seekhna<br><em>ab asaan hai.</em>",intro:"Bilkul zero se shuru karein. Roman Urdu mein samjhein, Urdu aur English support ke saath rozmarrah Spanish seekhein.",start:"A1 se shuru karein",explorePractice:"Practice dekhein",trustLine:"Free core learning · Roman Urdu first · Pakistan ke liye",
   wordOfDay:"AAJ KA SPANISH LAFZ",holaMeaning:"Hello · Salam",statLevels:"Chhay learning levels",statLanguageValue:"Roman Urdu",statLanguage:"Default learning support",statFreeValue:"Free",statFree:"Core lessons muft hain",
   firstStepEyebrow:"AAP KA PEHLA QADAM",lessonTitle:"Aaj ke 5 Spanish words",lessonSub:"Useful alfaaz sunein, parhein aur yaad karein.",quickCheck:"CHHOTA SA TEST",quizTitle:"Chhota sa test — ready?",question:"“Gracias” ka kya matlab hai?",answerThankYou:"Shukriya",answerGoodbye:"Khuda hafiz",answerPlease:"Meherbani karke",
   pathEyebrow:"APNA LEVEL CHUNEIN",pathTitle:"Apna learning path chunein",pathSub:"Bilkul beginner hain? A1 se shuru karein. Har level ka apna course page hai.",a1Desc:"Spanish ki bunyaad: greetings, daily words aur simple conversations.",a2Desc:"Rozmarrah situations, past experiences aur plans par baat karein.",b1Desc:"Apne tajurbe bayan karein, opinions dein aur connected Spanish use karein.",b2Desc:"Complex ideas, arguments aur detailed conversations ko samjhein.",c1Desc:"Academic, professional aur nuanced communication ko develop karein.",c2Desc:"Complex material aur subtle meanings ke saath precise expression par kaam karein.",startLevel:"A1 shuru karein →",openLevel:"Course kholein →",levelNote:"Har level ke course page par available lessons aur end-of-level activities dekhein. Aap apni munasib level ko seedha open kar sakte hain.",
@@ -20,7 +20,7 @@ const copy={
   languageHeading:"Apni language chunein",languageSub:"Website ki zaban select karein.",languageRoman:"Asaan Roman Urdu mein",languageUrdu:"Urdu rasm-ul-khat mein",languageEnglish:"Learn with English support",listen:"▶ Sunen",correct:"¡Muy bien! Gracias ka matlab Shukriya hai.",incorrect:"Dobara koshish karein — Gracias ka matlab Shukriya hai. ¡Sigue practicando!"
  },
  urdu:{
-  wordExplorerLink:"ورڈ ایکسپلورر ↗",heroEyebrow:"پاکستان کے لیے مفت ہسپانوی تعلیم",headline:"ہسپانوی سیکھنا<br><em>اب آسان ہے۔</em>",intro:"بالکل ابتدا سے سیکھیں۔ رومن اردو میں سمجھیں، اور اردو و انگریزی کی مدد سے روزمرہ ہسپانوی سیکھیں۔",start:"A1 سے شروع کریں",explorePractice:"مشق دیکھیں",trustLine:"بنیادی اسباق مفت · رومن اردو پہلے · پاکستان کے لیے",
+  wordExplorerLink:"ورڈ ایکسپلورر ↗",continueEyebrow:"آپ کا اگلا قدم",continueProgress:"آپ نے {total} میں سے {done} اسباق مکمل کیے ہیں۔ اگلا سبق کھولیں۔",continueDone:"آپ نے {level} کے تمام بنیادی اسباق مکمل کر لیے ہیں۔ اختتامی سرگرمیوں کے لیے کورس صفحہ کھولیں۔",continueAction:"جاری رکھیں →",heroEyebrow:"پاکستان کے لیے مفت ہسپانوی تعلیم",headline:"ہسپانوی سیکھنا<br><em>اب آسان ہے۔</em>",intro:"بالکل ابتدا سے سیکھیں۔ رومن اردو میں سمجھیں، اور اردو و انگریزی کی مدد سے روزمرہ ہسپانوی سیکھیں۔",start:"A1 سے شروع کریں",explorePractice:"مشق دیکھیں",trustLine:"بنیادی اسباق مفت · رومن اردو پہلے · پاکستان کے لیے",
   wordOfDay:"آج کا ہسپانوی لفظ",holaMeaning:"سلام · Hello",statLevels:"سیکھنے کے چھ درجے",statLanguageValue:"رومن اردو",statLanguage:"بنیادی تدریسی زبان",statFreeValue:"مفت",statFree:"بنیادی اسباق مفت ہیں",
   firstStepEyebrow:"آپ کا پہلا قدم",lessonTitle:"آج کے پانچ ہسپانوی الفاظ",lessonSub:"مفید الفاظ سنیں، پڑھیں اور یاد کریں۔",quickCheck:"مختصر سوال",quizTitle:"ایک چھوٹا سا ٹیسٹ — تیار؟",question:"“Gracias” کا کیا مطلب ہے؟",answerThankYou:"شکریہ",answerGoodbye:"خدا حافظ",answerPlease:"براہِ کرم",
   pathEyebrow:"اپنا درجہ منتخب کریں",pathTitle:"اپنا تعلیمی راستہ چنیں",pathSub:"بالکل نئے ہیں؟ A1 سے شروع کریں۔ ہر درجے کا اپنا کورس صفحہ ہے۔",a1Desc:"ہسپانوی کی بنیاد: سلام، روزمرہ الفاظ اور آسان گفتگو۔",a2Desc:"روزمرہ حالات، ماضی کے تجربات اور منصوبوں پر بات کریں۔",b1Desc:"اپنے تجربات بیان کریں، رائے دیں اور مربوط ہسپانوی استعمال کریں۔",b2Desc:"پیچیدہ خیالات، دلائل اور تفصیلی گفتگو سمجھیں۔",c1Desc:"تعلیمی، پیشہ ورانہ اور باریک مفہوم والی گفتگو بہتر بنائیں۔",c2Desc:"پیچیدہ مواد اور باریک معانی کو درست انداز میں بیان کرنے کی مشق کریں۔",startLevel:"A1 شروع کریں →",openLevel:"کورس کھولیں →",levelNote:"ہر کورس صفحے پر دستیاب اسباق اور اختتامی سرگرمیاں دیکھیں۔ آپ اپنی مناسب سطح براہِ راست کھول سکتے ہیں۔",
@@ -33,7 +33,7 @@ const copy={
   languageHeading:"اپنی زبان منتخب کریں",languageSub:"ویب سائٹ کی زبان منتخب کریں۔",languageRoman:"آسان رومن اردو میں",languageUrdu:"اردو رسم الخط میں",languageEnglish:"انگریزی کی مدد سے سیکھیں",listen:"▶ سنیں",correct:"بہت خوب! Gracias کا مطلب شکریہ ہے۔",incorrect:"دوبارہ کوشش کریں — Gracias کا مطلب شکریہ ہے۔"
  },
  english:{
-  wordExplorerLink:"Word Explorer ↗",heroEyebrow:"FREE SPANISH LEARNING FOR PAKISTAN",headline:"Learn Spanish<br><em>the friendly way.</em>",intro:"Start from zero. Learn everyday Spanish with Roman Urdu explanations and Urdu and English support.",start:"Start with A1",explorePractice:"Explore practice",trustLine:"Free core learning · Roman Urdu first · Made for Pakistan",
+  wordExplorerLink:"Word Explorer ↗",continueEyebrow:"YOUR NEXT STEP",continueProgress:"You have completed {done} of {total} lessons. Open your next lesson.",continueDone:"You have completed all {level} core lessons. Open the course page for end-of-level activities.",continueAction:"Continue →",heroEyebrow:"FREE SPANISH LEARNING FOR PAKISTAN",headline:"Learn Spanish<br><em>the friendly way.</em>",intro:"Start from zero. Learn everyday Spanish with Roman Urdu explanations and Urdu and English support.",start:"Start with A1",explorePractice:"Explore practice",trustLine:"Free core learning · Roman Urdu first · Made for Pakistan",
   wordOfDay:"SPANISH WORD OF THE DAY",holaMeaning:"Hello · Salam",statLevels:"Six learning pathways",statLanguageValue:"Roman Urdu",statLanguage:"Default learning support",statFreeValue:"Free",statFree:"Core lessons are free",
   firstStepEyebrow:"YOUR FIRST STEP",lessonTitle:"5 Spanish words for today",lessonSub:"Listen, read and remember useful words.",quickCheck:"QUICK CHECK",quizTitle:"A quick check — ready?",question:"What does “Gracias” mean?",answerThankYou:"Thank you",answerGoodbye:"Goodbye",answerPlease:"Please",
   pathEyebrow:"CHOOSE YOUR LEVEL",pathTitle:"Choose your learning path",pathSub:"Completely new to Spanish? Start with A1. Each level has its own course page.",a1Desc:"Build the basics: greetings, everyday words and simple conversations.",a2Desc:"Talk about everyday situations, past experiences and plans.",b1Desc:"Describe experiences, share opinions and use connected Spanish.",b2Desc:"Understand complex ideas, arguments and detailed conversations.",c1Desc:"Develop academic, professional and nuanced communication.",c2Desc:"Work towards precise expression across complex material and subtle meanings.",startLevel:"Start A1 →",openLevel:"Open course →",levelNote:"Each course page contains its available lessons and end-of-level activities. You can open the level that suits you directly.",
@@ -62,6 +62,46 @@ function renderWords(){
  grid.innerHTML=words.map(word=>{const meaning=language==="urdu"?word.urduMeaning:language==="english"?word.en:word.romanMeaning;return '<article class="word-card"><span class="spanish" lang="es">'+word.es+'</span><span class="meaning">'+meaning+'</span><span class="pronounce">'+word.roman+'</span><span class="urdu" lang="ur" dir="rtl">'+word.urdu+'</span><button class="speak" data-speak="'+word.es+'" type="button">'+copy[language].listen+'</button></article>'}).join("");
  grid.querySelectorAll("[data-speak]").forEach(button=>button.addEventListener("click",()=>speak(button.dataset.speak)));
 }
+
+const progressLevels=[
+ {level:"A1",key:"ss-a1-done",total:25,folder:"a1"},
+ {level:"A2",key:"ss-a2-done",total:23,folder:"a2"},
+ {level:"B1",key:"ss-b1-done",total:24,folder:"b1"},
+ {level:"B2",key:"ss-b2-done",total:24,folder:"b2"},
+ {level:"C1",key:"ss-c1-done",total:24,folder:"c1"},
+ {level:"C2",key:"ss-c2-done",total:24,folder:"c2"}
+];
+function readProgressIds(key){
+ try{const value=JSON.parse(localStorage.getItem(key)||"[]");return Array.isArray(value)?value.map(String):[]}catch(_){return[]}
+}
+function renderContinueLearning(){
+ const card=document.getElementById("continueLearning");if(!card)return;
+ let active=null;
+ for(const pathway of progressLevels){
+  const done=new Set(readProgressIds(pathway.key).filter(id=>/^lesson-(0[1-9]|1\\d|2[0-5])$/.test(id)));
+  if(done.size)active={...pathway,done};
+ }
+ if(!active)return;
+ let next=0;
+ for(let number=1;number<=active.total;number++){
+  if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+ }
+ const message=document.getElementById("continueMessage");
+ const link=document.getElementById("continueLink");
+ const strings=copy[language]||copy.roman;
+ if(next){
+  message.textContent=strings.continueProgress.replace("{done}",String(active.done.size)).replace("{total}",String(active.total));
+  link.href=active.folder+"/lesson-"+String(next).padStart(2,"0")+".html";
+  link.setAttribute("aria-label",active.level+" lesson "+String(next).padStart(2,"0"));
+ }else{
+  message.textContent=strings.continueDone.replace("{level}",active.level);
+  link.href=active.folder+"/index.html";
+  link.setAttribute("aria-label",active.level+" course page");
+ }
+ link.textContent=strings.continueAction;
+ card.hidden=false;
+}
+
 function applyLanguage(){
  const strings=copy[language]||copy.roman;
  document.querySelectorAll("[data-i18n]").forEach(element=>{const key=element.dataset.i18n;if(strings[key]!==undefined)element.innerHTML=strings[key]});
@@ -70,7 +110,7 @@ function applyLanguage(){
  const button=document.getElementById("languageButton");if(button)button.textContent=(labels[language]||labels.roman)+" ▾";
  document.querySelectorAll("[data-language-choice]").forEach(choice=>choice.setAttribute("aria-pressed",String(choice.dataset.languageChoice===language)));
  const nav=document.querySelector(".mobile-nav");if(nav){nav.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(strings[key])el.textContent=strings[key]})}
- renderWords();
+ renderWords();renderContinueLearning();
 }
 function openLanguagePicker(){
  let dialog=document.getElementById("languageDialog");
