@@ -85,14 +85,13 @@ function openLanguagePicker(){
 function addMobileNavigation(){
  if(document.querySelector(".mobile-nav"))return;
  const nav=document.createElement("nav");nav.className="mobile-nav";nav.setAttribute("aria-label","Main navigation");
- nav.innerHTML='<a class="active" href="./" aria-current="page"><span>⌂</span><small data-i18n="navHome">Home</small></a><a href="a1/index.html"><span>▤</span><small data-i18n="navLearn">Learn</small></a><a href="#practice-tools"><span>✦</span><small data-i18n="navPractice">Practice</small></a><a href="a1/index.html#progressText"><span>◷</span><small data-i18n="navProgress">Progress</small></a><button type="button" id="navLanguage"><span>文</span><small data-i18n="navLanguage">Language</small></button>';
+ nav.innerHTML='<a class="active" href="./" aria-current="page"><span>⌂</span><small data-i18n="navHome">Home</small></a><a href="a1/index.html"><span>▤</span><small data-i18n="navLearn">Learn</small></a><a href="#practice-tools"><span>✦</span><small data-i18n="navPractice">Practice</small></a><a href="#all-lessons"><span>▦</span><small data-i18n="navProgress">Courses</small></a><button type="button" id="navLanguage"><span>文</span><small data-i18n="navLanguage">Language</small></button>';
  document.body.append(nav);document.getElementById("navLanguage").addEventListener("click",openLanguagePicker);
 }
-const mobileLabels={roman:{navHome:"Home",navLearn:"Learn",navPractice:"Practice",navProgress:"Progress",navLanguage:"Language"},urdu:{navHome:"گھر",navLearn:"سیکھیں",navPractice:"مشق",navProgress:"پیش رفت",navLanguage:"زبان"},english:{navHome:"Home",navLearn:"Learn",navPractice:"Practice",navProgress:"Progress",navLanguage:"Language"}};
+const mobileLabels={roman:{navHome:"Home",navLearn:"Learn",navPractice:"Practice",navProgress:"Courses",navLanguage:"Language"},urdu:{navHome:"گھر",navLearn:"سیکھیں",navPractice:"مشق",navProgress:"کورسز",navLanguage:"زبان"},english:{navHome:"Home",navLearn:"Learn",navPractice:"Practice",navProgress:"Courses",navLanguage:"Language"}};
 copy.roman.navHome="Home";copy.roman.navLearn="Seekhein";copy.roman.navPractice="Practice";copy.roman.navProgress="Progress";copy.roman.navLanguage="Zaban";
 copy.urdu.navHome="گھر";copy.urdu.navLearn="سیکھیں";copy.urdu.navPractice="مشق";copy.urdu.navProgress="پیش رفت";copy.urdu.navLanguage="زبان";
 copy.english.navHome="Home";copy.english.navLearn="Learn";copy.english.navPractice="Practice";copy.english.navProgress="Progress";copy.english.navLanguage="Language";
-copy.roman.correct=copy.roman.correct;copy.urdu.correct=copy.urdu.correct;
 const languageButton=document.getElementById("languageButton");if(languageButton)languageButton.addEventListener("click",openLanguagePicker);
 const answers=document.getElementById("answers");
 if(answers)answers.addEventListener("click",event=>{const selected=event.target.closest("button[data-answer]");if(!selected)return;const correct=selected.dataset.answer==="Thank you";const feedback=document.getElementById("feedback");if(feedback)feedback.textContent=correct?copy[language].correct:copy[language].incorrect;answers.querySelectorAll("button").forEach(button=>button.disabled=true);if(correct&&!completed.includes("quiz1")){completed.push("quiz1");try{localStorage.setItem("ss-completed",JSON.stringify(completed))}catch(_){}}});
