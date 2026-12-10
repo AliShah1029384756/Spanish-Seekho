@@ -637,3 +637,81 @@ Never promote a user report to “confirmed” without reproducible evidence. Ne
 - No item is described as fixed or verified without live/runtime evidence appropriate to that item.
 
 **Current status:** Audit plan added. The actual whole-site learner-perspective walkthrough, rendered UI inspection, device checks and feature-by-feature verification remain NOT STARTED / PENDING. No product code or live site was changed by this plan.
+
+
+---
+
+## UX-AUDIT-01 — Pass 1: Repository Route Inventory & Homepage First-Visit Baseline
+
+**Audit date:** 10 December 2026  
+**Status:** Pass 1 inventory completed from the current `main` tree; homepage read-only browser walkthrough completed; full route-by-route browser verification remains pending.  
+**Evidence sources:** GitHub recursive tree for `main`; source inspection of homepage, six level index pages, shared stylesheets and A1 practice page; live read-only homepage browser walkthrough at the public GitHub Pages URL.  
+**No source code or live website files were changed during this pass.**
+
+### A. Route inventory — source-confirmed
+
+The current repository tree contains **220 tracked files**, including **183 HTML pages** across the homepage, six level areas and Word Explorer.
+
+| Area | Pages / files identified | Inventory result |
+|---|---:|---|
+| Homepage | 1 HTML page | `index.html` |
+| A1 | 25 core lessons, 4 closing modules, 6 Spain Life scenarios, 1 course hub, 1 practice page | 37 HTML pages |
+| A2 | 23 core lessons, 4 closing modules, 1 course hub | 28 HTML pages |
+| B1 | 24 core lessons, 4 closing modules, 1 course hub | 29 HTML pages |
+| B2 | 24 core lessons, 4 closing modules, 1 course hub | 29 HTML pages |
+| C1 | 24 core lessons, 4 closing modules, 1 course hub | 29 HTML pages |
+| C2 | 24 core lessons, 4 closing modules, 1 course hub | 29 HTML pages |
+| Word Explorer | 1 HTML page | `tools/word-explorer.html` |
+
+**Totals:** 144 core lesson pages; 24 closing/review/project/assessment/readiness pages; 6 A1 Spain Life scenario pages; 6 level hubs; 1 A1 practice page; 1 homepage; 1 Word Explorer page = **183 HTML pages**.
+
+The tree also contains shared root assets/scripts/styles, A1 course CSS and app shell, Word Explorer CSS/JS, manifest/service worker and 21 documentation files. This is a source inventory only: file presence does not prove that a page is linked, discoverable, visually correct or functionally complete.
+
+### B. Homepage first-visit walkthrough — live desktop browser observation
+
+A read-only browser walkthrough of the public homepage was completed. The browser agent reported the following observations in that session:
+
+- The header logo was visible and readable as “Spanish Seekho”; the hero purpose statement and “Start learning” CTA were clear.
+- The pathway section displayed six ordered cards: A1, A2, B1, B2, C1 and C2, each with a route to its respective level hub.
+- Visible homepage sections included a five-word vocabulary area with Listen controls, a Quick Practice multiple-choice question, the learning pathway, the course directory, Spain Life scenarios and Word Explorer.
+- The header language selector opened a language dialog; the session reported a Close control.
+- The homepage did not expose a clearly named Flashcards or Games section. The “Practice” link was the visible route into A1 practice.
+- The browser report identified learner-facing development/QA notes on B1, B2, C1 and C2 cards, including “owner live QA remains pending”, “B2 remains in development; browser QA is pending”, and browser/device QA notes.
+- The report did not establish full lesson completion, actual mobile-device behavior, all link destinations, or the functionality of every learning tool.
+
+**Important conflict to resolve:** The project owner has relayed user complaints that C1/C2, the logo and navigation are not visible or understandable for some learners. The single browser session above reported the six pathway cards and homepage logo as visible. This is not grounds to dismiss the complaints: the observed browser session is not a substitute for narrow-screen/real-Android testing, user-session testing, or testing every entry point. Record these as a discrepancy requiring further evidence, not as a resolved issue.
+
+### C. Confirmed source-level findings from homepage and level-hub inspection
+
+| Finding ID | Observation | Severity | Status |
+|---|---|---|---|
+| UX-010 | The homepage has six A1–C2 pathway cards in source, each linked to its corresponding level hub. | — | Source-confirmed; browser session also reported visible cards |
+| UX-011 | The homepage “Complete Lesson Directory” contains detail sections for A1, A2, B1 and B2 only. No C1 or C2 detail section appears in that directory. C1/C2 are present in the separate pathway cards, but not in the detailed directory. This can make advanced content feel absent when learners rely on the directory. | P1 | Confirmed in source; learner impact to verify |
+| UX-012 | Internal development/owner QA status wording is embedded in public-facing B1, B2, C1 and C2 pathway descriptions. This exposes project-management language to learners and creates uncertainty about whether a level is ready to use. | P1 | Confirmed in source and observed in browser report |
+| UX-013 | The C2 level hub does not reference the shared `assets/logo-horizontal.svg` image, whereas A1–C1 hubs do. Its header therefore does not use the same visible logo asset as the other level hubs. | P2 | Confirmed in source; rendered impact to verify |
+| UX-014 | A2, B1, B2, C1 and C2 load the shared `a1/course.css` stylesheet; A1 also loads it locally. A shared stylesheet exists, but shared styling alone does not prove consistent page structure, navigation, responsive layout or component behavior. | — | Source-confirmed; visual comparison pending |
+| UX-015 | The A1 practice page contains four named modes: Flashcards, Matching, Listening and Sentence building. The homepage exposes a generic “Practice” CTA rather than previewing/naming these modes. | P2 | Modes confirmed in source; interactions and discoverability need browser testing |
+| UX-016 | No dedicated game page or separate game route was found in the repository route inventory. This does not rule out game-like interactions embedded in another page; inspect A1 practice and all tools before concluding games are absent. | P2 | Route inventory confirmed; embedded behavior pending |
+| UX-017 | The C1 and C2 course hubs contain 24 core lesson routes and four closing-module routes each. Their files and hub routes exist in the repository. Their availability in the source does not prove that first-time learners can find them easily or that every route works in a browser. | — | Source-confirmed; route/browser QA pending |
+| UX-018 | All six level hubs reference the shared logo except C2; all six have a course heading and lesson links in source. | — | Source-confirmed; rendered consistency pending |
+
+### D. Homepage content and navigation observations
+
+- The hero uses “Spanish seekhna ab asaan hai.”, describes Urdu/Roman Urdu/English support and free access, and links “Start learning” to A1.
+- A secondary “Practice” link leads to `a1/practice.html`.
+- The pathway card CTA labels are not fully consistent: A1/B2/C1/C2 use “START …”, while A2/B1 use “OPEN …”.
+- The detailed course directory has four expandable level sections (A1–B2) and omits C1/C2 entirely.
+- The homepage contains a long selected/direct lesson directory, which may compete with the simpler “start here” journey. Its information hierarchy and mobile length need a dedicated visual assessment.
+- The homepage includes internal QA/development notes in learner-facing descriptions. These should be treated as P1 copy/product defects, not silently removed during this audit.
+- The homepage has Word Explorer and Spain Life sections; the exact route and content of each supporting page remain to be inspected.
+
+### E. Immediate follow-up work — still audit, not repair
+
+1. Inspect the public homepage at narrow mobile widths and on a real Android device if available; compare the logo, pathway cards, course directory, bottom navigation and first action.
+2. Run the first-time learner journey into each level hub, especially B1, B2, C1 and C2, and verify visible navigation, return paths and lesson entry.
+3. Inspect the four practice modes in `a1/practice.html` and test each interaction; distinguish a working learning activity from a game, a flashcard label from a flashcard implementation, and a source element from a usable feature.
+4. Inspect representative lesson pages from all six levels, then expand to every route for link and template consistency.
+5. Inspect Word Explorer and all six Spain Life scenarios; check whether their links are discoverable and whether their interfaces match the course pages.
+6. Append evidence-based findings with UX IDs and then cross-reference confirmed repair items in `docs/MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`. Do not begin broad redesign or modify lesson content during the baseline audit.
+
+**Pass 1 conclusion:** The project has a substantial route/content footprint, including C1 and C2 lesson hubs and a four-mode A1 practice page. The primary learner-facing risks now visible from the baseline are the missing C1/C2 detail-directory entries, public-facing internal QA notes, inconsistent level CTA wording, C2 logo omission, and weak homepage discoverability of the practice modes. Actual mobile experience, all page templates and interactive functionality remain unverified.
