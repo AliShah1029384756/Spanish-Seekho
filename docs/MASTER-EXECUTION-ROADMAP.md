@@ -524,3 +524,46 @@ Created a selective map of verified Spain Spanish features and practical vocabul
 ### Phase 9 — MIR-041–046 progress
 
 Confirmed the sampled A2–B2 grammar/argument recurrences as intentional spirals; varied the near-duplicate B1 L06 and B2 L24 phrases. Capstone formats differ by level without changing the core lesson shell. C2 review gained a calibrated-evidence model and duplicate audio buttons were removed. Created the Spain Spanish feature map. Advanced prose review remains open for qualified native-speaker input.
+
+
+---
+
+## 13. External CEFR readiness overlay — added 10 December 2026
+
+An external evaluator's A1–C2 review has been incorporated as a cross-cutting workstream, not as a new numbered phase. The complete captured evaluation and action plan is in [`EXTERNAL-CEFR-READINESS-REVIEW-2026-12-10.md`](EXTERNAL-CEFR-READINESS-REVIEW-2026-12-10.md); its execution register is in [`MASTER-IMPLEMENTATION-REPAIR-TRACKER.md`](MASTER-IMPLEMENTATION-REPAIR-TRACKER.md), Section 11 (XCEFR-01–07).
+
+### Why this overlay is necessary
+
+The external review highlights that curriculum scope and actual learner readiness are not the same. It rates A1/A2 as the strongest practical entry path, regards B1/B2 as ambitious but needing stronger independent-performance evidence, and considers C1/C2 not externally validated without qualified Spanish review and deeper QA.
+
+It also exposes a project-wide **visibility and verification gap**. The roadmap must distinguish:
+- planned curriculum;
+- content/functionality implemented in source;
+- indexed and discoverable learner experience;
+- runtime/browser/device tested behavior;
+- deployed/live verified behavior;
+- qualified linguistic/pedagogical review;
+- evidence of learner performance.
+
+A completed source task must never be described as live-tested or CEFR-validated unless the corresponding evidence exists.
+
+### Workstreams integrated into Phases 6–10
+
+| ID | Workstream | Roadmap integration | Required outcome |
+|---|---|---|---|
+| XCEFR-01 | A1–C2 availability and progress truth | Phase 6 and Phase 10 | Reconciled source/index/homepage/progress/live inventory; no stale counts or unsupported availability statements |
+| XCEFR-02 | CEFR can-do and five-skill evidence | Phase 7 and Phase 8 | Map listening, reading, spoken production, spoken interaction and writing to real tasks and criteria |
+| XCEFR-03 | Castilian pronunciation/listening transparency | Phase 9 and Phase 10 | Consistent approximate notation, clear limitations, and device-based es-ES audio/TTS checks |
+| XCEFR-04 | Guided progression and checkpoints | UX track, Phase 7 and Phase 10 | Visible recommended sequence and prerequisite/checkpoint guidance while retaining open lesson access |
+| XCEFR-05 | Qualified Spanish review | Phase 7–10 release gates | Document reviewer scope/qualifications, findings and sign-off; prioritise C1/C2 |
+| XCEFR-06 | Learner-facing transparency | UX track and Phase 6/10 | Learners can understand level scope, skills, next steps and pending QA honestly |
+| XCEFR-07 | Learner outcome evidence | Phase 8 and Phase 10 | Practical productive tasks/rubrics; separate completion from demonstrated ability |
+
+### Execution rule
+
+Do not repeat completed work or create parallel duplicate fixes. First reconcile XCEFR items against the current MIR/NAV/PROG/QUIZ/A11Y registers and UX plan. Reuse existing production rubrics, A1 production tasks, listening transcript controls, pronunciation policy, progression maps, navigation repairs and progress-restoration work where they satisfy the requirement. Extend only where a documented evidence gap remains.
+
+The external report's counts/status descriptions are time-sensitive observations, not the source of truth. Current repository source and deployed learner-facing behavior must be rechecked before changing counts or status copy. Preserve all lesson routes, IDs, progress keys and the approved 168-module planning architecture.
+
+**Overlay exit condition:** XCEFR-01–07 are either closed with evidence or explicitly left open with a reason and next action. No claim of official CEFR accreditation, certification or guaranteed proficiency is permitted without an appropriate basis.
+
