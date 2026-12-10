@@ -1296,3 +1296,6 @@ This overlay does not create duplicate work for existing MIR items. Reconcile th
 **Changed files:** `index.html`, `app.js`, `styles.css`, `sw.js`.
 
 **Status:** Source implementation committed. Live deployment and rendered/interactive QA have not yet been confirmed. Continue by checking the public homepage and then repair only observed regressions.
+
+
+**Follow-up enhancement in the same homepage batch:** A conditional **Continue learning** card now appears only when an existing core-lesson progress key contains a recognised completed lesson. It reads (without writing or migrating) the existing `ss-a1-done` through `ss-c2-done` arrays, selects the highest level with saved progress, and links to the lesson after the highest-numbered completed lesson (or the first incomplete lesson if the core sequence is already complete). First-time visitors with no saved lesson progress do not see the card. End-of-level keys and all learner data remain untouched. All six key names were cross-checked against their level index pages. Homepage language mapping now covers 91 labelled strings including this resume card.
