@@ -1,6 +1,6 @@
 # Roadmap
 
-_Last updated: 9 December 2026_
+_Last updated: 11 December 2026_
 
 ## Implemented learning content (documented snapshot)
 
@@ -381,3 +381,14 @@ Targeted distractor revisions completed in C2 Lessons 03, 05, 06, 07, 09 and 11 
 ### QA-011 C2 pilot batch 2 — 9 December 2026
 
 Expanded targeted distractor repairs to C2 Lessons 12, 13, 14, 15, 16, 18, 19 and 20. Combined pilot now covers 112 questions across 14 lessons; static validation shows 0/112 uniquely-longest correct options and no invalid answer indexes. Estimated remaining C2 rate 30.7%; QA-011 stays open for remaining C2 and all other levels. Semantic and browser QA remain required.
+
+
+---
+
+## Homepage UX milestone — 11 December 2026
+
+The active learner-facing priority is now the first-visit homepage experience. Source changes have been committed to `index.html`, `app.js`, `styles.css` and `sw.js`: public QA notes removed, homepage directory consolidated into six consistent A1–C2 course cards, beginner/practice CTAs clarified, a three-step learning-flow guide added, existing A1 practice modes surfaced, Spain Life and Word Explorer cards reorganised, homepage language copy expanded across Roman Urdu/Urdu/English, mobile course navigation corrected, responsive styles added and service-worker cache advanced to v109.
+
+Source scans confirmed all six course links, no remaining internal QA notes, 89 mapped translation keys, balanced homepage HTML nesting and CSS braces. Live Pages rendering, Android/device, dialog/TTS and offline checks are still pending. Do not mark the UX batch complete until deployment and live verification are evidenced.
+
+**Next task:** verify the deployed homepage first-visit journey, then continue targeted checks of existing progress, TTS, practice and multilingual features. Do not rebuild features already present.
