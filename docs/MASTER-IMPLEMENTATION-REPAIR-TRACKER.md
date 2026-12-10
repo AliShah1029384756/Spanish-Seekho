@@ -1259,4 +1259,40 @@ This overlay does not create duplicate work for existing MIR items. Reconcile th
 4. Preserve URLs, identifiers, local progress and offline behavior; use zero-cost tools only.
 5. Record source change, automated/manual interaction test, deployment and live verification separately.
 
-**Status:** Triage documented. No product code changed in this entry. UX-A is the next implementation batch.
+**Status (superseded by 11 December 2026 implementation log):** UX-A homepage source implementation has now been applied. See the dated UX-A implementation entry below; live/deployment verification remains pending.
+
+
+---
+
+## 13. UX-A — Homepage first-visit experience implementation (11 December 2026)
+
+**Owner priority:** Make the real learner-facing experience clear and impressive first. Do not let broad programme plans delay high-impact homepage repairs.
+
+### Implemented source changes
+
+- `index.html`: removed public-facing internal QA notes from all pathway cards.
+- `index.html`: consolidated the homepage into one compact, consistent six-level A1–C2 course directory; removed the duplicate long selected-lesson list and redundant second directory.
+- `index.html`: made the A1 start action and practice action explicit; added a concise Learn → Practice → Check & continue explanation.
+- `index.html`: surfaced the four existing A1 Practice Studio modes and clearly labelled their A1 scope.
+- `index.html`: reorganised six Spain Life scenarios and Word Explorer as consistent feature cards; refreshed final CTA and footer.
+- `app.js`: expanded homepage Roman Urdu/Urdu/English copy coverage across 89 labelled strings; daily-word meanings now follow the selected language. Preserved `ss-language`, `ss-completed`, quiz feedback and es-ES browser speech.
+- `app.js`: changed mobile navigation's fourth item from an A1-only Progress destination to the all-level course directory.
+- `styles.css`: added responsive card systems and visible keyboard focus styling.
+- `sw.js`: advanced cache to `spanish-seekho-v109`; existing app-shell precache paths retained.
+
+### Evidence and acceptance
+
+| Check | Result |
+|---|---|
+| All six level hubs linked from one consistent directory | Source passed |
+| Public internal QA/release notes removed from homepage | Source passed |
+| Long inconsistent selected-lesson list removed | Source passed |
+| Practice modes visible and accurately labelled as A1 | Source passed |
+| 89 homepage translation keys mapped | Source passed |
+| HTML tag nesting and CSS brace balance | Source scan passed |
+| App-shell cache entries retained; version v109 | Source passed |
+| Live browser, physical Android, TTS output, dialog interaction and offline runtime | Pending — not claimed |
+
+**Changed files:** `index.html`, `app.js`, `styles.css`, `sw.js`.
+
+**Status:** Source implementation committed. Live deployment and rendered/interactive QA have not yet been confirmed. Continue by checking the public homepage and then repair only observed regressions.
