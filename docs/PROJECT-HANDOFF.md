@@ -1,6 +1,6 @@
 # Spanish Seekho Handoff
 
-_Updated: 26 November 2026_
+_Updated: 11 December 2026_
 
 ## Project specification
 
@@ -857,3 +857,26 @@ Six C2 lessons (03, 05, 06, 07, 09 and 11) received targeted distractor wording 
 ### QA-011 C2 distractor repair batch 2 — 9 December 2026
 
 Eight additional C2 lessons (12, 13, 14, 15, 16, 18, 19 and 20) were repaired, bringing the pilot to 14 lessons / 112 questions. Static recheck confirms 112/112 records and valid answer indexes, with 0/112 uniquely-longest correct options (107/112 before repair). Estimated remaining rate: C2 30.7%, all levels 45.3%, derived from the initial baseline minus documented repairs. QA-011 remains open; ten C2 lessons and all other levels still need item-level review. Runtime and expert Spanish QA remain pending.
+
+
+---
+
+## Latest product UX work — homepage first-visit refresh (11 December 2026)
+
+The owner set the immediate priority: fix the real learner-facing homepage so a new visitor can understand the platform, choose a level, begin learning and discover practice without being overwhelmed.
+
+**Committed source changes:** `index.html`, `app.js`, `styles.css`, `sw.js`.
+
+- Removed internal QA/developer wording from public course cards.
+- Replaced the long uneven selected-lesson directory with one compact six-level A1–C2 directory linking to each full level hub.
+- Made the beginner A1 CTA and practice CTA explicit.
+- Added a short Learn → Practice → Check & continue explanation.
+- Surfaced the four existing A1 practice modes (Flashcards, Matching, Listening, Sentence Building).
+- Reorganised Spain Life and Word Explorer entry cards.
+- Expanded homepage language copy across Roman Urdu, Urdu and English and made daily word meanings switch with the selected language.
+- Kept existing homepage localStorage keys and es-ES browser speech; changed mobile navigation to the full course directory.
+- Added responsive card styling and visible focus states; incremented service-worker cache to v109.
+
+**Source verification:** all six level routes are linked; internal QA notes are absent; 89 translation keys are mapped; homepage HTML nesting and CSS brace balance pass source scans. No lesson URLs or level progress keys were changed.
+
+**Not yet verified:** GitHub Pages deployment/live rendering, actual Android layout, language-dialog interaction, TTS playback and offline cache behavior. Do not describe the homepage as live-fixed until the deployed page is inspected. Next work should prioritise live homepage verification, then continue targeted verification of existing progress, audio, practice and language support.
