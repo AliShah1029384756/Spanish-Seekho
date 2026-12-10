@@ -872,3 +872,43 @@ These are repository-tree observations, not a claim that no manual testing has e
 - Test every changed journey with isolated/synthetic progress data; never clear or overwrite a real learner's local storage.
 
 **Current decision:** The external review is accepted as a useful learner-experience checklist. The confirmed first repair batch is UX-A (public QA copy and homepage directory/discoverability). UX-B reuses existing implementation and tracker work wherever possible. UX-C is deliberately deferred. No product code was changed by this documentation update.
+
+
+---
+
+## 14. Homepage first-visit UX remediation — source implementation (11 December 2026)
+
+**Owner direction:** Prioritise the experience a real first-time learner sees and uses. Homepage clarity, course discovery, practice discoverability and visual consistency take precedence over lower-priority programme planning.
+
+### Source changes applied
+
+| File | Change | Learner impact |
+|---|---|---|
+| `index.html` | Rebuilt the homepage hierarchy around a clear Roman Urdu-first value proposition and A1 starting action, with a secondary practice action. | New visitors can identify the platform and the recommended beginner route immediately. |
+| `index.html` | Removed internal owner/QA/release-status notes from public level cards. | Public cards now describe learning pathways rather than internal project workflow. |
+| `index.html` | Replaced the very long, inconsistent A1/A2/B1/B2 selected-lesson directory with one consistent six-card A1–C2 course directory. | All six levels have the same discovery pattern; each card opens its full level hub. The duplicate second directory was removed to avoid repetition. |
+| `index.html` | Added a three-step “Learn → Practice → Check & continue” explanation. | First-time learners can understand the expected lesson flow without coaching. |
+| `index.html` | Added a clearly labelled A1 Practice Studio section naming Flashcards, Matching, Listening and Sentence Building. | Existing practice modes are visible before the learner enters the practice page; the A1 scope is stated honestly. |
+| `index.html` | Reorganised Spain Life scenarios and Word Explorer into consistent feature cards; refreshed the closing CTA and footer. | Companion tools are easier to scan and discover. |
+| `app.js` | Expanded homepage copy mapping for Roman Urdu, Urdu and English across 89 labelled interface strings; made the five daily-word meanings switch with the selected language. | Homepage language selection now covers the main homepage sections, not just the hero and first lesson headings. Spanish terms remain Spanish; Urdu direction is RTL. |
+| `app.js` | Kept existing `ss-language` and `ss-completed` keys; retained es-ES browser speech and homepage quiz feedback. Updated the mobile bar’s fourth destination from A1-only “Progress” to the all-level course directory. | Existing saved preferences/quiz state are preserved; mobile navigation no longer sends a general “Progress” action to the A1-only index. |
+| `styles.css` | Added responsive level, step, practice, scenario and dictionary card layouts, touch-friendly controls and visible focus treatment. | Homepage sections use a consistent visual language across desktop and narrow screens. |
+| `sw.js` | Incremented cache from `spanish-seekho-v108` to `spanish-seekho-v109`; existing app-shell precache entries retained. | Returning visitors can receive the updated homepage app shell after service-worker activation. |
+
+### Source-level verification performed
+
+- Re-fetched all four changed app-shell files from the repository after the commits.
+- Confirmed balanced HTML element nesting in the homepage; no mismatched or unclosed tags detected by the source scan.
+- Confirmed all 89 `data-i18n` keys have corresponding copy entries.
+- Confirmed all six level index destinations are linked and exactly six level cards are present.
+- Confirmed internal QA/release wording is absent from the homepage source.
+- Confirmed the long duplicate lesson directory has been removed and the homepage now has one consistent A1–C2 directory.
+- Confirmed all four A1 practice mode labels are visible in the homepage source.
+- Confirmed the service-worker cache version is v109 and existing app-shell entries for index, styles, app.js and manifest remain present.
+- Confirmed CSS brace counts balance.
+
+### Verification still pending
+
+No browser automation wallet or paid testing service was used. The current web reader could not access the GitHub Pages URL, and no push workflow run was returned for the source commit. Therefore this entry does **not** claim live deployment, visual rendering, mobile-device, language-dialog interaction, TTS playback or service-worker/offline verification. These remain explicit follow-up checks.
+
+**Status:** Homepage UX source implementation committed. Source structure/copy checks passed. Deployment/live visual and interactive QA pending. Next priority: inspect the live homepage when the Pages deployment is available, then continue with the existing progress, TTS, practice and multilingual verification without rebuilding already implemented features.
