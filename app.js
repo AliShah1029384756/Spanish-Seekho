@@ -78,7 +78,7 @@ function renderContinueLearning(){
  const card=document.getElementById("continueLearning");if(!card)return;
  let active=null;
  for(const pathway of progressLevels){
-  const done=new Set(readProgressIds(pathway.key).filter(id=>/^lesson-(0[1-9]|1\\d|2[0-5])$/.test(id)));
+  const done=new Set(readProgressIds(pathway.key).filter(id=>{const match=/^lesson-(\d{2})$/.exec(id);return match&&Number(match[1])<=pathway.total;}));
   if(done.size)active={...pathway,done};
  }
  if(!active)return;
