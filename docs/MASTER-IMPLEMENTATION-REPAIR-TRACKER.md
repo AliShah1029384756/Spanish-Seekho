@@ -1231,3 +1231,32 @@ The evaluator's A2 23+4 and B2 24+4 counts broadly match the repository inventor
 
 **Acceptance:** XCEFR-01–07 may only be closed with linked evidence. An evaluator's observation is not automatically a confirmed defect; an existing tracker repair is not automatically externally validated; lesson completion is not proof of CEFR proficiency. Do not claim official CEFR accreditation/certification or guaranteed proficiency.
 
+
+
+---
+
+## 12. First-time learner UX remediation overlay — Gemini review (11 December 2026)
+
+**Evidence register:** See Section 13 of `docs/CURRICULUM-AUDIT-LOG.md` for the full point-by-point triage of the external Gemini review, including source evidence, confirmed vs unverified status, acceptance constraints and the agreed UX-A/UX-B/UX-C order.
+
+This overlay does not create duplicate work for existing MIR items. Reconcile the following before implementation:
+
+| UX batch | Scope | Priority | Reuse / dependency | Current status |
+|---|---|---|---|---|
+| UX-A | Remove internal QA/developer notes from public homepage cards; make homepage directory compact and consistent for A1–C2; clarify level and practice entry points | P1 | Reuse existing UX-010–UX-026 evidence and MIR-006–012; preserve all six hubs and lesson routes | Confirmed public-facing copy and directory inconsistency; not yet repaired |
+| UX-B1 | Verify existing lesson progress UI, completion persistence and a safe Continue Learning destination | P1 | Reuse MIR-048 and MIR-050 plus existing level keys and `ssSaveProgress`; no storage-key reset/rename | Progress implementation exists; learner-facing resume experience needs verification |
+| UX-B2 | Audit existing es-ES TTS/Listen coverage and Spanish text parity across all levels | P1 | Reuse MIR-022 and MIR-034–040; homepage speech synthesis already exists | Partial implementation; coverage/runtime/device verification pending |
+| UX-B3 | Test and expose existing practice modes; map actual practice coverage A1–C2 | P1 | Reuse UX-015/UX-026, MIR-027–033 and MIR-047 | A1 modes and lesson quizzes exist; interaction/depth/discoverability review pending |
+| UX-B4 | Verify actual Roman Urdu/Urdu/English coverage and RTL behavior page by page | P1/P2 | Reuse MIR-048 and pronunciation/support policy MIR-034–040 | Homepage selector exists; whole-site coverage unverified |
+| UX-B5 | Verify existing manifest/service worker and offline behavior | High QA | Reuse MIR-049 and zero-budget QA policy; no second PWA implementation | Source files exist; runtime/device verification pending |
+| UX-C | Placement diagnostic, grammar quick references, streak/spaced repetition and interactive Spain Life roleplay | P2/P3 | Complete UX-A/UX-B and inspect existing content first; avoid duplicate features | Deferred enhancements; not approved for immediate implementation |
+
+### Execution gate
+
+1. Complete UX-A first and verify the public homepage after deployment.
+2. Run UX-B as evidence-led verification and targeted repair, not wholesale reimplementation.
+3. Only then scope UX-C, feature by feature.
+4. Preserve URLs, identifiers, local progress and offline behavior; use zero-cost tools only.
+5. Record source change, automated/manual interaction test, deployment and live verification separately.
+
+**Status:** Triage documented. No product code changed in this entry. UX-A is the next implementation batch.
