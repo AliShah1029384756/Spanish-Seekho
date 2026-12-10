@@ -899,7 +899,7 @@ These are repository-tree observations, not a claim that no manual testing has e
 
 - Re-fetched all four changed app-shell files from the repository after the commits.
 - Confirmed balanced HTML element nesting in the homepage; no mismatched or unclosed tags detected by the source scan.
-- Confirmed all 89 `data-i18n` keys have corresponding copy entries.
+- Confirmed all 91 `data-i18n` keys have corresponding copy entries.
 - Confirmed all six level index destinations are linked and exactly six level cards are present.
 - Confirmed internal QA/release wording is absent from the homepage source.
 - Confirmed the long duplicate lesson directory has been removed and the homepage now has one consistent A1–C2 directory.
@@ -912,3 +912,6 @@ These are repository-tree observations, not a claim that no manual testing has e
 No browser automation wallet or paid testing service was used. The current web reader could not access the GitHub Pages URL, and no push workflow run was returned for the source commit. Therefore this entry does **not** claim live deployment, visual rendering, mobile-device, language-dialog interaction, TTS playback or service-worker/offline verification. These remain explicit follow-up checks.
 
 **Status:** Homepage UX source implementation committed. Source structure/copy checks passed. Deployment/live visual and interactive QA pending. Next priority: inspect the live homepage when the Pages deployment is available, then continue with the existing progress, TTS, practice and multilingual verification without rebuilding already implemented features.
+
+
+**Follow-up enhancement in the same homepage batch:** A conditional **Continue learning** card now appears only when an existing core-lesson progress key contains a recognised completed lesson. It reads (without writing or migrating) the existing `ss-a1-done` through `ss-c2-done` arrays, selects the highest level with saved progress, and links to the lesson after the highest-numbered completed lesson (or the first incomplete lesson if the core sequence is already complete). First-time visitors with no saved lesson progress do not see the card. End-of-level keys and all learner data remain untouched. All six key names were cross-checked against their level index pages. Homepage language mapping now covers 91 labelled strings including this resume card.
