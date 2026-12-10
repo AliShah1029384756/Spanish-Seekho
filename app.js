@@ -82,9 +82,12 @@ function renderContinueLearning(){
   if(done.size)active={...pathway,done};
  }
  if(!active)return;
- let next=0;
- for(let number=1;number<=active.total;number++){
-  if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+ const highest=active.done.size?Math.max(...Array.from(active.done,id=>Number(id.slice(-2)))):0;
+ let next=highest<active.total?highest+1:0;
+ if(!next){
+  for(let number=1;number<=active.total;number++){
+   if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+  }
  }
  const message=document.getElementById("continueMessage");
  const link=document.getElementById("continueLink");
