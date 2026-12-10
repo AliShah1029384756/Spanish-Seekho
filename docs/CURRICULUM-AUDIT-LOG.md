@@ -762,3 +762,53 @@ A focused source inspection was completed after the C1/C2 browser journey:
 | UX-026 | A1 practice page contains four mode selectors and related controls, but actual interaction outcomes have not yet been tested. | P1 | Source-confirmed; functional QA pending |
 
 **Scope reminder:** The current pass is still a baseline audit. Do not repair or redesign these items until the corresponding route, viewport and interaction evidence has been captured and cross-referenced.
+
+
+---
+
+## 12. Zero-budget QA and tooling policy — 10 December 2026
+
+**Owner constraint:** The project is being maintained on a zero-budget basis. No paid browser automation, hosted testing service, AI subscription, API credit, wallet top-up or paid plugin is required or authorized for this work.
+
+### 12.1 Current repository tooling baseline
+
+A fresh recursive Git tree inspection of the public repository found:
+- 220 tracked files in the inspected tree (183 HTML pages at the prior route-inventory pass).
+- No `package.json` at the repository root or elsewhere.
+- No `.github/workflows/` workflow files.
+- No existing Playwright, Lighthouse CI or dedicated test-harness files detected by filename/path inspection.
+- The site is a static HTML/CSS/JavaScript project with GitHub Pages deployment; testing infrastructure must fit that architecture and must not introduce an unnecessary build system.
+
+These are repository-tree observations, not a claim that no manual testing has ever occurred.
+
+### 12.2 Approved no-cost tools
+
+| Tool | Intended use | Cost policy / limitation |
+|---|---|---|
+| Existing GitHub repository integration | Read source, inspect diffs, update documentation and code, verify commits | Already available in this workflow; no additional plugin purchase |
+| GitHub Actions standard runners | Run repeatable automated checks on the public repository | GitHub documents standard hosted runners as free for public repositories; use standard runners only, never larger paid runners |
+| Playwright Test | Browser journeys, navigation, quiz interaction, localStorage, offline and mobile viewport emulation | Open-source test framework; runs in GitHub Actions or on a user's own machine. A browser test is only reported as passed after an actual run |
+| Lighthouse / Lighthouse CI | Performance, accessibility, SEO and best-practice baselines | Open-source tooling; Lighthouse can also be run in Chrome DevTools or via free PageSpeed Insights for public URLs |
+| HTML/link/source validation scripts | Broken local links, missing assets, duplicate IDs, malformed markup, missing metadata and cross-level template differences | Run with standard scripting/runtime tools; no external paid service |
+| axe-core | Automated accessibility checks on rendered pages | Open-source checks; automated results do not replace keyboard and assistive-technology review |
+
+### 12.3 Execution plan
+
+1. Continue the current audit using repository/source inspection and existing GitHub integration; do not duplicate completed inventories.
+2. Finish static inspection of level hubs, representative lessons, practice tools, shared scripts/styles, links and learner-facing status copy.
+3. Consolidate confirmed defects into the existing repair tracker before changing product code.
+4. Add a lightweight, static-site-compatible GitHub Actions workflow using standard public-repository runners only. It should validate local HTML references/assets and run focused Playwright journeys against the deployed Pages URL where appropriate.
+5. Add Playwright coverage for first-visit navigation, six level hubs, sequential lesson navigation, practice modes, quiz feedback, progress save/reload, language controls, offline/service-worker behavior and mobile viewport layout.
+6. Add Lighthouse checks for representative pages and axe-core checks for core learner journeys; record results and limitations.
+7. Keep physical Android/device QA as an explicit external check where browser emulation cannot prove real-device behavior.
+
+### 12.4 Evidence and safety rules
+
+- No paid service or plugin will be activated, topped up or recommended as a requirement.
+- No external AI is required for routine repository inspection or code/documentation work. A second AI may be used only as an optional independent reviewer if the project owner chooses a genuinely free option; its findings must still be independently checked.
+- Do not claim a test passed merely because test code exists or source looks correct.
+- Distinguish static validation, automated browser test, emulated mobile test, physical-device test, deployment workflow and live-site verification.
+- Keep test output concise and avoid storing learner personal data or real progress data in CI.
+- Never run destructive tests against the owner's real browser storage or learner account. Use isolated test contexts and synthetic data.
+
+**Current status:** Zero-budget policy and test-tool strategy documented. No workflow or product code has been added yet. Next action is to finish the source audit, then introduce only the smallest useful free QA harness and verify it on the public repository.
