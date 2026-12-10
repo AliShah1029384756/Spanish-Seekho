@@ -1189,3 +1189,45 @@ Each page now displays a clear save-failure message and exits the completion han
 - Combined pilot status: 14 C2 lessons / 112 questions structurally rechecked; 112/112 records remain, all answer indexes valid, and uniquely-longest correct options reduced from 107/112 to 0/112.
 - Estimated remaining unique-longest rate: C2 30.7%, all-level 45.3% (derived from initial baseline minus documented repairs; not a fresh full-bank scan).
 - Status: source repair committed. Ten C2 lessons plus C1–A1/A2 remain; semantic distractor review, browser interaction and expert Spanish QA remain pending.
+
+
+---
+
+## 11. External CEFR readiness review overlay — 10 December 2026
+
+**Source:** External evaluator's level-by-level review supplied by the project owner on 10 December 2026. Full captured report: [`EXTERNAL-CEFR-READINESS-REVIEW-2026-12-10.md`](EXTERNAL-CEFR-READINESS-REVIEW-2026-12-10.md).
+
+**Purpose:** Add an independent learner/readiness lens to the existing repair programme. This does not restart Phases 1–5, replace the master audit, or create duplicate repairs. It introduces cross-cutting verification gates that must be reconciled with existing MIR/NAV/PROG/QUIZ/A11Y/UX work.
+
+### 11.1 Core interpretation
+
+The external review sees A1/A2 as the strongest practical entry pathway, B1/B2 as ambitious but requiring stronger evidence of independent performance, and C1/C2 as not yet externally validated without qualified Spanish review and deeper QA.
+
+The most important systemic risk is the **visibility and verification gap**: repository implementation, index integration, learner-facing discoverability, runtime behavior, deployed/live behavior, qualified linguistic review and learner outcome evidence are different states. Never collapse them into one “complete” label.
+
+The evaluator's A2 23+4 and B2 24+4 counts broadly match the repository inventory recorded in the current source baseline. However, homepage/index/status copy has had stale-count and availability discrepancies. Reconcile current source and deployed learner-facing copy; do not renumber modules or alter progress keys to make counts appear consistent.
+
+### 11.2 Cross-cutting workstream register
+
+| External ID | Workstream | Required evidence | Priority | Status / existing work to reconcile |
+|---|---|---|---|---|
+| XCEFR-01 | Learner-facing availability and progress truth | Single A1–C2 matrix separating planned, source-present, indexed, runtime-tested, deployed/live-tested and linguistically reviewed states; homepage/index/progress labels agree | High | Pending reconciliation; reuse Phase 6 inventory, MIR-006–012, NAV and PROG logs |
+| XCEFR-02 | CEFR can-do and five-skill evidence | A1–C2 mapping for listening, reading, spoken production, spoken interaction and writing, linked to actual tasks and evidence gaps | High | Pending; reconcile Phase 4 cross-level analysis, MIR-027–033 and MIR-047 |
+| XCEFR-03 | Castilian pronunciation and listening transparency | Existing notation policy mapped to /θ/, yeísmo, vowel/stress contrasts, audio/TTS coverage and real device checks; approximation limits visible | High | Partially addressed; reconcile MIR-022 and MIR-034–040; no duplicate notation rewrite |
+| XCEFR-04 | Guided progression while retaining open access | Visible recommended sequence, prerequisite cues, optional readiness/diagnostic checks and checkpoints; direct lesson access preserved | Medium–High | Pending design/reconciliation; reuse MIR-009–016, NAV/PROG and UX plan |
+| XCEFR-05 | Qualified Spanish review pathway | Reviewer qualification/scope, sampling plan, issue log, resolution evidence and sign-off criteria; prioritise C1/C2 | High | Pending; no unsupported native-speaker or CEFR-readiness claim |
+| XCEFR-06 | Learner-facing transparency and UX | Explain level scope, skills practised, recommended next step, pending QA and what completion does/does not prove | High | Pending reconciliation; coordinate with UX-0–UX-7 and existing status-copy repairs |
+| XCEFR-07 | Learner outcome evidence | Practical checkpoints/portfolio outputs with task-specific criteria; distinguish lesson completion from demonstrated ability | High | Pending; reconcile existing capstone rubrics and production tasks before adding new ones |
+
+### 11.3 Execution order and closure rules
+
+1. Reconcile the current repository tree, indexes, homepage, progress displays and deployed pages. Reuse existing evidence; do not repeat completed inventories.
+2. Make learner-facing counts, status and recommended journey truthful and discoverable.
+3. Build the CEFR can-do/skill evidence matrix from actual existing tasks; identify genuine gaps rather than inferring competence from topic coverage.
+4. Verify pronunciation notation, es-ES TTS/audio behavior and device limitations; do not describe browser TTS as professionally recorded listening material.
+5. Review productive assessment and arrange qualified Spanish review, with C1/C2 as a priority.
+6. Complete learner-view Android/browser, accessibility, navigation, progress, offline and deployed-site checks.
+7. Record source implementation, integration, runtime verification, deployment/live verification, qualified linguistic/pedagogical review and learner outcome evidence separately.
+
+**Acceptance:** XCEFR-01–07 may only be closed with linked evidence. An evaluator's observation is not automatically a confirmed defect; an existing tracker repair is not automatically externally validated; lesson completion is not proof of CEFR proficiency. Do not claim official CEFR accreditation/certification or guaranteed proficiency.
+
