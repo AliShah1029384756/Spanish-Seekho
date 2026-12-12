@@ -76,6 +76,19 @@
   if (languageButton) languageButton.addEventListener("click", openPicker);
   applyLanguage();
 
+  const desktopHeader = document.querySelector(".topbar");
+  if (desktopHeader && !desktopHeader.querySelector(".desktop-nav")) {
+    const desktopNav = document.createElement("nav");
+    desktopNav.className = "desktop-nav";
+    desktopNav.setAttribute("aria-label", "Main navigation");
+    desktopNav.innerHTML =
+      '<a href="' + homeHref + '" data-shell-copy="home">Home</a>' +
+      '<a href="' + levelIndexPrefix + 'index.html" data-shell-copy="learn">Learn</a>' +
+      '<a href="' + practiceHref + '" data-shell-copy="' + (inLaterLevel ? "practiceA1" : "practice") + '">Practice</a>' +
+      '<a href="' + homeHref + '#progress" data-shell-copy="progress">Progress</a>';
+    const languageControl = desktopHeader.querySelector("#languageButton");
+    desktopHeader.insertBefore(desktopNav, languageControl || null);
+  }
   if (!document.querySelector(".mobile-nav")) {
     const inB1 = /\/b1(\/|$)/.test(location.pathname);
     const inLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(location.pathname);
