@@ -164,3 +164,20 @@ button,a{-webkit-tap-highlight-color:transparent}
 .answers button:disabled{opacity:1;color:var(--ink)}
 .quick-quiz-retry{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:10px 16px;border:1px solid var(--green);border-radius:10px;background:#fff;color:var(--green);font:700 13px inherit;cursor:pointer}
 .quick-quiz-retry[hidden]{display:none}
+
+
+/* SS-10: compact, readable saved-progress view opened from the mobile Progress tab. */
+.progress-dialog .progress-sheet{max-height:82vh;overflow-y:auto;overscroll-behavior:contain}
+.progress-known{margin:0 0 18px;padding:11px 13px;border-radius:12px;background:#f4f6f1;color:var(--ink);font-size:13px;font-weight:700}
+.progress-levels-heading{margin:0 0 12px;font-size:15px;color:var(--ink)}
+.progress-levels{display:grid;gap:13px}
+.progress-level-row{display:grid;gap:6px}
+.progress-level-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}
+.progress-level-head strong{color:var(--ink)}
+.progress-level-head span{color:var(--muted);font-variant-numeric:tabular-nums}
+.progress-track{height:8px;width:100%;overflow:hidden;border-radius:999px;background:#ecefe8}
+.progress-track span{display:block;height:100%;border-radius:inherit;background:var(--green);min-width:0}
+.progress-next{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.progress-next>b{font-size:14px;color:var(--ink)}
+.progress-next p{font-size:13px;line-height:1.6;color:var(--muted);margin:7px 0 12px}
+.progress-next a{display:flex;align-items:center;justify-content:center;min-height:46px;text-decoration:none}
