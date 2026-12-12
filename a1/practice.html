@@ -20,6 +20,11 @@
 .listen-opts button.wrong{border-color:#c45c5c;background:#fceeee}
 .known-btn{border:1.5px solid #3d8b5f;background:#eaf6ef;color:#2c5f4a;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
 .practice-note{font-size:.9rem;color:#6b6560;margin-top:8px}
+.practice-feedback{min-height:1.5em;margin:10px 0;font-size:.95rem;line-height:1.5;font-weight:700;color:#34443a}
+.practice-summary{margin-top:14px;padding:16px;border:1px solid #dfe4dc;border-radius:14px;background:#f4f6f1}
+.practice-summary h3{margin:0 0 8px;font-size:1.1rem;color:#253d31}
+.practice-summary p{font-size:.92rem;line-height:1.6;margin:6px 0;color:#3f4d44}
+.practice-summary button{min-height:44px;margin-top:8px}
 
 .practice-return{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:9px 14px;border:1px solid #dfe4dc;border-radius:10px;color:#2c5f4a;text-decoration:none;font-weight:700;font-size:.9rem}.practice-return[hidden]{display:none}
 </style></head>
@@ -40,6 +45,7 @@
 <section class="learning-box" id="flashPanel" hidden>
 <div class="score-pill" id="flashScore">1/0</div>
 <div class="flash-card" id="flashCard"><div class="es" id="flashFront">—</div><div class="meta" id="flashBack" hidden></div></div>
+<button type="button" class="listen-play" id="flashListen">▶ Listen</button>
 <div class="flash-actions">
 <button class="primary-btn" id="flashFlip" type="button">Flip</button>
 <button class="known-btn" id="flashKnown" type="button">I know this</button>
@@ -59,6 +65,8 @@
 <div class="score-pill" id="listenScore">0</div>
 <button type="button" class="listen-play" id="listenPlay">▶ Play</button>
 <div class="listen-opts" id="listenOpts"></div>
+<p class="practice-feedback" id="listenFeedback" aria-live="polite"></p>
+<div class="practice-summary" id="listenSummary" hidden><h3>Round complete!</h3><p id="listenSummaryScore"></p><p id="listenSummaryMissed"></p><button class="primary-btn" id="listenRetry" type="button">Dobara</button></div>
 <div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Next</button><button id="listenHome" type="button">Modes</button></div>
 </section>
 <section class="learning-box" id="sentencePanel" hidden>
@@ -67,7 +75,8 @@
 <div id="sentenceBank" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px"></div>
 <div id="sentenceBuilt" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px;padding:12px;border:1.5px dashed #e5e0d5;border-radius:12px"></div>
 <div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check</button><button id="sentenceClear" type="button">Clear</button><button id="sentenceNext" type="button" hidden>Next</button><button id="sentenceHome" type="button">Modes</button></div>
-<p id="sentenceFeedback" class="quiz-result"></p>
+<p id="sentenceFeedback" class="quiz-result" aria-live="polite"></p>
+<div class="practice-summary" id="sentenceSummary" hidden><h3>Round complete!</h3><p id="sentenceSummaryScore"></p><p id="sentenceSummaryMissed"></p><button class="primary-btn" id="sentenceRetry" type="button">Dobara</button></div>
 </section>
 </main>
 <script>
