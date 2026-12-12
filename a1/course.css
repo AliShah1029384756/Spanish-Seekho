@@ -97,3 +97,13 @@ html[dir="rtl"] .unit-state{text-align:left}
 /* Keep long self-assessment dropdowns inside narrow phone layouts. */
 .task-list select{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box}
 @media(max-width:480px){.task-list select{font-size:14px;padding:10px 9px}}
+
+/* Lesson orientation: sticky, three-step anchors keep long pages navigable. */
+.lesson-stepbar{position:sticky;top:76px;z-index:15;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 20px;padding:9px;background:rgba(255,255,255,.96);border:1px solid var(--color-border);border-radius:13px;box-shadow:0 5px 18px #203d320b;backdrop-filter:blur(10px)}
+.lesson-stepbar a{display:flex;min-height:42px;align-items:center;justify-content:center;gap:8px;border-radius:9px;color:var(--muted);font-size:12px;font-weight:700;text-decoration:none}
+.lesson-stepbar a span{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#edf0e9;color:var(--green);font-size:11px}
+.lesson-stepbar a[aria-current="step"]{background:#edf3e8;color:var(--green)}
+.lesson-stepbar a[aria-current="step"] span{background:var(--green);color:#fff}
+.lesson-stepbar a:focus-visible{outline:3px solid var(--color-focus);outline-offset:2px}
+.lesson-stepbar~.learning-box{scroll-margin-top:145px}
+@media(max-width:760px){.lesson-stepbar{top:62px;gap:4px;margin:0 -2px 16px;padding:6px}.lesson-stepbar a{min-height:42px;gap:5px;font-size:11px}.lesson-stepbar a span{width:21px;height:21px}}
