@@ -164,3 +164,10 @@ button,a{-webkit-tap-highlight-color:transparent}
 .progress-extra p{margin:0;color:#43574a;font-size:12px;font-weight:600}
 @media(max-width:760px){.progress-overview-grid{grid-template-columns:1fr 1fr;gap:9px}.progress-level-card{padding:13px}.progress-level-head{align-items:flex-start;flex-direction:column;gap:4px}.progress-extra{display:block}.progress-extra p+p{margin-top:8px}}
 @media(max-width:380px){.progress-overview-grid{grid-template-columns:1fr}}
+
+/* Desktop/tablet primary navigation mirrors the five-item mobile bar (Language stays in the header). */
+.desktop-nav{display:flex;align-items:center;gap:clamp(12px,1.6vw,24px);margin-left:auto;margin-right:20px;white-space:nowrap}
+.desktop-nav a{color:var(--ink);font-size:12px;font-weight:700;text-decoration:none;padding:10px 2px;border-bottom:2px solid transparent}
+.desktop-nav a:hover,.desktop-nav a:focus-visible{color:var(--green);border-bottom-color:var(--green)}
+@media(max-width:960px) and (min-width:761px){.desktop-nav{gap:10px;margin-right:12px}.desktop-nav a{font-size:11px}}
+@media(max-width:760px){.desktop-nav{display:none}}
