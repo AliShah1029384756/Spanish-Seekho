@@ -152,14 +152,7 @@ document.getElementById("finishQuiz").addEventListener("click",()=>{
     if(window.ssSaveProgress("ss-a1-done","lesson-03")){document.getElementById("completeBox").hidden=false;}
   }
 });
-document.querySelectorAll("[data-say]").forEach(b=>b.addEventListener("click",()=>{
-  if(!("speechSynthesis"in window)){alert("Speech playback is not supported in this browser.");return;}
-  const u=new SpeechSynthesisUtterance(b.dataset.say);
-  u.lang="es-ES";
-  u.rate=.8;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
-}));
+
 </script>
 <script src="app-shell.js"></script>
 </body></html>
