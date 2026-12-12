@@ -942,3 +942,11 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Added lesson-specific practice links for A1 Lessons 01, 05, 06, 07, 09, 15, 16, 17, 18, 20, 21, 22 and 23. They use hash-only routes (e.g. `practice.html#flash-lesson-01`) so the service worker still requests the cached practice page without a query-string cache miss.
 - In a lesson-specific session, practice opens filtered flashcards, hides unrelated mixed modes, and provides a return-to-lesson link. Existing `ss-practice-flash` known-word storage remains unchanged.
 - Source checks: 65/65 deck entries tagged; Lesson 01 filtered deck = 9; all 13 routes have matching cards; A1 index and 13 lesson inline scripts parse. No browser or Android interaction test has been run. Remaining A1 lessons without tagged words need reviewed deck content before lesson-specific links are added.
+## SS-07 practice feedback update — 12 December 2026
+
+- Repository service-worker cache is now **v124** (supersedes v123).
+- A1 flashcards now have a Listen button using the shared es-ES speech handler (fallback to browser SpeechSynthesis).
+- Listening now gives visible ✓/✕ plus textual correction, then a 10-question score and deduplicated 'Ghalat alfaaz' summary with retry.
+- Sentence building no longer marks an empty answer wrong; it prompts the learner to choose words. Wrong answers show the correct sentence; end-of-round summary shows score and 'Ghalat jumlay' with retry.
+- Existing `ss-practice-flash` key and lesson progress keys are unchanged; no new storage or paid APIs.
+- Source checks: practice inline JS parsed; CSS braces balanced; mocked Listening/Sentence summary handlers passed. Actual Android audio, tap-through, visual, and retry testing remain pending.
