@@ -1487,5 +1487,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 
 - **Source finding:** Matching previously relied on colour-only correct/wrong states and had no live textual feedback.
 - **Repair:** each correct pair now receives a visible ✓ prefix and is disabled; incorrect pairs briefly show ✗ and reset to their original labels. A live region announces correct pairs, wrong attempts and round completion in Roman Urdu, Urdu or English. The score and six-pair round behavior are unchanged.
-- **Source verification:** pending script syntax and synthetic matching interaction test. Cache advanced one version. Touch/audio/browser/live checks remain pending.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** practice-page inline scripts parse; synthetic six-pair interaction confirmed wrong-pair live feedback, correct-pair ✓ labels and disabled matched cards, score increments to 1/6, and final 6/6 completion text with New Round shown. Cache v137 is present. Physical touch, browser timing and live verification remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
