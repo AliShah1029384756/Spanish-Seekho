@@ -1580,3 +1580,13 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
 
 - **Follow-up:** A1 course directory now has Roman Urdu lesson titles, progress labels and clearer start/open/completion labels; first action remains Lesson 1. Script syntax and all 25 lesson links are being checked.
+
+
+### SS-04 / SS-07 / SS-15 — Practice Studio learner feedback and language pass
+
+- Practice page now declares `ur-Latn`; mode names, instructions and controls use Roman Urdu. Flashcard meanings and Listening choices respect the saved Roman Urdu/Urdu/English preference. Sentence hints have Roman Urdu/Urdu translations for the A1 starter lesson patterns.
+- Listening gives explicit live correct/wrong text and a localized round summary/missed-word list. Sentence Building localizes empty-answer, correct/wrong and final-summary feedback. Flashcard audio and Matching feedback remain available.
+- Practice action controls have consistent styling and minimum 44–48 px touch height.
+- Existing lesson filters, known-word storage key, mode anchors and sentence correctness logic remain unchanged.
+- **Source verification:** pending syntax and synthetic UI/translation tests. Cache advanced one version. Real touch/audio/live tests remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
