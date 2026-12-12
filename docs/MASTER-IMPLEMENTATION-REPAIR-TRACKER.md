@@ -1472,3 +1472,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** the shared lesson shell now adds a compact three-step sticky anchor bar (Seekhein, Sunein, Quiz) to core lesson routes A1–C2. It detects the first teaching section, a later section with audio controls, and the quiz section; it adds stable in-page IDs only where missing. Existing lesson content, quiz IDs, URLs and progress logic are untouched. Labels follow the saved Roman Urdu/Urdu/English preference.
 - **Source verification:** shared shell parses; synthetic route tests confirmed the stepbar is created on lesson routes for all six levels and labels correctly. Source inspection of six representative Lesson 01 pages confirmed distinct teaching, later listening/fallback and quiz sections; A1 Lesson 01 uses its second learning section as the Listen destination because its audio controls are rendered dynamically. Cache v135 is present. Actual scroll/touch behavior and all lesson layouts remain pending browser/device verification.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-04 / SS-05 — A1 Lesson 02 Roman Urdu pilot and lesson-specific practice
+
+- **SS-04 repair:** A1 Lesson 02 now declares `ur-Latn` and uses Roman Urdu for its main headings, learner instructions, stress/practice guidance, quiz questions/options, completion message and navigation. English remains where it is a useful sound/meaning gloss. The language selector is not misrepresented as translating lesson bodies.
+- **SS-05 repair:** Lesson 02 now links directly to `practice.html#lesson-02`. Its practice deck contains eight items taken from the lesson's own pronunciation examples (España, jamón, llamar, hola, gracias, pero, perro, boca). Flashcards, Matching and Listening are scoped to those eight items. The deck provides Roman Urdu and Urdu meanings with English fallback. Sentence Building is deliberately disabled for this pronunciation-focused lesson because it has no sentence-building learning objective.
+- **Preservation:** Lesson 02 URL, five-question quiz, answer keys, 4/5 pass threshold, `ss-a1-done` completion key and existing full practice deck remain unchanged. Lesson 01 entries also gained Roman Urdu/Urdu meaning fields.
+- **Source verification:** pending syntax and synthetic deck/filter checks. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
