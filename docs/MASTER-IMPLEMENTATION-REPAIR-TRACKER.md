@@ -1426,3 +1426,18 @@ Repository main now contains service-worker cache **v119**. This supersedes v118
 ### Deployment checkpoint — after SS-09 source change
 
 Repository main now contains service-worker cache **v120**. This supersedes v119. Public propagation, service-worker activation and real browser/localStorage behavior remain unverified.
+
+### SS-10 — Real progress screen from saved keys (12 December 2026)
+
+- **Status:** Source implementation committed; JavaScript syntax, CSS structure and mocked dialog rendering in all three language settings passed; actual browser/tap testing and live deployment pending.
+- **Finding confirmed:** The homepage mobile bottom-bar item labelled Progress previously linked to the six-level course directory, so it did not show progress.
+- **Change:** Replaced that homepage bottom-bar directory link with a functional Progress button that opens an accessible native dialog. The dialog shows total completed lessons out of 144, a per-level count and progress bar for A1–C2, A1 flashcards marked known, and the current Continue Learning recommendation with its real lesson link. With no saved progress, it offers a clear A1 start link.
+- **Data sources:** Read-only existing keys ss-a1-done through ss-c2-done and ss-practice-flash, plus the new ss-last-lesson key from SS-09. Malformed/unavailable data falls back safely to zero/empty; the dialog does not write, reset, migrate or delete any saved data. Known-word count uses unique non-empty entries from the existing flashcard key.
+- **Language support:** Dialog labels and summary are provided in Roman Urdu, Urdu and English; the suggested next lesson reuses the already-localised Continue Learning message. Progress bars expose progressbar roles and numeric ARIA values.
+- **Commits:** Homepage dialog/nav app.js 36a99af715ba43da9cd2d2f1d20027d63d8a9b14; wording and heading refinement 43874e66b5a91c1ba721c7a9ae4a99e131645e58; styles a7e7bee5042c084574413746e07b7d5897268e24; service worker 06025cfa8451ddb71d7d5017fe624b5fc89022dc.
+- **Verification:** app.js and shared app-shell.js parse successfully; styles.css braces balanced. Mocked dialog rendering produced six level rows, 3/144 completed lessons, 2 unique known flashcards and the A1 Lesson 3 link in Roman Urdu, Urdu and English. Service-worker cache advanced from v120 to **v121**.
+- **Limitations:** This is a mocked DOM check, not a real rendered-browser or Android tap test. Verify opening/closing the dialog, focus handling, 360px layout, RTL label readability, progress updates after returning from a lesson/practice page, and offline use. SS-10 remains open for browser/device QA.
+
+### Deployment checkpoint — after SS-10 progress screen
+
+Repository main now contains service-worker cache **v121**. This supersedes v120. Public propagation, installed-client cache activation and actual mobile interaction remain unverified.
