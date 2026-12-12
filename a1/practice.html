@@ -194,4 +194,14 @@ document.getElementById("sentenceCheck").onclick=()=>{const s=S[Si];const ok=bui
 document.getElementById("sentenceNext").onclick=()=>{if(Si+1>=S.length){show(home);return}Si++;rS()};document.getElementById("sentenceHome").onclick=()=>show(home);
 
 updateHomeNote();
+
+// Open a requested activity when a learner arrives from a homepage shortcut.
+const requestedMode = location.hash.slice(1).toLowerCase();
+const modeLaunchers = {
+  flash: () => document.getElementById("startFlash").click(),
+  matching: startMatch,
+  listening: startListen,
+  sentence: startSent
+};
+if (modeLaunchers[requestedMode]) modeLaunchers[requestedMode]();
 </script><script src="app-shell.js"></script></body></html>
