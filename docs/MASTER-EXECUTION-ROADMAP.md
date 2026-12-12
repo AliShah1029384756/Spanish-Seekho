@@ -608,3 +608,6 @@ A1 Lesson 05/06 practice coverage expanded (19/20 cards respectively; seven sent
 A1 Lesson 07 Roman Urdu-first pass and lesson-specific practice added (14 cards, seven sentence patterns); static/synthetic checks pending.
 
 A1 Lesson 08 checkpoint made Roman Urdu-first with a 12-card recap deck and six sentence patterns. Syntax, recap-deck localization, ten-question count, 7/10 pass threshold and beginner disclaimer checks pass; browser/audio/mobile/live checks remain pending.
+
+
+A1 Lessons 01–08 source pass consolidated: all eight Roman Urdu pages and matching practice links; inline scripts parse; 97 localized unique cards and 35 sentence patterns. Physical mobile/audio/offline/live checks still pending.
