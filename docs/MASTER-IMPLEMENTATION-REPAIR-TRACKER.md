@@ -1558,5 +1558,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **SS-04 repair:** Lesson 08 now declares `ur-Latn`; review headings, checkpoint instructions, quiz prompts, result messages and navigation are Roman Urdu-first. English meanings remain where useful.
 - **SS-05 repair:** Added a pre-checkpoint review link to `practice.html#lesson-08`. Twelve recap cards cover greetings, family, numbers/time, food and core verbs; all have Roman Urdu/Urdu meanings. Six recap sentence patterns added.
 - **Preservation:** Ten-question checkpoint, 7/10 completion threshold, `ss-a1-done` progress key and beginner-not-formal-CEFR disclaimer remain unchanged.
-- **Source verification:** pending syntax and synthetic deck/checkpoint tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** Lesson 08 and practice scripts parse; document language is `ur-Latn`; recap practice link is present; ten-question checkpoint and 7/10 completion threshold remain unchanged. Synthetic deck checks confirm 12 unique recap cards with Roman Urdu/Urdu meanings and six recap sentence patterns. The beginner-not-formal-CEFR disclaimer remains present. Cache v145 is present. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
