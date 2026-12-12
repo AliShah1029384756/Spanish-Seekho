@@ -968,3 +968,9 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Lesson 01 dialogue/phrase meanings include Roman Urdu support. A1 Practice page mode labels and key controls/feedback are Roman Urdu-first. Existing lesson and flashcard progress keys are unchanged.
 - Source checks: app.js, app-shell.js, Lesson 01, practice and A1 index scripts parse; CSS braces balanced. Mocked six-question quiz passed, saved through the existing key, then switched to Urdu without losing answers.
 - **SS-04 remains open:** other A1 lesson content, full practice meanings, remaining course titles, and A2 still need localization and review. Real browser language switching and human copy review remain pending.
+## SS-04 A1 Lesson 02 localization update — 12 December 2026
+
+- Repository service-worker cache is now **v129** (supersedes v128).
+- A1 Lesson 02 quiz questions, options, explanations, score and completion messages now support Roman Urdu, Urdu and English using the shared language-refresh hook. Changing language preserves selected answers and the existing `ss-a1-done` progress key.
+- Mocked five-question run passed 5/5 and switched the result from Roman Urdu to English without losing completion. Lesson 02 inline script parsed.
+- SS-04 remains open for the remaining A1 lessons, full practice meanings and then A2; real browser and human copy review remain pending.
