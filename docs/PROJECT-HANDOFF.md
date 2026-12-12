@@ -922,3 +922,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-14:** added desktop/tablet Home, Learn, Practice and Progress links to the homepage and shared course/lesson header; the existing language control completes the five navigation actions. Mobile bottom navigation remains unchanged. Homepage and shared-shell syntax passed; synthetic route checks passed for A1 and A2 practice/Progress links. Tablet visual and live verification pending.
 
 **SS-15:** shared styles now use darker secondary text, larger selected small labels, and 44px minimum targets for language/audio/search/back/text controls (54px bottom-nav items). This is targeted, not a formal WCAG sign-off; screenshot, contrast and device QA remain pending.
+
+**SS-16:** corrected B2 index status copy: it now accurately says the listed 24 core lessons and four closing activities are available while live/browser QA remains pending; the non-accredited qualification disclosure remains. B1's plain-language QA caveat is retained; C1/C2 no longer show internal QA badges. Source check passed; live verification pending.
