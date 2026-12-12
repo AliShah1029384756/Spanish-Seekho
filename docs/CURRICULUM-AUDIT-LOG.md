@@ -925,3 +925,11 @@ No browser automation wallet or paid testing service was used. The current web r
 - Confirmed `a1/app-shell.js` supplies the language picker, shared mobile navigation, Spanish speech helper, and safe lesson-progress writer. On practice/course pages, the language choice currently changes text direction and the selected label, but does not translate the page's hard-coded copy. Record this as an open cross-page localization issue; do not describe the selector as full-page translation.
 - Fixed the practice page header to use the same `assets/logo-horizontal.svg` brand asset as the A1 course hub. Commit: `7f8be261390758000d9d27a1afc5d5d69836cba6`.
 - Live GitHub Pages deployment and physical Android verification remain pending because the current verification environment cannot resolve the site/network host. No browser-pass claim is made.
+
+
+## Shared course-shell language preference correction — 12 December 2026
+
+- Updated `a1/app-shell.js`, used by course and lesson pages, so the selected preference updates the document language metadata and shared mobile-navigation labels in Roman Urdu/Urdu/English.
+- Removed whole-page RTL flipping. Spanish and Roman Urdu learning content should retain left-to-right flow; Urdu passages keep their own explicit `lang="ur"` / `dir="rtl"` markup.
+- Reworded the language picker to be honest that it does not translate existing lesson content. Full translation of all lesson copy remains a separate, larger localization project; it is not claimed as complete.
+- Source-level JavaScript parse and targeted string/behavior checks passed. Browser and physical Android verification remain pending.
