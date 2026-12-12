@@ -1373,3 +1373,21 @@ A cache-busted public request now returns service-worker **v115**. The repositor
 ### Deployment checkpoint — after SS-17 source change
 
 Repository `main` now contains service-worker cache **v117**. This supersedes the earlier v116 checkpoint as the current source version. Public propagation, service-worker activation on an existing installation, and actual one-tap audio playback remain unverified.
+
+
+### SS-08 — Clear right/wrong answer feedback (12 December 2026)
+
+- **Status:** Source implementation committed; JavaScript syntax and CSS structure checks passed; rendered browser interaction pending.
+- **Finding confirmed:** Lesson quiz CSS used low-contrast selected/correct fills and did not clearly mark a selected wrong answer. The homepage quick quiz only changed feedback text and disabled all options; it did not visually identify the correct and incorrect choices and had no retry control.
+- **Changes:**
+  - `a1/course.css` now gives correct lesson answers a strong green background, border, readable text and ✓ marker. A selected wrong answer is identified through the shared shell's existing `aria-pressed="true"` state and receives a strong red background, border, readable text and ✕ marker. Disabled options retain full text strength.
+  - `styles.css` now applies equivalent green/red feedback to the homepage quick quiz and adds a visible, 44px-minimum retry control.
+  - `app.js` now shuffles the three homepage answer buttons on initial load and on retry; marks the selected answer red when wrong and reveals the correct answer in green; marks a correct selection green; keeps the existing translated feedback and existing `ss-completed` / `quiz1` save behavior; and enables a retry that clears answer states, feedback and disabled controls without deleting saved progress. Retry text follows Roman Urdu, Urdu or English.
+  - Service-worker cache advanced from v117 to **v118**.
+- **Commits:** `app.js` `665426df747e6cdaa9168f9a2e85900015b70348`; homepage styles `c59bb4e900011a6a5acbeb6f3b8298771edb4bea`; lesson quiz styles `bca31d8a437a391ca3923d457339f61c4a0af237`; service worker `b2b42548440c1071c3f926028d210b55b8c2f675`.
+- **Verification:** Re-fetched the final `app.js` and parsed it with the JavaScript runtime (`new Function`): passed. Re-fetched both CSS files and checked balanced braces / no premature closing braces: passed. Existing shared shell's `aria-pressed` behavior is reused; no per-lesson quiz data, answer keys, pass thresholds or progress keys were changed.
+- **Limitations:** No browser was run, so visual contrast, selected-wrong state, correct state, retry behavior, shuffle behavior and keyboard/screen-reader presentation still need rendered interaction testing on desktop and a 360px Android viewport. SS-08 remains open for final QA.
+
+### Deployment checkpoint — after SS-08 source change
+
+Repository `main` now contains service-worker cache **v118**. This supersedes v117 as the current source version. Public propagation, browser rendering and the homepage/lesson quiz interaction sequence remain unverified.
