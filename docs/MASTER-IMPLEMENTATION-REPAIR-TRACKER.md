@@ -1354,3 +1354,7 @@ A cache-busted public fetch now returns `spanish-seekho-v114`, and the live home
 - **Commits:** Lesson 06 `bab9cb7b4eb27e365be38d1e27c31915cc22acdc`; Spain Housing `1920f3cace730590a15e7d898080a0077e3f7be3`; service worker `856325f628f94bb38a61869b65ced9f2b1df939f`.
 - **Verification:** both changed page inline scripts compiled successfully; service-worker cache advanced from v115 to v116.
 - **Limitations:** the wider A1/A2 Urdu /θ/ notation is inconsistent in other pages. Do not bulk-replace `ث` mechanically because it also occurs in ordinary Urdu words; continue with exact phrase-level review under `docs/PRONUNCIATION-NOTATION-POLICY.md`. Device TTS and human pronunciation review remain pending.
+
+### Deployment propagation checkpoint — 12 December 2026
+
+A cache-busted public request now returns service-worker **v115**. The repository has advanced to **v116** after the targeted SS-06 page corrections. Treat SS-03 as deployed at the cache-version level, but do not claim the SS-06 page changes are live until public `sw.js` returns v116 and the changed pages are fetched. Browser interactions and real-device testing remain open.
