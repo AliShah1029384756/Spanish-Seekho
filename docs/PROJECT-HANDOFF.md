@@ -924,3 +924,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-15:** shared styles now use darker secondary text, larger selected small labels, and 44px minimum targets for language/audio/search/back/text controls (54px bottom-nav items). This is targeted, not a formal WCAG sign-off; screenshot, contrast and device QA remain pending.
 
 **SS-16:** corrected B2 index status copy: it now accurately says the listed 24 core lessons and four closing activities are available while live/browser QA remains pending; the non-accredited qualification disclosure remains. B1's plain-language QA caveat is retained; C1/C2 no longer show internal QA badges. Source check passed; live verification pending.
+
+**SS-22:** constrained the B2 assessment's four `.task-list` dropdowns to the available width, with a 14 px narrow-phone style. Source selector/markup check passed; actual 360 px viewport and device verification pending.
