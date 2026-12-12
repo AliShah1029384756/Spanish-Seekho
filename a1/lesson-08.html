@@ -60,15 +60,15 @@
 <script>
 const questions=[
 {q:"“Subah bakhair” Spanish mein kaise kahenge?",o:["Buenas noches","Buenos días","Buenas tardes"],a:1,why:"Buenos días = Good morning."},
-{q:"¿Cómo te llamas? ka matlab hai…",o:["Where are you from?","What is your name?","How are you?"],a:1,why:"¿Cómo te llamas? asks for someone's name (informal)."},
-{q:"Spanish vowels ke bare mein kaunsa bayan sahi hai?",o:["Spanish e is always exactly like English in bed","Spanish vowels are steady; English comparisons are approximate","Spanish vowels change completely by region"],a:1,why:"Spanish vowels are generally steady and pure; English sound comparisons are only learning approximations."},
-{q:"¿Dónde está el baño?",o:["Where is the kitchen?","Where is the bathroom?","Where is the school?"],a:1,why:"El baño = the bathroom."},
-{q:"Un café con leche, por favor ka matlab hai…",o:["A black coffee, please","A coffee with milk, please","A tea with milk, please"],a:1,why:"Café con leche = coffee with milk."},
+{q:"¿Cómo te llamas? ka matlab hai…",o:["Aap kahan se hain?","Aap ka naam kya hai?","Aap kaise hain?"],a:1,why:"¿Cómo te llamas? asks for someone's name (informal)."},
+{q:"Spanish vowels ke bare mein kaunsa bayan sahi hai?",o:["Spanish e hamesha English bed ke e jaisi hoti hai","Spanish vowels ki awaaz mustaqil hoti hai; English se muqabla sirf andaza hai","Spanish vowels har ilaqay mein bilkul badal jati hain"],a:1,why:"Spanish vowels are generally steady and pure; English sound comparisons are only learning approximations."},
+{q:"¿Dónde está el baño?",o:["Kitchen kahan hai?","Bathroom kahan hai?","School kahan hai?"],a:1,why:"El baño = the bathroom."},
+{q:"Un café con leche, por favor ka matlab hai…",o:["Aik black coffee, please","Doodh wali coffee, please","Doodh wali chai, please"],a:1,why:"Café con leche = coffee with milk."},
 {q:"Spain mein calendar date ke liye aam tareeqa kaunsa hai: “the 1st of June” as a calendar date?",o:["el uno de junio","el primero de junio","el primer junio"],a:0,why:"In Spain, el uno de junio is more usual for the first day of the month; el primero de junio is common in much of Latin America. Both are valid regional forms."},
 {q:"Soy de Pakistán mein kaunsa verb use hua hai?",o:["estar","tener","ser"],a:2,why:"Origin uses ser: Soy de…"},
-{q:"Estoy en casa ka matlab hai…",o:["I am from home","I am at home","I have a house"],a:1,why:"Location uses estar: Estoy en casa."},
-{q:"Tengo hambre ka matlab hai…",o:["I am hungry","I am tired","I have a brother"],a:0,why:"Tengo hambre = I am hungry."},
-{q:"Voy a la escuela ka matlab hai…",o:["I am at school","I am going to school","I want school"],a:1,why:"Voy a = I am going to."}
+{q:"Estoy en casa ka matlab hai…",o:["Main ghar se hoon","Main ghar par hoon","Mere paas ghar hai"],a:1,why:"Location uses estar: Estoy en casa."},
+{q:"Tengo hambre ka matlab hai…",o:["Mujhe bhook lagi hai","Main thaka/thaki hoon","Mera aik bhai hai"],a:0,why:"Tengo hambre = I am hungry."},
+{q:"Voy a la escuela ka matlab hai…",o:["Main school mein hoon","Main school ja raha/rahi hoon","Mujhe school chahiye"],a:1,why:"Voy a = I am going to."}
 ];
 questions.forEach(q=>{const c=q.o[q.a];for(let i=q.o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.o[i],q.o[j]]=[q.o[j],q.o[i]]}q.a=q.o.indexOf(c)});
 const quiz=document.getElementById("quiz");let answers={};
