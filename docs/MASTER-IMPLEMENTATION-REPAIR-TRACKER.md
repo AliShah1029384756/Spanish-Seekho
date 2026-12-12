@@ -1448,3 +1448,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Scope:** this is a targeted shared-style improvement, not a claim that every text node on every page is now 12 px or that all contrast pairs have been formally certified.
 - **Source verification:** CSS declarations are present; cache advanced one version. Full contrast audit, layout screenshots, keyboard and physical touch checks remain pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-16 — P2 — Replace misleading internal pathway status copy
+
+- **Source finding:** B2 index said “in development” while listing all 24 core lessons and four closing activities as available. B1 already uses a plain-language pathway note that distinguishes implemented content from pending live/browser QA; C1/C2 no longer show the old internal “QA PENDING” badge in the current repair branch.
+- **Repair:** B2 status now states that all 24 core lessons and four closing activities are available to study, while live/browser quality checks remain pending. It retains the non-accredited/non-official qualification disclosure and removes the duplicated sentence.
+- **Source verification:** the misleading “B2 is in development” phrase is absent; the new status preserves the QA caveat and qualification disclaimer. Cache advanced one version. Live deployment and user comprehension remain unverified.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
