@@ -84,24 +84,26 @@ function renderContinueLearning(){
   return match&&Number(match[1])<=pathway.total;
  }));
  let target=null;
- let last=null;
+ let lastVisited=null;
  try{
   const saved=JSON.parse(localStorage.getItem("ss-last-lesson")||"null");
   if(saved&&typeof saved==="object"&&typeof saved.folder==="string"&&typeof saved.level==="string"&&/^lesson-\d{2}$/.test(saved.lessonId)){
-   last=progressLevels.find(pathway=>pathway.folder===saved.folder&&pathway.level===saved.level);
+   const pathway=progressLevels.find(item=>item.folder===saved.folder&&item.level===saved.level);
+   if(pathway)lastVisited={pathway,lessonId:saved.lessonId};
   }
  }catch(_){}
- if(last){
-  const done=readLevelProgress(last);
-  const visitedNumber=Number(last.lessonId.slice(-2));
-  if(visitedNumber>=1&&visitedNumber<=last.total&&!done.has(last.lessonId)){
-   target={pathway:last,number:visitedNumber,done};
+ if(lastVisited){
+  const pathway=lastVisited.pathway;
+  const done=readLevelProgress(pathway);
+  const visitedNumber=Number(lastVisited.lessonId.slice(-2));
+  if(visitedNumber>=1&&visitedNumber<=pathway.total&&!done.has(lastVisited.lessonId)){
+   target={pathway,number:visitedNumber,done};
   }else{
-   for(let number=visitedNumber+1;number<=last.total;number++){
-    if(!done.has("lesson-"+String(number).padStart(2,"0"))){target={pathway:last,number,done};break;}
+   for(let number=visitedNumber+1;number<=pathway.total;number++){
+    if(!done.has("lesson-"+String(number).padStart(2,"0"))){target={pathway,number,done};break;}
    }
-   if(!target)for(let number=1;number<=last.total;number++){
-    if(!done.has("lesson-"+String(number).padStart(2,"0"))){target={pathway:last,number,done};break;}
+   if(!target)for(let number=1;number<=pathway.total;number++){
+    if(!done.has("lesson-"+String(number).padStart(2,"0"))){target={pathway,number,done};break;}
    }
   }
  }
