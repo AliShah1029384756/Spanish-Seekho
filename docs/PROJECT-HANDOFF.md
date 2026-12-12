@@ -927,3 +927,10 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Homepage `app.js` resumes that last lesson when incomplete, advances to the next unfinished lesson when complete, and falls back to the first unfinished lesson in the earliest level with progress when the new key is absent/invalid. The card now names the level, lesson number and title in Roman Urdu, Urdu or English.
 - All six level Lesson 01 samples reference the shared shell. `app.js` and `a1/app-shell.js` syntax checks passed. Simulations passed for: A1 L02 completed + B2 L01 completed → A1 L03; no last-lesson key with A1/B2 progress → A1 L03; last visited incomplete A1 L02 → resume A1 L02.
 - Browser/localStorage, three-language rendered UI, live deployment, offline/PWA and actual tap-through checks remain pending. Continue to separate source, simulation and live/device evidence.
+## SS-10 progress screen update — 12 December 2026
+
+- Repository service-worker cache is now **v121** (supersedes v120).
+- Homepage mobile Progress tab is now a button that opens a saved-progress dialog instead of scrolling to the course directory.
+- Dialog reads existing A1–C2 completion arrays and the existing A1 flashcard known-word key; it shows 3 parts of the picture: 144-lesson total, six per-level bars/counts, known-word count, and the current next-step link. No saved data is changed.
+- Dialog labels support Roman Urdu, Urdu and English. Mocked rendering verified all three languages, six level rows, 3/144 lesson count, two unique known words and A1 Lesson 3 next link. JavaScript parse and CSS brace checks passed.
+- Real mobile/browser open/close, focus, 360px/RTL layout, updated-progress refresh and offline checks remain pending.
