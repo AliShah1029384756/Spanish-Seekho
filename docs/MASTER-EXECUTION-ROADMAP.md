@@ -615,3 +615,5 @@ A1 Lessons 01–08 source pass consolidated: all eight Roman Urdu pages and matc
 A1 course landing page now uses Roman Urdu-first headings and lesson labels; Lesson 1 remains the primary action. Static checks pending.
 
 A1 course directory follow-up translated lesson card titles and progress/action labels into Roman Urdu; Lesson 1 remains the first action.
+
+Practice Studio Roman Urdu UI, localized feedback/summaries and larger action targets implemented; static/synthetic tests pending.
