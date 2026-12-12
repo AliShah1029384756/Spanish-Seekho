@@ -920,3 +920,10 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - **SS-17 audio duplication:** Removed the extra page-local `[data-say]` listeners from A1 Lessons 01–11 and Spain Transport; shared `a1/app-shell.js` audio handling remains. Source scan passed; one-tap playback on a real Android browser remains unverified.
 - **SS-08 quiz feedback:** Added explicit green correct / red incorrect states and retry/shuffle behavior to the homepage quick quiz, plus clear correct/wrong states to lesson quiz options. `app.js` syntax and CSS brace checks passed; rendered browser and accessibility checks remain pending.
 - **Next work:** Continue against the original UX audit SS-01–SS-24, not by inventing a new backlog. Keep source implementation, static checks, public deployment, browser interaction and real-device testing as separate statuses. Preserve existing routes, saved progress keys and zero-cost constraints.
+## SS-09 continuation update — 12 December 2026
+
+- Repository service-worker cache is now **v120** (supersedes the v119 checkpoint above).
+- Shared `a1/app-shell.js` records the last visited A1–C2 lesson in the single new localStorage key `ss-last-lesson`, including level, lesson number and heading. Existing progress keys remain untouched.
+- Homepage `app.js` resumes that last lesson when incomplete, advances to the next unfinished lesson when complete, and falls back to the first unfinished lesson in the earliest level with progress when the new key is absent/invalid. The card now names the level, lesson number and title in Roman Urdu, Urdu or English.
+- All six level Lesson 01 samples reference the shared shell. `app.js` and `a1/app-shell.js` syntax checks passed. Simulations passed for: A1 L02 completed + B2 L01 completed → A1 L03; no last-lesson key with A1/B2 progress → A1 L03; last visited incomplete A1 L02 → resume A1 L02.
+- Browser/localStorage, three-language rendered UI, live deployment, offline/PWA and actual tap-through checks remain pending. Continue to separate source, simulation and live/device evidence.
