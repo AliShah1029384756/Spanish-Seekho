@@ -1399,3 +1399,10 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** existing lesson completion and flashcard-known keys remain read-only; the existing Continue card still uses `ss-last-lesson`.
 - **Source verification:** homepage `app.js` and shared `a1/app-shell.js` parse; synthetic rendering produced all six level cards, A1 Lesson 03 and B2 Lesson 04 next links for seeded progress, deduplicated three known words from four stored entries, and displayed the saved Quick Check completion. Homepage and shared-shell nav targets were source-checked; cache v125 is present. Real browser rendering and live/device verification remain pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+### SS-11 — P2 — Higher-level Practice navigation identifies the A1 deck
+
+- **Source finding:** the mobile bottom bar on A2–C2 linked to `a1/practice.html` but showed the generic label “Practice”, implying a level-specific deck was available.
+- **Repair:** the shared navigation now labels the item “Practice · A1” (and “مشق · A1” in Urdu) when the learner is on A2–C2 pages. A1 retains the simple “Practice” label. The destination and existing practice deck are unchanged.
+- **Source verification:** shared shell parses; label selection is based on the existing `inLaterLevel` path check; cache advanced one version. Physical-device visual verification remains pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
