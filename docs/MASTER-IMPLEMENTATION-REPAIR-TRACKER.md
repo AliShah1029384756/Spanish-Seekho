@@ -1414,3 +1414,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** practice mode now displays “Matching · Jor milayein” and a short Roman Urdu instruction, retaining the existing `startMatch` control and activity behavior.
 - **Source verification:** exact mode ID and handler are unchanged; the visible name contains both labels. Cache advanced one version. Browser/mobile verification remains pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-12 — P2 — Word Explorer brand visibility
+
+- **Source finding:** the Word Explorer header/footer used text spans that the shared `.brand>span` visually-hidden rule clips, leaving the brand effectively invisible on this page.
+- **Repair:** replaced both Word Explorer text-only brand fragments with the existing `logo-horizontal.svg` image and added explicit header/footer dimensions in the tool stylesheet. Existing asset is already in the offline cache list.
+- **Source verification:** both header/footer links now contain the image asset; tool CSS defines visible dimensions; no external image dependency added. Cache advanced one version. Visual browser and device verification remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
