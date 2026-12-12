@@ -1302,3 +1302,20 @@ This overlay does not create duplicate work for existing MIR items. Reconcile th
 
 
 **Continue-learning verification update:** Confirmed all six existing core progress keys against the six level index pages. A synthetic, read-only storage simulation passed four cases: no saved lesson progress keeps the card hidden; partial A1 progress links to the next lesson; a fully completed A1 core sequence links to the A1 course hub; and progress in both A1 and B1 selects the higher B1 pathway. The resume helper does not write to or migrate localStorage. This is a logic-level simulation, not browser/device QA.
+
+---
+
+## 20. UX/UI audit repair execution log — 12 December 2026
+
+The separate owner-provided file `Spanish Seekho UX UI and functional audit.md` is the active source for learner-experience findings SS-01–SS-24. Preserve its IDs and priority ordering; do not conflate these UX findings with the curriculum MIR register above.
+
+### SS-01 — Word Explorer does not work
+
+- **Status:** Source correction committed; JavaScript parse check passed; runtime and live deployment pending.
+- **File:** `tools/word-explorer.js`, `escapeHTML()`, line 53.
+- **Change:** Repaired the malformed object literal that prevented the entire script from parsing. HTML-sensitive characters now map to `&amp;`, `&lt;`, `&gt;`, `&quot;` and `&#39;`.
+- **Commit:** `5e397cf5c00a878b1f49c9dcaa2f19feb8ab4842`.
+- **Committed blob:** `41391cd13485f64a42edcadcabc2f4d26907b39e`.
+- **Verification:** Re-fetched the committed source and compiled it with the JavaScript runtime parser; passed.
+- **Limitations:** No successful Pages workflow run was returned for this push commit. Dictionary/translation services and real browser interaction have not been tested. Do not mark SS-01 fully closed until the live page is exercised.
+- **Next:** SS-02 — inspect the practice page's actual activity identifiers and implement working homepage links without inventing anchors.
