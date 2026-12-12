@@ -1487,3 +1487,15 @@ Repository main now contains service-worker cache **v124**. This supersedes v123
 ### Deployment checkpoint — after SS-18 lesson step bar
 
 Repository main now contains service-worker cache **v126**. This supersedes v125. Public propagation, installed-client cache activation and actual mobile scrolling remain unverified.
+
+### SS-20 — Consistent matching-mode naming (12 December 2026)
+
+- **Status:** Source copy committed; JavaScript syntax and source label checks pending final consolidated verification.
+- **Finding confirmed:** Homepage Roman Urdu calls the activity 'Jor milayein', while the A1 Practice Studio called it only 'Matching'.
+- **Change:** Homepage labels now pair the familiar Roman Urdu/Urdu wording with the English mode name ('Matching · Jor milayein' / 'Matching · جوڑ ملائیں'); English homepage also shows 'Matching · Jor milayein'. The practice mode card now uses 'Matching · Jor milayein' and its description says to pair Spanish words with their meanings.
+- **Commits:** homepage app.js 33d51d6e128b1d23a8f5e0253ae5d831670b9487; A1 practice page b91ca961d5e56f298a481dd41c02bbed72056b72; service worker 105b4448cd3e9613994328f08c51f5bec71b993c.
+- **Verification:** Source labels updated on both surfaces; cache advanced from v126 to **v127**. Rendered language switching and tap-through still need browser verification.
+
+### Deployment checkpoint — after SS-20 matching terminology
+
+Repository main now contains service-worker cache **v127**. This supersedes v126. Public propagation and rendered language-switching remain unverified.
