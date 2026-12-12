@@ -50,17 +50,90 @@
 <div class="lesson-nav"><a href="index.html">← All A1 units</a><a href="../index.html">Spanish Seekho home</a><a href="lesson-02.html">Next lesson →</a></div></main>
 <footer><a class="brand" href="../index.html" aria-label="Spanish Seekho home"><img class="brand-logo" src="../assets/logo-horizontal.svg" alt="Spanish Seekho"></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Audio depends on the Spanish voice available on your device. Content is designed for beginners and should be expanded with reviewed lessons.</small></footer>
 <script>
-const questions=[
-{q:"What does “Hola” mean?",o:["Hello","Thank you","Good night"],a:0,why:"Hola is a common Spanish greeting meaning Hello or Hi."},
-{q:"Which phrase means “Good morning”?",o:["Buenas tardes","Buenos días","Mucho gusto"],a:1,why:"Buenos días is used to greet someone in the morning."},
-{q:"How do you say “My name is Ali”?",o:["¿Cómo te llamas?","Mucho gusto.","Me llamo Ali."],a:2,why:"Me llamo + name is a standard way to introduce yourself."},
-{q:"What does “¿Cómo te llamas?” ask?",o:["Where do you live?","What is your name? (informal)","How old are you?"],a:1,why:"It is the informal way to ask someone's name."},
-{q:"Which expression means “Nice to meet you”?",o:["Mucho gusto.","Buenos días.","Por favor."],a:0,why:"Mucho gusto is a common expression used when meeting someone."},
-{q:"Which form is more formal?",o:["¿Cómo te llamas?","¿Cómo se llama?","Hola"],a:1,why:"¿Cómo se llama? uses the formal usted form and is safer with strangers or older people."}
+const questionBank=[
+ {a:0,english:{q:"What does “Hola” mean?",o:["Hello","Thank you","Good night"],why:"Hola is a common Spanish greeting meaning Hello or Hi."},roman:{q:"“Hola” ka kya matlab hai?",o:["Salam","Shukriya","Shab bakhair"],why:"Hola Spanish mein salam ya hello kehne ke liye use hota hai."},urdu:{q:"“Hola” کا کیا مطلب ہے؟",o:["سلام","شکریہ","شب بخیر"],why:"Hola ہسپانوی میں سلام یا ہیلو کہنے کے لیے استعمال ہوتا ہے۔"}},
+ {a:1,english:{q:"Which phrase means “Good morning”?",o:["Buenas tardes","Buenos días","Mucho gusto"],why:"Buenos días is used to greet someone in the morning."},roman:{q:"“Good morning” ke liye kaunsa Spanish jumla hai?",o:["Buenas tardes","Buenos días","Mucho gusto"],why:"Buenos días subah salam karne ke liye bola jata hai."},urdu:{q:"“صبح بخیر” کے لیے کون سا ہسپانوی جملہ ہے؟",o:["Buenas tardes","Buenos días","Mucho gusto"],why:"Buenos días صبح سلام کرنے کے لیے بولا جاتا ہے۔"}},
+ {a:2,english:{q:"How do you say “My name is Ali”?",o:["¿Cómo te llamas?","Mucho gusto.","Me llamo Ali."],why:"Me llamo + name is a standard way to introduce yourself."},roman:{q:"“Mera naam Ali hai” Spanish mein kaise kahenge?",o:["¿Cómo te llamas?","Mucho gusto.","Me llamo Ali."],why:"Me llamo ke baad apna naam bolte hain. Is ka matlab hai “Mera naam ... hai”."},urdu:{q:"“میرا نام علی ہے” ہسپانوی میں کیسے کہیں گے؟",o:["¿Cómo te llamas?","Mucho gusto.","Me llamo Ali."],why:"Me llamo کے بعد اپنا نام بتاتے ہیں۔ اس کا مطلب ہے “میرا نام ... ہے”۔"}},
+ {a:1,english:{q:"What does “¿Cómo te llamas?” ask?",o:["Where do you live?","What is your name? (informal)","How old are you?"],why:"It is the informal way to ask someone's name."},roman:{q:"“¿Cómo te llamas?” ka kya matlab hai?",o:["Aap kahan rehte hain?","Aap ka naam kya hai? (ghair rasmi)","Aap ki umar kya hai?"],why:"Yeh dost ya ghair rasmi surat mein kisi ka naam poochhne ka tareeqa hai."},urdu:{q:"“¿Cómo te llamas?” کا کیا مطلب ہے؟",o:["آپ کہاں رہتے ہیں؟","آپ کا نام کیا ہے؟ (غیر رسمی)","آپ کی عمر کیا ہے؟"],why:"یہ دوست یا غیر رسمی صورت میں کسی کا نام پوچھنے کا طریقہ ہے۔"}},
+ {a:0,english:{q:"Which expression means “Nice to meet you”?",o:["Mucho gusto.","Buenos días.","Por favor."],why:"Mucho gusto is a common expression used when meeting someone."},roman:{q:"“Mucho gusto” ka kya matlab hai?",o:["Aap se mil kar khushi hui.","Subah bakhair.","Meherbani karke."],why:"Mucho gusto kisi se pehli dafa milte waqt kaha jata hai."},urdu:{q:"“Mucho gusto” کا کیا مطلب ہے؟",o:["آپ سے مل کر خوشی ہوئی۔","صبح بخیر۔","براہِ کرم۔"],why:"Mucho gusto کسی سے پہلی بار ملتے وقت کہا جاتا ہے۔"}},
+ {a:1,english:{q:"Which form is more formal?",o:["¿Cómo te llamas?","¿Cómo se llama?","Hola"],why:"¿Cómo se llama? uses the formal usted form and is safer with strangers or older people."},roman:{q:"In mein se zyada formal jumla kaunsa hai?",o:["¿Cómo te llamas?","¿Cómo se llama?","Hola"],why:"¿Cómo se llama? formal usted form hai. Ajnabi ya baray shakhs se baat karte waqt yeh munasib hai."},urdu:{q:"ان میں سے زیادہ رسمی جملہ کون سا ہے؟",o:["¿Cómo te llamas?","¿Cómo se llama?","Hola"],why:"¿Cómo se llama? رسمی usted فارم ہے۔ اجنبی یا بڑی عمر کے شخص سے بات کرتے وقت یہ مناسب ہے۔"}}
 ];
-questions.forEach(q=>{const c=q.o[q.a];for(let i=q.o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.o[i],q.o[j]]=[q.o[j],q.o[i]]}q.a=q.o.indexOf(c)});
-const quiz=document.getElementById("quiz");let answers={};quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 6 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==6;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")})});document.getElementById("quizResult").textContent="Your score: "+score+" / 6. "+(score>=5?"Excellent work!":score>=4?"Lesson passed — good work!":"Review the explanations and try again when ready.");document.getElementById("finishQuiz").dataset.done="yes";if(score>=4){if(window.ssSaveProgress("ss-a1-done","lesson-01")){document.getElementById("completeBox").hidden=false;}}});
-
+const quizCopy={
+ roman:{finish:"Jawab check karein →",status:"{count} mein se 6 jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 6. {message}",excellent:"Bohat khoob!",passed:"Lesson pass — shabash!",retry:"Wazahat dobara dekhein aur tayyar hon to phir koshish karein.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Aap ne A1 ka pehla lesson complete kar liya.",completeLink:"A1 course par wapas →"},
+ urdu:{finish:"جوابات چیک کریں →",status:"6 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 6۔ {message}",excellent:"بہت خوب!",passed:"سبق پاس — شاباش!",retry:"وضاحتیں دوبارہ دیکھیں اور تیار ہوں تو پھر کوشش کریں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! آپ نے A1 کا پہلا سبق مکمل کر لیا۔",completeLink:"A1 کورس پر واپس →"},
+ english:{finish:"Check my answers →",status:"{count} of 6 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 6. {message}",excellent:"Excellent work!",passed:"Lesson passed — good work!",retry:"Review the explanations and try again when ready.",completeTitle:"Lesson completed!",completeText:"Well done! You have completed your first A1 lesson.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz");
+const finishButton=document.getElementById("finishQuiz");
+const quizStatus=document.getElementById("quizStatus");
+const quizResult=document.getElementById("quizResult");
+const completeBox=document.getElementById("completeBox");
+let answers={},finished=false,renderedQuestions=[],currentQuizCopy=quizCopy.roman;
+function readQuizLanguage(){
+ try{return localStorage.getItem("ss-language")||"roman"}catch(_){return "roman"}
+}
+function renderQuiz(preferredLanguage){
+ const lang=preferredLanguage||readQuizLanguage();
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ renderedQuestions=questionBank.map(item=>{
+  const translated=item[lang]||item.english;
+  const order=[0,1,2];
+  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+  return {...translated,a:item.a,order};
+ });
+ quiz.innerHTML=renderedQuestions.map((q,i)=>{
+  const options=q.order.map(originalIndex=>{
+   const selected=answers[i]===originalIndex;
+   const correct=questionBank[i].a===originalIndex;
+   const classes=[];
+   if(selected)classes.push("selected");
+   if(finished&&correct)classes.push("correct");
+   if(finished&&selected&&!correct)classes.push("wrong");
+   return '<button type="button" data-q="'+i+'" data-a="'+originalIndex+'"'+(classes.length?' class="'+classes.join(" ")+'"':'')+(selected?' aria-pressed="true"':'')+(finished?' disabled':'')+'>'+q.o[originalIndex]+'</button>';
+  }).join("");
+  const answered=finished?((answers[i]===questionBank[i].a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"";
+  return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+options+'</div><p class="quiz-explain'+(finished?(answers[i]===questionBank[i].a?" good":" needs-work"):"")+'" id="explain'+i+'">'+answered+'</p></article>';
+ }).join("");
+ const count=Object.keys(answers).length;
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(count));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||count!==questionBank.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  const message=score>=5?currentQuizCopy.excellent:score>=4?currentQuizCopy.passed:currentQuizCopy.retry;
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",message);
+  if(!completeBox.hidden){
+   completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;
+   completeBox.querySelector("p").textContent=currentQuizCopy.completeText;
+   completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;
+  }
+ }else quizResult.textContent="";
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questionBank.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questionBank.length)return;
+ finished=true;renderQuiz();
+ const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ if(score>=4&&window.ssSaveProgress("ss-a1-done","lesson-01")){
+  completeBox.hidden=false;
+  completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;
+  completeBox.querySelector("p").textContent=currentQuizCopy.completeText;
+  completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;
+ }
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script></body></html>
