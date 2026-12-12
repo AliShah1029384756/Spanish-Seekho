@@ -1588,5 +1588,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - Listening gives explicit live correct/wrong text and a localized round summary/missed-word list. Sentence Building localizes empty-answer, correct/wrong and final-summary feedback. Flashcard audio and Matching feedback remain available.
 - Practice action controls have consistent styling and minimum 44–48 px touch height.
 - Existing lesson filters, known-word storage key, mode anchors and sentence correctness logic remain unchanged.
-- **Source verification:** pending syntax and synthetic UI/translation tests. Cache advanced one version. Real touch/audio/live tests remain pending.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** practice inline scripts parse; page language is `ur-Latn`; core mode labels/controls are Roman Urdu; sentence-hint localization map is present; Listening and Sentence Building use localized live feedback and summaries. Lesson filters and `ss-practice-flash` key remain unchanged. Cache advanced. Real touch/audio/live tests remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
