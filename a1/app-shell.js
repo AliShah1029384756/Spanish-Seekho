@@ -263,3 +263,19 @@
     }
   };
 })();
+
+
+// Remember the most recently opened core lesson so Continue returns to the learner's actual place.
+(() => {
+  const match = location.pathname.match(/\/(a1|a2|b1|b2|c1|c2)\/lesson-(\d{2})\.html$/i);
+  if (!match) return;
+  const folders = { a1: "A1", a2: "A2", b1: "B1", b2: "B2", c1: "C1", c2: "C2" };
+  const level = folders[match[1].toLowerCase()];
+  if (!level) return;
+  const lessonId = "lesson-" + match[2];
+  try {
+    localStorage.setItem("ss-last-lesson", JSON.stringify({ level, folder: match[1].toLowerCase(), lessonId, visitedAt: Date.now() }));
+  } catch (_) {
+    // Continue remains available through the existing saved-completion fallback.
+  }
+})();
