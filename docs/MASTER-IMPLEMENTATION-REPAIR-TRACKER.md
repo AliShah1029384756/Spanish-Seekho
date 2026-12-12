@@ -1456,3 +1456,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** B2 status now states that all 24 core lessons and four closing activities are available to study, while live/browser quality checks remain pending. It retains the non-accredited/non-official qualification disclosure and removes the duplicated sentence.
 - **Source verification:** the misleading “B2 is in development” phrase is absent; the new status preserves the QA caveat and qualification disclaimer. Cache advanced one version. Live deployment and user comprehension remain unverified.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-22 — P3 — B2 assessment dropdown width on phones
+
+- **Source finding:** four self-rating dropdowns in B2 Module 27 could force horizontal overflow at a 360 px viewport.
+- **Repair:** shared course CSS now makes `.task-list select` full-width, max-width 100%, min-width 0 and border-box; narrow-phone font/padding are slightly reduced while retaining readable 14 px text.
+- **Source verification:** all four dropdowns are inside `.task-list`; the CSS rule constrains width. Cache advanced one version. The reported 360 px visual layout still needs browser/device confirmation.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
