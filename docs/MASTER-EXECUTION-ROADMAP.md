@@ -590,3 +590,5 @@ SS-22 B2 assessment dropdowns are constrained to mobile width in shared course C
 SS-18 lesson orientation bar added through shared shell; syntax and six-level representative mapping checks pass, while scroll/device regression remains pending.
 
 A1 Lesson 02 has a Roman Urdu-first content pilot and lesson-specific practice slice; syntax and synthetic deck/localization checks pass. Real browser/audio/mobile/live checks remain pending.
+
+A1 Matching feedback now has visible symbols and localized live text; interaction tests pending.
