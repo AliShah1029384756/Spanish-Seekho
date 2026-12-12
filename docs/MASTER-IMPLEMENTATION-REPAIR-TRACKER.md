@@ -1587,3 +1587,15 @@ Repository main now contains service-worker cache **v133**. This supersedes v132
 ### Deployment checkpoint — after SS-04 Lesson 07 localization
 
 Repository main now contains service-worker cache **v134**. This supersedes v133. Public propagation and real browser language switching remain unverified.
+
+### SS-04 incremental update — A1 Lesson 08 checkpoint localization (12 December 2026)
+
+- **Status:** A1 Lessons 01–08 quiz/checkpoint content supports Roman Urdu, Urdu and English; broader A1 localization remains open.
+- **Change:** The 10-question Starter Review checkpoint now localizes all questions, options, explanations, status, score and completion feedback in Roman Urdu, Urdu and English. Review title, section labels, checkpoint instructions and key verb reminder are Roman Urdu-first. Existing 7/10 pass threshold and ss-a1-done lesson-08 key remain unchanged.
+- **Commits:** Lesson 08 quiz  b3dd869a810624f0297fc799fd55802b8c1161e5; checkpoint instruction refinement 79ce4c8efb97fcd08f953c8501813b595b863bdd; service worker ed7a458c36f8e884bea35af108e99483f4981af3.
+- **Verification:** Inline script parsed; mocked 10-question run passed 10/10, showed completion through the existing save path and switched score feedback to Urdu. Service-worker cache advanced from v134 to **v135**.
+- **Still open:** Continue A1 Lessons 09–25, full explanations/practice meanings, then A2. Human copy review and real browser language switching remain pending.
+
+### Deployment checkpoint — after SS-04 Lesson 08 checkpoint localization
+
+Repository main now contains service-worker cache **v135**. This supersedes v134. Public propagation and real browser language switching remain unverified.
