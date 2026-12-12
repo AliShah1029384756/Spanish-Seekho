@@ -1429,5 +1429,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Source finding:** the hero ¡Hola! card was static and silent; the same five words appeared on the homepage every day.
 - **Repair:** expanded the local, no-API word pool to ten common Spanish items and deterministically selects five based on the visitor's local calendar date. The first selected word becomes the featured hero word. Tapping the featured card uses the existing browser Spanish speech function; each word card retains its own Listen control.
 - **Preservation:** no remote API, account or storage key added. The existing es-ES speech voice/rate behavior is reused.
-- **Source verification:** pending syntax and date-selection simulation. Cache advanced one version. Actual audible output remains device-dependent and unverified.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** `app.js` parses; a deterministic date simulation confirmed a ten-item local pool selects five unique words and the selected set changes on consecutive days. Homepage markup contains a real button and dynamic word/meaning/pronunciation fields; the click handler calls the existing speech function; focus styling is present. Cache v129 is set. Actual audible output remains device-dependent and unverified.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
