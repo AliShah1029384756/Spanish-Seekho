@@ -154,3 +154,13 @@ button,a{-webkit-tap-highlight-color:transparent}
 .audio-note{margin:12px 2px 0;color:var(--muted);font-size:11px;line-height:1.65}
 @media(max-width:760px){.topbar{gap:8px;padding-left:14px;padding-right:14px}.topbar .brand{min-width:0;flex:0 1 auto}.topbar .brand-logo{width:min(146px,34vw);max-height:34px}.top-actions{flex:0 0 auto;gap:5px}.top-actions .lang-toggle{white-space:nowrap;padding:8px 9px;font-size:10px;min-height:36px}.hero{gap:17px;padding-bottom:22px}.hero-art{height:185px}.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.word-card:last-child{grid-column:auto}}
 @media(max-width:360px){.topbar{padding-left:10px;padding-right:10px;gap:5px}.topbar .brand-logo{width:112px}.top-actions .lang-toggle{padding:7px 7px;font-size:9px}}
+
+
+/* SS-08: unmistakable, high-contrast feedback for the homepage quick quiz. */
+.answers button.correct{background:#dcfce7!important;border:2px solid #15803d!important;color:#14532d!important;font-weight:800;opacity:1!important}
+.answers button.wrong{background:#fee2e2!important;border:2px solid #b91c1c!important;color:#7f1d1d!important;font-weight:800;opacity:1!important}
+.answers button.correct::after{content:" ✓";font-weight:900}
+.answers button.wrong::after{content:" ✕";font-weight:900}
+.answers button:disabled{opacity:1;color:var(--ink)}
+.quick-quiz-retry{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;padding:10px 16px;border:1px solid var(--green);border-radius:10px;background:#fff;color:var(--green);font:700 13px inherit;cursor:pointer}
+.quick-quiz-retry[hidden]{display:none}
