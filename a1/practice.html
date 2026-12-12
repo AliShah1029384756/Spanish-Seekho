@@ -135,11 +135,34 @@ const DECK=[
 {es:"la cabeza",en:"the head"},
 {es:"Me duele",en:"It hurts me"},
 {es:"Tengo fiebre",en:"I have a fever"},
-{es:"Necesito un médico",en:"I need a doctor"}
+{es:"Necesito un médico",en:"I need a doctor"},
+{es:"Hola",en:"Hello",lesson:"01",roman:"Salam",urdu:"سلام"},
+{es:"Buenos días",en:"Good morning",lesson:"01",roman:"Subah bakhair",urdu:"صبح بخیر"},
+{es:"Buenas noches",en:"Good night",lesson:"01",roman:"Shab bakhair",urdu:"شب بخیر"},
+{es:"Me llamo",en:"My name is",lesson:"01",roman:"Mera naam hai",urdu:"میرا نام ہے"},
+{es:"Buenas tardes",en:"Good afternoon",lesson:"01",roman:"Dopahar bakhair",urdu:"دوپہر بخیر"},
+{es:"¿Cómo te llamas?",en:"What is your name?",lesson:"01",roman:"Tumhara naam kya hai?",urdu:"تمہارا نام کیا ہے؟"},
+{es:"Me llamo Ali.",en:"My name is Ali.",lesson:"01",roman:"Mera naam Ali hai",urdu:"میرا نام علی ہے"},
+{es:"Mucho gusto.",en:"Nice to meet you",lesson:"01",roman:"Aap se mil kar khushi hui",urdu:"آپ سے مل کر خوشی ہوئی"},
+{es:"España",en:"Spain",lesson:"02",roman:"Spain",urdu:"اسپین"},
+{es:"jamón",en:"Spanish cured ham",lesson:"02",roman:"Spanish namkeen gosht",urdu:"ہسپانوی نمکین گوشت"},
+{es:"llamar",en:"to call",lesson:"02",roman:"Phone karna",urdu:"فون کرنا"},
+{es:"hola",en:"hello",lesson:"02",roman:"Salam",urdu:"سلام"},
+{es:"gracias",en:"thank you",lesson:"02",roman:"Shukriya",urdu:"شکریہ"},
+{es:"pero",en:"but",lesson:"02",roman:"Lekin",urdu:"لیکن"},
+{es:"perro",en:"dog",lesson:"02",roman:"Kutta",urdu:"کتا"},
+{es:"boca",en:"mouth",lesson:"02",roman:"Munh",urdu:"منہ"}
 ];
 const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
 const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
 const PRACTICE_DECK = activeLesson ? DECK.filter(card => card.lesson === activeLesson) : DECK;
+function practiceMeaning(card){
+ let language="roman";
+ try{language=localStorage.getItem("ss-language")||"roman"}catch(_){}
+ if(language==="urdu")return card.urdu||card.roman||card.en;
+ if(language==="english")return card.en;
+ return card.roman||card.en;
+}
 
 const SENT=[
 {en:"I want a coffee",p:["Quiero","un","café"]},
@@ -170,6 +193,10 @@ const SENT=[
 {en:"Open the window please",p:["Abre","la","ventana,","por","favor"]}
 ];
 const PRACTICE_SENT = activeLesson ? SENT.filter(item => item.lesson === activeLesson) : SENT;
+if(activeLesson==="02"&&!PRACTICE_SENT.length){
+ const sentenceButton=document.getElementById("startSentence");
+ if(sentenceButton){sentenceButton.disabled=true;sentenceButton.innerHTML='<b>Sentence building</b><small>Is lesson mein jumle banana zaroori nahi — sounds par focus karein.</small>';}
+}
 
 const FLASH_KEY="ss-practice-flash";
 function loadKnown(){try{return JSON.parse(localStorage.getItem(FLASH_KEY)||"[]")}catch(e){return[]}}
@@ -181,7 +208,7 @@ function show(p){[home,flashPanel,matchPanel,listenPanel,sentencePanel].forEach(
 function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 
 let order=[],idx=0,flipped=false;
-function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=c.en;back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?"This card is marked known on this device.":""}
+function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=practiceMeaning(c);back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?"This card is marked known on this device.":""}
 document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=PRACTICE_DECK.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:PRACTICE_DECK);idx=0;flipped=false;show(flashPanel);renderFlash()};
 document.getElementById("flashFlip").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashCard").onclick=()=>{flipped=!flipped;renderFlash()};
@@ -191,13 +218,13 @@ document.getElementById("flashHome").onclick=()=>show(home);
 document.getElementById("flashListen").onclick=()=>{const c=order[idx];if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}};
 
 let selected=null,matched=0;
-function startMatch(){const pick=shuffle(PRACTICE_DECK).slice(0,6);matched=0;selected=null;document.getElementById("matchDone").hidden=true;document.getElementById("matchNew").hidden=true;document.getElementById("matchScore").textContent="0/6";const cells=[...shuffle(pick.map((p,i)=>({side:"es",text:p.es,id:i}))),...shuffle(pick.map((p,i)=>({side:"en",text:p.en,id:i})))];const grid=document.getElementById("matchGrid");grid.innerHTML="";cells.forEach(cell=>{const b=document.createElement("button");b.type="button";b.textContent=cell.text;b.dataset.side=cell.side;b.dataset.id=cell.id;b.onclick=()=>onMatch(b);grid.append(b)});show(matchPanel)}
+function startMatch(){const pick=shuffle(PRACTICE_DECK).slice(0,6);matched=0;selected=null;document.getElementById("matchDone").hidden=true;document.getElementById("matchNew").hidden=true;document.getElementById("matchScore").textContent="0/6";const cells=[...shuffle(pick.map((p,i)=>({side:"es",text:p.es,id:i}))),...shuffle(pick.map((p,i)=>({side:"en",text:practiceMeaning(p),id:i})))];const grid=document.getElementById("matchGrid");grid.innerHTML="";cells.forEach(cell=>{const b=document.createElement("button");b.type="button";b.textContent=cell.text;b.dataset.side=cell.side;b.dataset.id=cell.id;b.onclick=()=>onMatch(b);grid.append(b)});show(matchPanel)}
 function onMatch(btn){if(btn.disabled||btn.classList.contains("correct"))return;if(!selected){selected=btn;btn.classList.add("selected");return}if(selected===btn){selected.classList.remove("selected");selected=null;return}if(selected.dataset.side===btn.dataset.side){selected.classList.remove("selected");selected=btn;btn.classList.add("selected");return}const a=selected,b=btn;a.classList.remove("selected");if(a.dataset.id===b.dataset.id){a.classList.add("correct");b.classList.add("correct");a.disabled=true;b.disabled=true;matched++;document.getElementById("matchScore").textContent=matched+"/6";selected=null;if(matched===6){document.getElementById("matchDone").hidden=false;document.getElementById("matchDone").textContent="¡Muy bien!";document.getElementById("matchNew").hidden=false}}else{a.classList.add("wrong");b.classList.add("wrong");setTimeout(()=>{a.classList.remove("wrong");b.classList.remove("wrong");selected=null},400);selected=null}}
 document.getElementById("startMatch").onclick=startMatch;document.getElementById("matchNew").onclick=startMatch;document.getElementById("matchHome").onclick=()=>show(home);
 
 let L=[],Li=0,Lc=0,La=false,Lwrong=[];
 function startListen(){L=shuffle(PRACTICE_DECK).slice(0,10);Li=0;Lc=0;Lwrong=[];document.getElementById("listenNext").hidden=true;document.getElementById("listenRetry").hidden=true;document.getElementById("listenSummary").hidden=true;document.getElementById("listenOpts").hidden=false;document.getElementById("listenPlay").disabled=false;show(listenPanel);rL()}
-function rL(){const c=L[Li];La=false;document.getElementById("listenScore").textContent=Lc+"/"+Li+" · Q"+(Li+1);document.getElementById("listenNext").hidden=true;document.getElementById("listenPlay").disabled=false;const opts=shuffle([c.en,...shuffle(PRACTICE_DECK.filter(x=>x.en!==c.en)).slice(0,3).map(x=>x.en)]);const box=document.getElementById("listenOpts");box.hidden=false;box.innerHTML="";opts.forEach(en=>{const b=document.createElement("button");b.type="button";b.textContent=en;b.onclick=()=>{if(La)return;La=true;if(en===c.en)Lc++;else Lwrong.push(c.es);box.querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.textContent===c.en){x.classList.add("correct");x.textContent="✓ "+x.textContent}});if(en!==c.en){b.classList.add("wrong");b.textContent="✗ "+b.textContent}document.getElementById("listenScore").textContent=Lc+"/"+(Li+1);document.getElementById("listenNext").hidden=false};box.append(b)});document.getElementById("listenPlay").onclick=()=>{if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}}}
+function rL(){const c=L[Li];La=false;document.getElementById("listenScore").textContent=Lc+"/"+Li+" · Q"+(Li+1);document.getElementById("listenNext").hidden=true;document.getElementById("listenPlay").disabled=false;const correctMeaning=practiceMeaning(c);const opts=shuffle([correctMeaning,...shuffle(PRACTICE_DECK.filter(x=>practiceMeaning(x)!==correctMeaning)).slice(0,3).map(x=>practiceMeaning(x))]);const box=document.getElementById("listenOpts");box.hidden=false;box.innerHTML="";opts.forEach(en=>{const b=document.createElement("button");b.type="button";b.textContent=en;b.onclick=()=>{if(La)return;La=true;if(en===correctMeaning)Lc++;else Lwrong.push(c.es);box.querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.textContent===correctMeaning){x.classList.add("correct");x.textContent="✓ "+x.textContent}});if(en!==correctMeaning){b.classList.add("wrong");b.textContent="✗ "+b.textContent}document.getElementById("listenScore").textContent=Lc+"/"+(Li+1);document.getElementById("listenNext").hidden=false};box.append(b)});document.getElementById("listenPlay").onclick=()=>{if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}}}
 document.getElementById("startListen").onclick=startListen;document.getElementById("listenNext").onclick=()=>{if(Li+1>=L.length){const summary=document.getElementById("listenSummary");summary.textContent="Round complete: "+Lc+" / "+L.length+" correct. "+(Lwrong.length?"Words to review: "+Lwrong.join(", "):"No missed words — great work!");summary.hidden=false;document.getElementById("listenOpts").hidden=true;document.getElementById("listenPlay").disabled=true;document.getElementById("listenNext").hidden=true;document.getElementById("listenRetry").hidden=false;return}Li++;rL()};document.getElementById("listenRetry").onclick=startListen;document.getElementById("listenHome").onclick=()=>show(home);
 
 let S=[],Si=0,Sc=0,built=[],Swrong=[];
