@@ -1345,3 +1345,12 @@ A cache-busted public fetch now returns `spanish-seekho-v114`, and the live home
 - **Commits:** shared shell `47734bca03dde2ed705dde8faa2e3d18198c5b77`; styles `85ea41049744583b43e55ead98a63cb09af3f60b`; service worker `05afa0a813bb9c2026e23e59057cc25d5152ba45`.
 - **Verification:** shared script parsed successfully. A mock-DOM test was run for each of A1, A2, B1, B2, C1 and C2 with lessons 01 and 03 saved; both were marked complete and lesson 02 was marked next. CSS brace balance is zero; the service worker precache includes the changed shell and stylesheet.
 - **Limitations:** simulated DOM is not a substitute for browser/Android testing with actual user data. Verify long status labels, first-lesson behavior, progress arrays, responsive layout and cache activation before release sign-off.
+
+### SS-06 — Pronunciation guide corrections (targeted pass)
+
+- **Status:** Targeted source corrections committed; inline-script parse checks passed; broader pronunciation consistency and live audio/device review pending.
+- **Files:** `a1/lesson-06.html`, `a1/spain-housing.html`, `sw.js`.
+- **Changes:** In A1 Lesson 06, changed the Urdu learner cues for `el zumo` and `gracias` from `ث` to `تھ`, and added a note that Urdu `تھ` is only an approximation to the target Spain /θ/ sound. In Spain Housing, corrected `propietario` stress to `el pro-pye-TA-ryo`. Current homepage and A1 Lesson 01 already use `OH-la` / `اولا` for silent h; no duplicate change was needed.
+- **Commits:** Lesson 06 `bab9cb7b4eb27e365be38d1e27c31915cc22acdc`; Spain Housing `1920f3cace730590a15e7d898080a0077e3f7be3`; service worker `856325f628f94bb38a61869b65ced9f2b1df939f`.
+- **Verification:** both changed page inline scripts compiled successfully; service-worker cache advanced from v115 to v116.
+- **Limitations:** the wider A1/A2 Urdu /θ/ notation is inconsistent in other pages. Do not bulk-replace `ث` mechanically because it also occurs in ordinary Urdu words; continue with exact phrase-level review under `docs/PRONUNCIATION-NOTATION-POLICY.md`. Device TTS and human pronunciation review remain pending.
