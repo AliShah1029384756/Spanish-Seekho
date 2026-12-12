@@ -956,3 +956,8 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Shared lesson shell adds a sticky Learn / Listen / Quiz step bar to lesson pages when the existing page structure contains the required targets. It links to the current lesson's existing learning section, first audio phrase and quiz; scroll position highlights the active step.
 - Labels follow Roman Urdu, Urdu or English and refresh when the learner changes the lesson language. The bar is responsive, keyboard-focus visible and does not move/remove lesson content or alter progress keys.
 - Source checks: shared shell syntax passed, CSS braces balanced, mocked lesson DOM produced three step links and active Learn state. Real Android sticky/anchor/scroll/RTL testing remains pending.
+## SS-20 matching terminology update — 12 December 2026
+
+- Repository service-worker cache is now **v127** (supersedes v126).
+- Homepage matching cards now pair the English mode name with the familiar Urdu/Roman Urdu wording; the A1 Practice Studio mode card now says 'Matching · Jor milayein' and describes pairing Spanish words with meanings.
+- Source strings updated in homepage `app.js` and `a1/practice.html`; rendered language-switch and tap-through checks remain pending.
