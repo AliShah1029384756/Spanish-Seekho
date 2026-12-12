@@ -2,8 +2,8 @@
   const labels = { roman: "Roman Urdu", urdu: "اردو", english: "English" };
   const valid = ["roman", "urdu", "english"];
   const shellCopy = {
-    roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" },
-    urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", progress: "پیش رفت", language: "زبان" },
+    roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", practiceA1: "Practice · A1", progress: "Progress", language: "Language" },
+    urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", practiceA1: "مشق · A1", progress: "پیش رفت", language: "زبان" },
     english: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" }
   };
   let language = localStorage.getItem("ss-language") || "roman";
@@ -76,6 +76,23 @@
   if (languageButton) languageButton.addEventListener("click", openPicker);
   applyLanguage();
 
+  const desktopHeader = document.querySelector(".topbar");
+  const desktopPath = location.pathname;
+  const desktopInLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(desktopPath);
+  const desktopPracticeHref = desktopInLaterLevel ? "../a1/practice.html" : "practice.html";
+  const desktopHomeHref = "../index.html";
+  if (desktopHeader && !desktopHeader.querySelector(".desktop-nav")) {
+    const desktopNav = document.createElement("nav");
+    desktopNav.className = "desktop-nav";
+    desktopNav.setAttribute("aria-label", "Main navigation");
+    desktopNav.innerHTML =
+      '<a href="' + desktopHomeHref + '" data-shell-copy="home">Home</a>' +
+      '<a href="index.html" data-shell-copy="learn">Learn</a>' +
+      '<a href="' + desktopPracticeHref + '" data-shell-copy="' + (desktopInLaterLevel ? "practiceA1" : "practice") + '">Practice</a>' +
+      '<a href="' + desktopHomeHref + '#progress" data-shell-copy="progress">Progress</a>';
+    const languageControl = desktopHeader.querySelector("#languageButton");
+    desktopHeader.insertBefore(desktopNav, languageControl || null);
+  }
   if (!document.querySelector(".mobile-nav")) {
     const inB1 = /\/b1(\/|$)/.test(location.pathname);
     const inLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(location.pathname);
@@ -91,8 +108,8 @@
     nav.innerHTML =
       '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small data-shell-copy="home">Home</small></a>' +
       '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small data-shell-copy="learn">Learn</small></a>' +
-      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="practice">Practice</small></a>' +
-      '<a href="' + levelIndexPrefix + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
+      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="' + (inLaterLevel ? "practiceA1" : "practice") + '">Practice</small></a>' +
+      '<a href="' + homeHref + '#progress"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
       '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small data-shell-copy="language">Language</small></button>';
     document.body.append(nav);
     document.getElementById("navLanguage").addEventListener("click", openPicker);
@@ -262,4 +279,59 @@
       return false;
     }
   };
+})();
+
+
+// Remember the most recently opened core lesson so Continue returns to the learner's actual place.
+(() => {
+  const match = location.pathname.match(/\/(a1|a2|b1|b2|c1|c2)\/lesson-(\d{2})\.html$/i);
+  if (!match) return;
+  const folders = { a1: "A1", a2: "A2", b1: "B1", b2: "B2", c1: "C1", c2: "C2" };
+  const level = folders[match[1].toLowerCase()];
+  if (!level) return;
+  const lessonId = "lesson-" + match[2];
+  try {
+    localStorage.setItem("ss-last-lesson", JSON.stringify({ level, folder: match[1].toLowerCase(), lessonId, visitedAt: Date.now() }));
+  } catch (_) {
+    // Continue remains available through the existing saved-completion fallback.
+  }
+})();
+
+
+// Add a compact three-step orientation bar to long lesson pages without hiding or rewriting content.
+(() => {
+  if (!/\/(?:a1|a2|b1|b2|c1|c2)\/lesson-\d+\.html$/i.test(location.pathname)) return;
+  const wrap = document.querySelector(".lesson-wrap");
+  const intro = wrap?.querySelector(".lesson-top");
+  if (!wrap || !intro || wrap.querySelector(".lesson-stepbar")) return;
+  const sections = Array.from(wrap.querySelectorAll("section.learning-box"));
+  if (sections.length < 3) return;
+  const learnTarget = sections[0];
+  const quizNode = wrap.querySelector("#quiz, .quiz-area, #quizBox");
+  const quizTarget = quizNode?.closest("section.learning-box") || sections[sections.length - 1];
+  const listenTarget = sections.find((section, index) => index > 0 && section !== quizTarget && section.querySelector("[data-say], [data-speak]")) || sections.find((section, index) => index > 0 && section !== quizTarget) || sections[1];
+  const targets = [learnTarget, listenTarget, quizTarget];
+  if (new Set(targets).size !== 3) return;
+  const ids = ["lesson-step-learn", "lesson-step-listen", "lesson-step-quiz"];
+  targets.forEach((target, index) => { if (!target.id) target.id = ids[index]; });
+  let language = "roman";
+  try { language = localStorage.getItem("ss-language") || "roman"; } catch (_) {}
+  const labels = language === "urdu"
+    ? ["سیکھیں", "سنیں", "کوئز"]
+    : language === "english"
+      ? ["Learn", "Listen", "Quiz"]
+      : ["Seekhein", "Sunein", "Quiz"];
+  const nav = document.createElement("nav");
+  nav.className = "lesson-stepbar";
+  nav.setAttribute("aria-label", language === "urdu" ? "سبق کے مراحل" : "Lesson steps");
+  nav.innerHTML = targets.map((target, index) =>
+    '<a href="#' + target.id + '"' + (index === 0 ? ' aria-current="step"' : '') + '><span>' + (index + 1) + '</span><b>' + labels[index] + '</b></a>'
+  ).join("");
+  intro.insertAdjacentElement("afterend", nav);
+  nav.addEventListener("click", event => {
+    const link = event.target.closest("a[href^='#']");
+    if (!link) return;
+    nav.querySelectorAll("a").forEach(item => item.removeAttribute("aria-current"));
+    link.setAttribute("aria-current", "step");
+  });
 })();

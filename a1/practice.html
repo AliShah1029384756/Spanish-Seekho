@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f6f0"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="course.css"><link rel="manifest" href="../manifest.webmanifest"><title>Practice — Spanish Seekho</title>
+<html lang="ur-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f6f0"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="course.css"><link rel="manifest" href="../manifest.webmanifest"><title>A1 Practice Studio — Spanish Seekho</title>
 <style>
 .practice-modes{display:grid;gap:12px;margin:16px 0 24px}
 .mode-card{display:flex;align-items:center;gap:14px;padding:16px;border:1px solid #e5e0d5;border-radius:16px;background:#fff;width:100%;text-align:left;cursor:pointer;font:inherit;color:inherit}
@@ -19,60 +19,64 @@
 .listen-opts button.correct{border-color:#3d8b5f;background:#eaf6ef}
 .listen-opts button.wrong{border-color:#c45c5c;background:#fceeee}
 .known-btn{border:1.5px solid #3d8b5f;background:#eaf6ef;color:#2c5f4a;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
-.practice-note{font-size:.9rem;color:#6b6560;margin-top:8px}
+.practice-note{font-size:.95rem;color:#514b45;margin-top:8px;line-height:1.6}.flash-actions button:not(.primary-btn):not(.known-btn){min-height:44px;padding:10px 14px;border:1px solid #cfc8bb;border-radius:10px;background:#f8f6f0;color:#263d32;font:inherit;cursor:pointer}.mode-card{min-height:68px}.listen-opts button,.match-grid button{min-height:48px}
 </style></head>
 <body><header class="topbar"><a class="brand" href="../index.html" aria-label="Spanish Seekho home"><img class="brand-logo" src="../assets/logo-horizontal.svg" alt="Spanish Seekho"></a><button class="lang-toggle" id="languageButton" type="button">Roman Urdu ▾</button></header>
 <main class="lesson-wrap">
-<div class="lesson-top"><span class="eyebrow">PRACTICE</span><h1>Practice your <em>Spanish.</em></h1><p class="muted">Vocabulary A1 lessons (including weather, home, clothes, body) se liya gaya hai. Progress is device par save hota hai.</p></div>
+<div class="lesson-top"><span class="eyebrow">MASHQ</span><h1>Apni <em>Spanish ki mashq karein.</em></h1><p class="muted">A1 lessons ke alfaaz aur jumlay yahan practice karein. Aap ki progress isi device par save hoti hai.</p></div>
 <section class="learning-box" id="homePanel">
-<span class="eyebrow">MODES</span><h2>Choose a mode</h2>
+<span class="eyebrow">MASHQ KE MODES</span><h2>Mashq ka tareeqa chunein</h2>
 <p class="practice-note" id="flashProgressNote"></p>
 <div class="practice-modes">
-<button class="mode-card" type="button" id="startFlash"><b>Flashcards</b><small>Tap to flip · mark as known</small></button>
-<button class="mode-card" type="button" id="startMatch"><b>Matching</b><small>Pair Spanish & English</small></button>
-<button class="mode-card" type="button" id="startListen"><b>Listening</b><small>Hear and choose the meaning</small></button>
-<button class="mode-card" type="button" id="startSentence"><b>Sentence building</b><small>Put the words in order</small></button>
+<button class="mode-card" type="button" id="startFlash"><b>Flashcards · Alfaaz yaad karein</b><small>Card paltein aur jo alfaaz aate hain unhein mark karein.</small></button>
+<button class="mode-card" type="button" id="startMatch"><b>Matching · Jor milayein</b><small>Spanish alfaaz ko un ke meanings ke saath milayein.</small></button>
+<button class="mode-card" type="button" id="startListen"><b>Listening · Sun kar pehchanein</b><small>Spanish sun kar sahi meaning chunein.</small></button>
+<button class="mode-card" type="button" id="startSentence"><b>Sentence building · Jumlay banayein</b><small>Alfaaz ko sahi tarteeb mein rakhein.</small></button>
 </div>
-<a class="primary-btn" href="index.html">← A1 course</a>
+<a class="primary-btn" href="index.html">← A1 course par wapas</a>
 </section>
 <section class="learning-box" id="flashPanel" hidden>
 <div class="score-pill" id="flashScore">1/0</div>
 <div class="flash-card" id="flashCard"><div class="es" id="flashFront">—</div><div class="meta" id="flashBack" hidden></div></div>
 <div class="flash-actions">
-<button class="primary-btn" id="flashFlip" type="button">Flip</button>
-<button class="known-btn" id="flashKnown" type="button">I know this</button>
-<button id="flashNext" type="button">Next</button>
-<button id="flashHome" type="button">Modes</button>
+<button class="primary-btn" id="flashFlip" type="button">Meaning dekhein</button>
+<button id="flashListen" type="button">▶ Sunen</button>
+<button class="known-btn" id="flashKnown" type="button">Yeh mujhe aata hai</button>
+<button id="flashNext" type="button">Agla</button>
+<button id="flashHome" type="button">Mashq ke modes</button>
 </div>
 <p class="practice-note" id="flashKnownNote"></p>
 </section>
 <section class="learning-box" id="matchPanel" hidden>
 <div class="score-pill" id="matchScore">0/6</div>
 <div class="match-grid" id="matchGrid"></div>
-<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>New round</button><button id="matchHome" type="button">Modes</button></div>
+<p id="matchFeedback" class="practice-note" aria-live="polite"></p>
+<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Naya round</button><button id="matchHome" type="button">Mashq ke modes</button></div>
 <p id="matchDone" class="quiz-result" hidden></p>
 </section>
 <section class="learning-box" id="listenPanel" hidden>
 <div class="score-pill" id="listenScore">0</div>
-<button type="button" class="listen-play" id="listenPlay">▶ Play</button>
-<div class="listen-opts" id="listenOpts"></div>
-<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Next</button><button id="listenHome" type="button">Modes</button></div>
+<button type="button" class="listen-play" id="listenPlay">▶ Sunen</button>
+<div class="listen-opts" id="listenOpts"></div><p id="listenFeedback" class="practice-note" aria-live="polite"></p>
+<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Agla</button><button class="primary-btn" id="listenRetry" type="button" hidden>Dobara koshish karein</button><button id="listenHome" type="button">Mashq ke modes</button></div>
+<p id="listenSummary" class="quiz-result" aria-live="polite" hidden></p>
 </section>
 <section class="learning-box" id="sentencePanel" hidden>
 <div class="score-pill" id="sentenceScore">0</div>
 <p class="muted" id="sentenceHint"></p>
 <div id="sentenceBank" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px"></div>
 <div id="sentenceBuilt" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px;padding:12px;border:1.5px dashed #e5e0d5;border-radius:12px"></div>
-<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check</button><button id="sentenceClear" type="button">Clear</button><button id="sentenceNext" type="button" hidden>Next</button><button id="sentenceHome" type="button">Modes</button></div>
-<p id="sentenceFeedback" class="quiz-result"></p>
+<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Jawab check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Agla</button><button class="primary-btn" id="sentenceRetry" type="button" hidden>Dobara koshish karein</button><button id="sentenceHome" type="button">Mashq ke modes</button></div>
+<p id="sentenceFeedback" class="quiz-result" aria-live="polite"></p>
+<p id="sentenceSummary" class="quiz-result" aria-live="polite" hidden></p>
 </section>
 </main>
 <script>
 const DECK=[
-{es:"Hola",en:"Hello"},
+{es:"Hola",en:"Hello",lesson:"01",roman:"Salam",urdu:"سلام"},
 {es:"Gracias",en:"Thank you"},
-{es:"Buenos días",en:"Good morning"},
-{es:"Buenas noches",en:"Good night"},
+{es:"Buenos días",en:"Good morning",lesson:"01",roman:"Subah bakhair",urdu:"صبح بخیر"},
+{es:"Buenas noches",en:"Good night",lesson:"01",roman:"Shab bakhair",urdu:"شب بخیر"},
 {es:"Por favor",en:"Please"},
 {es:"De nada",en:"You're welcome"},
 {es:"el café",en:"the coffee"},
@@ -87,7 +91,11 @@ const DECK=[
 {es:"el alquiler",en:"the rent"},
 {es:"la fianza",en:"the deposit"},
 {es:"el vuelo",en:"the flight"},
-{es:"Me llamo",en:"My name is"},
+{es:"Me llamo",en:"My name is",lesson:"01",roman:"Mera naam hai",urdu:"میرا نام ہے"},
+{es:"Buenas tardes",en:"Good afternoon / early evening",lesson:"01",roman:"Dopahar bakhair",urdu:"دوپہر بخیر"},
+{es:"¿Cómo te llamas?",en:"What is your name? (informal)",lesson:"01",roman:"Tumhara naam kya hai?",urdu:"تمہارا نام کیا ہے؟"},
+{es:"Me llamo Ali.",en:"My name is Ali.",lesson:"01",roman:"Mera naam Ali hai",urdu:"میرا نام علی ہے"},
+{es:"Mucho gusto.",en:"Nice to meet you",lesson:"01",roman:"Aap se mil kar khushi hui",urdu:"آپ سے مل کر خوشی ہوئی"},
 {es:"¿Cómo estás?",en:"How are you?"},
 {es:"Me levanto",en:"I get up"},
 {es:"Me acuesto",en:"I go to bed"},
@@ -128,8 +136,107 @@ const DECK=[
 {es:"la cabeza",en:"the head"},
 {es:"Me duele",en:"It hurts me"},
 {es:"Tengo fiebre",en:"I have a fever"},
-{es:"Necesito un médico",en:"I need a doctor"}
+{es:"Necesito un médico",en:"I need a doctor"},
+{es:"España",en:"Spain",lesson:"02",roman:"Spain",urdu:"اسپین"},
+{es:"jamón",en:"Spanish cured ham",lesson:"02",roman:"Spanish namkeen gosht",urdu:"ہسپانوی نمکین گوشت"},
+{es:"llamar",en:"to call",lesson:"02",roman:"Phone karna",urdu:"فون کرنا"},
+{es:"hola",en:"hello",lesson:"02",roman:"Salam",urdu:"سلام"},
+{es:"gracias",en:"thank you",lesson:"02",roman:"Shukriya",urdu:"شکریہ"},
+{es:"pero",en:"but",lesson:"02",roman:"Lekin",urdu:"لیکن"},
+{es:"perro",en:"dog",lesson:"02",roman:"Kutta",urdu:"کتا"},
+{es:"boca",en:"mouth",lesson:"02",roman:"Munh",urdu:"منہ"},
+{es:"cero",en:"zero",lesson:"03",roman:"Sifr",urdu:"صفر"},
+{es:"uno",en:"one",lesson:"03",roman:"Aik",urdu:"ایک"},
+{es:"siete",en:"seven",lesson:"03",roman:"Saat",urdu:"سات"},
+{es:"quince",en:"fifteen",lesson:"03",roman:"Pandrah",urdu:"پندرہ"},
+{es:"veinte",en:"twenty",lesson:"03",roman:"Bees",urdu:"بیس"},
+{es:"¿Qué hora es?",en:"What time is it?",lesson:"03",roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},
+{es:"Son las dos.",en:"It is two o'clock",lesson:"03",roman:"Do bajay hain",urdu:"دو بجے ہیں"},
+{es:"viernes",en:"Friday",lesson:"03",roman:"Jumma",urdu:"جمعہ"},
+{es:"la familia",en:"the family",lesson:"04",roman:"Khandaan",urdu:"خاندان"},
+{es:"la madre",en:"the mother",lesson:"04",roman:"Walida",urdu:"والدہ"},
+{es:"el padre",en:"the father",lesson:"04",roman:"Walid",urdu:"والد"},
+{es:"el hermano",en:"the brother",lesson:"04",roman:"Bhai",urdu:"بھائی"},
+{es:"la hermana",en:"the sister",lesson:"04",roman:"Behen",urdu:"بہن"},
+{es:"Pakistán",en:"Pakistan",lesson:"04",roman:"Pakistan",urdu:"پاکستان"},
+{es:"¿De dónde eres?",en:"Where are you from?",lesson:"04",roman:"Aap kahan se hain?",urdu:"آپ کہاں سے ہیں؟"},
+{es:"Soy de Pakistán.",en:"I am from Pakistan",lesson:"04",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},
+{es:"la casa",en:"the house / home",lesson:"05",roman:"Ghar",urdu:"گھر"},
+{es:"la cocina",en:"the kitchen",lesson:"05",roman:"Bawarchi khana",urdu:"باورچی خانہ"},
+{es:"el baño",en:"the bathroom",lesson:"05",roman:"Ghusl khana",urdu:"غسل خانہ"},
+{es:"el libro",en:"the book",lesson:"05",roman:"Kitaab",urdu:"کتاب"},
+{es:"la llave",en:"the key",lesson:"05",roman:"Chaabi",urdu:"چابی"},
+{es:"la mesa",en:"the table",lesson:"05",roman:"Mez",urdu:"میز"},
+{es:"¿Dónde está el baño?",en:"Where is the bathroom?",lesson:"05",roman:"Bathroom kahan hai?",urdu:"باتھ روم کہاں ہے؟"},
+{es:"Está aquí.",en:"It is here",lesson:"05",roman:"Yeh yahan hai",urdu:"یہ یہاں ہے"},
+{es:"la habitación",en:"the room / bedroom",lesson:"05",roman:"Kamra",urdu:"کمرہ"},
+{es:"la escuela",en:"the school",lesson:"05",roman:"School",urdu:"اسکول"},
+{es:"la tienda",en:"the shop",lesson:"05",roman:"Dukaan",urdu:"دکان"},
+{es:"la ventana",en:"the window",lesson:"05",roman:"Khirkhi",urdu:"کھڑکی"},
+{es:"la puerta",en:"the door",lesson:"05",roman:"Darwaza",urdu:"دروازہ"},
+{es:"el teléfono",en:"the phone",lesson:"05",roman:"Phone",urdu:"فون"},
+{es:"el ordenador",en:"the computer",lesson:"05",roman:"Computer",urdu:"کمپیوٹر"},
+{es:"Hay dos sillas.",en:"There are two chairs",lesson:"05",roman:"Do kursiyan hain",urdu:"دو کرسیاں ہیں"},
+{es:"al lado de",en:"next to / beside",lesson:"05",roman:"Bilkul paas / saath",urdu:"بالکل پاس / ساتھ"},
+{es:"encima de",en:"on top of",lesson:"05",roman:"Upar",urdu:"اوپر"},
+{es:"debajo de",en:"under / below",lesson:"05",roman:"Neeche",urdu:"نیچے"},
+{es:"el pan",en:"the bread",lesson:"06",roman:"Double roti",urdu:"ڈبل روٹی"},
+{es:"el agua",en:"the water",lesson:"06",roman:"Pani",urdu:"پانی"},
+{es:"el café",en:"the coffee",lesson:"06",roman:"Coffee",urdu:"کافی"},
+{es:"la leche",en:"the milk",lesson:"06",roman:"Doodh",urdu:"دودھ"},
+{es:"la fruta",en:"the fruit",lesson:"06",roman:"Phal",urdu:"پھل"},
+{es:"Quiero un café, por favor.",en:"I want a coffee, please",lesson:"06",roman:"Mujhe aik coffee chahiye, please",urdu:"مجھے ایک کافی چاہیے، براہِ کرم"},
+{es:"La cuenta, por favor.",en:"The bill, please",lesson:"06",roman:"Bill de dein, please",urdu:"بل دے دیں، براہِ کرم"},
+{es:"¿Cuánto cuesta?",en:"How much does it cost?",lesson:"06",roman:"Is ki qeemat kitni hai?",urdu:"اس کی قیمت کتنی ہے؟"},
+{es:"el té",en:"the tea",lesson:"06",roman:"Chai",urdu:"چائے"},
+{es:"el zumo",en:"the juice",lesson:"06",roman:"Juice",urdu:"جوس"},
+{es:"la manzana",en:"the apple",lesson:"06",roman:"Saib",urdu:"سیب"},
+{es:"el arroz",en:"the rice",lesson:"06",roman:"Chawal",urdu:"چاول"},
+{es:"el pollo",en:"the chicken",lesson:"06",roman:"Murghi ka gosht",urdu:"مرغی کا گوشت"},
+{es:"el pescado",en:"the fish",lesson:"06",roman:"Machhli",urdu:"مچھلی"},
+{es:"la carne",en:"the meat",lesson:"06",roman:"Gosht",urdu:"گوشت"},
+{es:"Me gustaría un té.",en:"I would like a tea",lesson:"06",roman:"Mujhe aik chai chahiye",urdu:"مجھے ایک چائے چاہیے"},
+{es:"Un café con leche, por favor.",en:"A coffee with milk, please",lesson:"06",roman:"Doodh wali coffee de dein, please",urdu:"دودھ والی کافی دے دیں، براہِ کرم"},
+{es:"¿Tiene pan?",en:"Do you have bread?",lesson:"06",roman:"Kya aap ke paas bread hai?",urdu:"کیا آپ کے پاس ڈبل روٹی ہے؟"},
+{es:"Esto, por favor.",en:"This one, please",lesson:"06",roman:"Yeh de dein, please",urdu:"یہ دے دیں، براہِ کرم"},
+{es:"¿Cuánto es?",en:"How much is it?",lesson:"06",roman:"Kitne paise hue?",urdu:"کتنے پیسے ہوئے?"},
+{es:"soy de Pakistán",en:"I am from Pakistan",lesson:"07",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},
+{es:"Estoy en casa.",en:"I am at home",lesson:"07",roman:"Main ghar par hoon",urdu:"میں گھر پر ہوں"},
+{es:"Estoy bien.",en:"I am fine",lesson:"07",roman:"Main theek hoon",urdu:"میں ٹھیک ہوں"},
+{es:"Tengo hambre.",en:"I am hungry",lesson:"07",roman:"Mujhe bhook lagi hai",urdu:"مجھے بھوک لگی ہے"},
+{es:"Tengo sed.",en:"I am thirsty",lesson:"07",roman:"Mujhe pyaas lagi hai",urdu:"مجھے پیاس لگی ہے"},
+{es:"Tengo veinte años.",en:"I am twenty years old",lesson:"07",roman:"Meri umar bees saal hai",urdu:"میری عمر بیس سال ہے"},
+{es:"Voy a la escuela.",en:"I am going to school",lesson:"07",roman:"Main school ja raha/rahi hoon",urdu:"میں اسکول جا رہا/رہی ہوں"},
+{es:"Voy a casa.",en:"I am going home",lesson:"07",roman:"Main ghar ja raha/rahi hoon",urdu:"میں گھر جا رہا/رہی ہوں"},
+{es:"Quiero ir al mercado.",en:"I want to go to the market",lesson:"07",roman:"Main bazaar jana chahta/chahti hoon",urdu:"میں بازار جانا چاہتا/چاہتی ہوں"},
+{es:"¿Quieres café?",en:"Do you want coffee?",lesson:"07",roman:"Kya aap coffee chahte hain?",urdu:"کیا آپ کافی چاہتے ہیں؟"},
+{es:"Me levanto a las siete.",en:"I get up at seven",lesson:"07",roman:"Main saat bajay uthta/uthti hoon",urdu:"میں سات بجے اٹھتا/اٹھتی ہوں"},
+{es:"Desayuno y voy a trabajar.",en:"I have breakfast and go to work",lesson:"07",roman:"Main nashta karta/karti hoon aur kaam par jata/jati hoon",urdu:"میں ناشتہ کرتا/کرتی ہوں اور کام پر جاتا/جاتی ہوں"},
+{es:"Como a las dos.",en:"I eat lunch at two",lesson:"07",roman:"Main do bajay khana khata/khati hoon",urdu:"میں دو بجے کھانا کھاتا/کھاتی ہوں"},
+{es:"Por la noche descanso.",en:"I rest at night",lesson:"07",roman:"Main raat ko aaram karta/karti hoon",urdu:"میں رات کو آرام کرتا/کرتی ہوں"},
+{es:"Hola",en:"Hello",lesson:"08",roman:"Salam",urdu:"سلام"},
+{es:"Buenos días",en:"Good morning",lesson:"08",roman:"Subah bakhair",urdu:"صبح بخیر"},
+{es:"¿Cómo te llamas?",en:"What is your name?",lesson:"08",roman:"Aap ka naam kya hai?",urdu:"آپ کا نام کیا ہے؟"},
+{es:"¿Dónde está el baño?",en:"Where is the bathroom?",lesson:"08",roman:"Bathroom kahan hai?",urdu:"باتھ روم کہاں ہے؟"},
+{es:"la madre",en:"the mother",lesson:"08",roman:"Walida",urdu:"والدہ"},
+{es:"la hermana",en:"the sister",lesson:"08",roman:"Behen",urdu:"بہن"},
+{es:"siete",en:"seven",lesson:"08",roman:"Saat",urdu:"سات"},
+{es:"¿Qué hora es?",en:"What time is it?",lesson:"08",roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},
+{es:"Un café con leche, por favor.",en:"A coffee with milk, please",lesson:"08",roman:"Doodh wali coffee de dein, please",urdu:"دودھ والی کافی دے دیں، براہِ کرم"},
+{es:"Soy de Pakistán.",en:"I am from Pakistan",lesson:"08",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},
+{es:"Estoy en casa.",en:"I am at home",lesson:"08",roman:"Main ghar par hoon",urdu:"میں گھر پر ہوں"},
+{es:"Tengo hambre.",en:"I am hungry",lesson:"08",roman:"Mujhe bhook lagi hai",urdu:"مجھے بھوک لگی ہے"}
 ];
+const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
+const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
+const PRACTICE_DECK = activeLesson ? DECK.filter(card => card.lesson === activeLesson) : DECK;
+function practiceMeaning(card){
+ let language="roman";
+ try{language=localStorage.getItem("ss-language")||"roman"}catch(_){}
+ if(language==="urdu")return card.urdu||card.roman||card.en;
+ if(language==="english")return card.en;
+ return card.roman||card.en;
+}
 
 const SENT=[
 {en:"I want a coffee",p:["Quiero","un","café"]},
@@ -140,6 +247,28 @@ const SENT=[
 {en:"I need a doctor",p:["Necesito","un","médico"]},
 {en:"How much is the rent?",p:["¿Cuánto","es","el","alquiler?"]},
 {en:"I am at home",p:["Estoy","en","casa"]},
+{en:"My name is Ali",p:["Me","llamo","Ali."],lesson:"01"},
+{en:"Nice to meet you",p:["Mucho","gusto."],lesson:"01"},
+{en:"What time is it?",p:["¿Qué","hora","es?"],lesson:"03"},
+{en:"It is two o'clock",p:["Son","las","dos."],lesson:"03"},
+{en:"Today is Friday",p:["Hoy","es","viernes."],lesson:"03"},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"04"},
+{en:"I have one sister",p:["Tengo","una","hermana."],lesson:"04"},
+{en:"Where are you from?",p:["¿De","dónde","eres?"],lesson:"04"},
+{en:"Where is the bathroom?",p:["¿Dónde","está","el","baño?"],lesson:"05"},
+{en:"The book is here",p:["El","libro","está","aquí."],lesson:"05"},
+{en:"There are two chairs",p:["Hay","dos","sillas."],lesson:"05"},
+{en:"The key is on the table",p:["La","llave","está","encima","de","la","mesa."],lesson:"05"},
+{en:"The phone is here",p:["El","teléfono","está","aquí."],lesson:"05"},
+{en:"There is a shop nearby",p:["Hay","una","tienda","cerca."],lesson:"05"},
+{en:"The bathroom is next to the kitchen",p:["El","baño","está","al","lado","de","la","cocina."],lesson:"05"},
+{en:"I want a coffee, please",p:["Quiero","un","café,","por","favor."],lesson:"06"},
+{en:"The bill, please",p:["La","cuenta,","por","favor."],lesson:"06"},
+{en:"How much does it cost?",p:["¿Cuánto","cuesta?"],lesson:"06"},
+{en:"I would like a tea",p:["Me","gustaría","un","té."],lesson:"06"},
+{en:"A coffee with milk, please",p:["Un","café","con","leche,","por","favor."],lesson:"06"},
+{en:"Do you have bread?",p:["¿Tiene","pan?"],lesson:"06"},
+{en:"This one, please",p:["Esto,","por","favor."],lesson:"06"},
 {en:"I get up at seven",p:["Me","levanto","a","las","siete"]},
 {en:"I like reading",p:["Me","gusta","leer"]},
 {en:"I never work on Sundays",p:["Nunca","trabajo","los","domingos"]},
@@ -155,43 +284,91 @@ const SENT=[
 {en:"I am wearing a blue T-shirt",p:["Llevo","una","camiseta","azul"]},
 {en:"My head hurts",p:["Me","duele","la","cabeza"]},
 {en:"I have a fever",p:["Tengo","fiebre"]},
-{en:"Open the window please",p:["Abre","la","ventana,","por","favor"]}
+{en:"Open the window please",p:["Abre","la","ventana,","por","favor"]},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"07"},
+{en:"I am at home",p:["Estoy","en","casa."],lesson:"07"},
+{en:"I am hungry",p:["Tengo","hambre."],lesson:"07"},
+{en:"I am going to school",p:["Voy","a","la","escuela."],lesson:"07"},
+{en:"I want to go to the market",p:["Quiero","ir","al","mercado."],lesson:"07"},
+{en:"I get up at seven",p:["Me","levanto","a","las","siete."],lesson:"07"},
+{en:"I have breakfast and go to work",p:["Desayuno","y","voy","a","trabajar."],lesson:"07"},
+{en:"Good morning",p:["Buenos","días."],lesson:"08"},
+{en:"What is your name?",p:["¿Cómo","te","llamas?"],lesson:"08"},
+{en:"Where is the bathroom?",p:["¿Dónde","está","el","baño?"],lesson:"08"},
+{en:"A coffee with milk, please",p:["Un","café","con","leche,","por","favor."],lesson:"08"},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"08"},
+{en:"I am going to school",p:["Voy","a","la","escuela."],lesson:"08"}
 ];
+const PRACTICE_SENT = activeLesson ? SENT.filter(item => item.lesson === activeLesson) : SENT;
+const SENTENCE_MEANINGS={
+"My name is Ali":{roman:"Mera naam Ali hai",urdu:"میرا نام علی ہے"},"Nice to meet you":{roman:"Aap se mil kar khushi hui",urdu:"آپ سے مل کر خوشی ہوئی"},
+"What time is it?":{roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},"It is two o'clock":{roman:"Do bajay hain",urdu:"دو بجے ہیں"},"Today is Friday":{roman:"Aaj Jumma hai",urdu:"آج جمعہ ہے"},
+"I am from Pakistan":{roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},"I have one sister":{roman:"Meri aik behen hai",urdu:"میری ایک بہن ہے"},"Where are you from?":{roman:"Aap kahan se hain?",urdu:"آپ کہاں سے ہیں؟"},
+"Where is the bathroom?":{roman:"Bathroom kahan hai?",urdu:"باتھ روم کہاں ہے؟"},"The book is here":{roman:"Kitaab yahan hai",urdu:"کتاب یہاں ہے"},"There are two chairs":{roman:"Do kursiyan hain",urdu:"دو کرسیاں ہیں"},"The key is on the table":{roman:"Chaabi mez par hai",urdu:"چابی میز پر ہے"},"The phone is here":{roman:"Phone yahan hai",urdu:"فون یہاں ہے"},"There is a shop nearby":{roman:"Qareeb koi dukaan hai?",urdu:"کیا قریب کوئی دکان ہے؟"},"The bathroom is next to the kitchen":{roman:"Bathroom kitchen ke bilkul paas hai",urdu:"باتھ روم کچن کے بالکل پاس ہے"},
+"I want a coffee":{roman:"Mujhe aik coffee chahiye",urdu:"مجھے ایک کافی چاہیے"},"The bill, please":{roman:"Bill de dein, please",urdu:"بل دے دیں، براہِ کرم"},"How much does it cost?":{roman:"Is ki qeemat kitni hai?",urdu:"اس کی قیمت کتنی ہے؟"},"I would like a tea":{roman:"Mujhe aik chai chahiye",urdu:"مجھے ایک چائے چاہیے"},"A coffee with milk, please":{roman:"Doodh wali coffee de dein, please",urdu:"دودھ والی کافی دے دیں، براہِ کرم"},"Do you have bread?":{roman:"Kya aap ke paas bread hai?",urdu:"کیا آپ کے پاس ڈبل روٹی ہے؟"},"This one, please":{roman:"Yeh de dein, please",urdu:"یہ دے دیں، براہِ کرم"},
+"I am at home":{roman:"Main ghar par hoon",urdu:"میں گھر پر ہوں"},"I am hungry":{roman:"Mujhe bhook lagi hai",urdu:"مجھے بھوک لگی ہے"},"I am going to school":{roman:"Main school ja raha/rahi hoon",urdu:"میں اسکول جا رہا/رہی ہوں"},"I want to go to the market":{roman:"Main bazaar jana chahta/chahti hoon",urdu:"میں بازار جانا چاہتا/چاہتی ہوں"},"I get up at seven":{roman:"Main saat bajay uthta/uthti hoon",urdu:"میں سات بجے اٹھتا/اٹھتی ہوں"},"I have breakfast and go to work":{roman:"Main nashta karta/karti hoon aur kaam par jata/jati hoon",urdu:"میں ناشتہ کرتا/کرتی ہوں اور کام پر جاتا/جاتی ہوں"},
+"Good morning":{roman:"Subah bakhair",urdu:"صبح بخیر"},"What is your name?":{roman:"Aap ka naam kya hai?",urdu:"آپ کا نام کیا ہے؟"}};
+function sentenceMeaning(s){const m=SENTENCE_MEANINGS[s.en],lang=practiceLanguage();if(!m)return s.en;return lang==="urdu"?m.urdu:lang==="english"?s.en:m.roman;}
+
+if(activeLesson==="02"&&!PRACTICE_SENT.length){
+ const sentenceButton=document.getElementById("startSentence");
+ if(sentenceButton){sentenceButton.disabled=true;sentenceButton.innerHTML='<b>Sentence building · Jumlay banayein</b><small>Is lesson mein jumlay banana zaroori nahi — pronunciation par focus karein.</small>';}
+}
 
 const FLASH_KEY="ss-practice-flash";
 function loadKnown(){try{return JSON.parse(localStorage.getItem(FLASH_KEY)||"[]")}catch(e){return[]}}
 function saveKnown(list){localStorage.setItem(FLASH_KEY,JSON.stringify(list))}
-function updateHomeNote(){const k=loadKnown();const el=document.getElementById("flashProgressNote");el.textContent=k.length?("Flashcards: "+k.length+" / "+DECK.length+" marked as known on this device."):("Flashcards: 0 / "+DECK.length+" marked as known. Tap “I know this” while practising.")}
+function practiceLanguage(){try{return localStorage.getItem("ss-language")||"roman"}catch(_){return "roman"}}
+function practiceCopy(){const lang=practiceLanguage();const copy={
+roman:{known:(n,t)=>"Flashcards: "+n+" / "+t+" alfaaz aap ko aate hain.",unknown:t=>"Flashcards: 0 / "+t+" alfaaz abhi mark nahi hue. Mashq ke dauran “Yeh mujhe aata hai” dabayein.",knownNow:"Yeh card aap ko aata hai — isi device par save hai.",notKnown:"Is card ko abhi known mark nahi kiya.",listenRight:"Bilkul sahi!",listenWrong:"Yeh jawab sahi nahi. Sahi meaning upar nishan laga diya hai.",listenDone:(n,t,m)=>"Round mukammal: "+n+" / "+t+" sahi. "+(m.length?"Dobara dekhne wale alfaaz: "+m.join(", "):"Koi lafz miss nahi hua — shabash!"),sentenceRight:"Bilkul sahi jumla!",sentenceWrong:"Abhi jumla sahi nahi. Sahi tarteeb:",sentenceDone:(n,t,m)=>"Mashq mukammal: "+n+" / "+t+" sahi. "+(m.length?"Dobara practice karein: "+m.join("; "):"Tamam jumlay sahi — shabash!"),empty:"Pehle kam az kam aik word select karein."},
+urdu:{known:(n,t)=>"فلیش کارڈز: "+n+" / "+t+" الفاظ آپ کو آتے ہیں۔",unknown:t=>"ابھی 0 / "+t+" الفاظ معلوم نشان زد ہیں۔ مشق کے دوران “یہ مجھے آتا ہے” دبائیں۔",knownNow:"یہ کارڈ آپ کو آتا ہے، اسی ڈیوائس پر محفوظ ہے۔",notKnown:"یہ کارڈ ابھی معلوم نشان زد نہیں۔",listenRight:"بالکل درست!",listenWrong:"یہ جواب درست نہیں۔ صحیح معنی پر نشان لگا دیا ہے۔",listenDone:(n,t,m)=>"مشق مکمل: "+n+" / "+t+" درست۔ "+(m.length?"دوبارہ دیکھیں: "+m.join("، "):"کوئی لفظ غلط نہیں ہوا، شاباش!"),sentenceRight:"بالکل درست جملہ!",sentenceWrong:"جملہ درست نہیں۔ صحیح ترتیب:",sentenceDone:(n,t,m)=>"مشق مکمل: "+n+" / "+t+" درست۔ "+(m.length?"دوبارہ مشق کریں: "+m.join("؛ "):"تمام جملے درست، شاباش!"),empty:"پہلے کم از کم ایک لفظ منتخب کریں۔"},
+english:{known:(n,t)=>"Flashcards: "+n+" / "+t+" marked as known on this device.",unknown:t=>"0 / "+t+" words marked known. Tap “I know this” while practising.",knownNow:"This card is marked known on this device.",notKnown:"This card is not marked known yet.",listenRight:"Correct!",listenWrong:"That answer is not correct. The right meaning is marked above.",listenDone:(n,t,m)=>"Round complete: "+n+" / "+t+" correct. "+(m.length?"Words to review: "+m.join(", "):"No missed words — great work!"),sentenceRight:"Correct sentence!",sentenceWrong:"Not quite. Correct order:",sentenceDone:(n,t,m)=>"Practice complete: "+n+" / "+t+" correct. "+(m.length?"Review: "+m.join("; "):"All sentences correct — great work!"),empty:"Select at least one word first."}
+};return copy[lang]||copy.roman;}
+function updateHomeNote(){const k=loadKnown();const n=PRACTICE_DECK.filter(c=>k.includes(c.es)).length;const el=document.getElementById("flashProgressNote");el.textContent=n?practiceCopy().known(n,PRACTICE_DECK.length):practiceCopy().unknown(PRACTICE_DECK.length)}
 
 const home=document.getElementById("homePanel"),flashPanel=document.getElementById("flashPanel"),matchPanel=document.getElementById("matchPanel"),listenPanel=document.getElementById("listenPanel"),sentencePanel=document.getElementById("sentencePanel");
 function show(p){[home,flashPanel,matchPanel,listenPanel,sentencePanel].forEach(x=>x.hidden=x!==p);if(p===home)updateHomeNote()}
 function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 
 let order=[],idx=0,flipped=false;
-function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=c.en;back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?"This card is marked known on this device.":""}
-document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=DECK.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:DECK);idx=0;flipped=false;show(flashPanel);renderFlash()};
+function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=practiceMeaning(c);back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?practiceCopy().knownNow:practiceCopy().notKnown}
+document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=PRACTICE_DECK.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:PRACTICE_DECK);idx=0;flipped=false;show(flashPanel);renderFlash()};
 document.getElementById("flashFlip").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashCard").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashKnown").onclick=()=>{const c=order[idx];let known=loadKnown();if(!known.includes(c.es)){known.push(c.es);saveKnown(known)}renderFlash()};
 document.getElementById("flashNext").onclick=()=>{idx=(idx+1)%order.length;flipped=false;renderFlash()};
 document.getElementById("flashHome").onclick=()=>show(home);
+document.getElementById("flashListen").onclick=()=>{const c=order[idx];if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}};
 
 let selected=null,matched=0;
-function startMatch(){const pick=shuffle(DECK).slice(0,6);matched=0;selected=null;document.getElementById("matchDone").hidden=true;document.getElementById("matchNew").hidden=true;document.getElementById("matchScore").textContent="0/6";const cells=[...shuffle(pick.map((p,i)=>({side:"es",text:p.es,id:i}))),...shuffle(pick.map((p,i)=>({side:"en",text:p.en,id:i})))];const grid=document.getElementById("matchGrid");grid.innerHTML="";cells.forEach(cell=>{const b=document.createElement("button");b.type="button";b.textContent=cell.text;b.dataset.side=cell.side;b.dataset.id=cell.id;b.onclick=()=>onMatch(b);grid.append(b)});show(matchPanel)}
-function onMatch(btn){if(btn.disabled||btn.classList.contains("correct"))return;if(!selected){selected=btn;btn.classList.add("selected");return}if(selected===btn){selected.classList.remove("selected");selected=null;return}if(selected.dataset.side===btn.dataset.side){selected.classList.remove("selected");selected=btn;btn.classList.add("selected");return}const a=selected,b=btn;a.classList.remove("selected");if(a.dataset.id===b.dataset.id){a.classList.add("correct");b.classList.add("correct");a.disabled=true;b.disabled=true;matched++;document.getElementById("matchScore").textContent=matched+"/6";selected=null;if(matched===6){document.getElementById("matchDone").hidden=false;document.getElementById("matchDone").textContent="¡Muy bien!";document.getElementById("matchNew").hidden=false}}else{a.classList.add("wrong");b.classList.add("wrong");setTimeout(()=>{a.classList.remove("wrong");b.classList.remove("wrong");selected=null},400);selected=null}}
+function matchCopy(){
+ let language="roman";try{language=localStorage.getItem("ss-language")||"roman"}catch(_){}
+ return language==="urdu"?{right:"درست جوڑا!",wrong:"یہ جوڑا درست نہیں۔ دوبارہ کوشش کریں۔",done:"شاباش! آپ نے 6 میں سے 6 جوڑے درست ملائے۔"}:language==="english"?{right:"Correct pair!",wrong:"That pair does not match. Try again.",done:"Well done! You matched all 6 pairs."}:{right:"Sahi jora!",wrong:"Yeh jora sahi nahi. Dobara koshish karein.",done:"Shabash! Aap ne 6 mein se 6 pairs sahi milaye."};
+}
+function startMatch(){const pick=shuffle(PRACTICE_DECK).slice(0,6);matched=0;selected=null;document.getElementById("matchDone").hidden=true;document.getElementById("matchNew").hidden=true;document.getElementById("matchScore").textContent="0/6";document.getElementById("matchFeedback").textContent="";const cells=[...shuffle(pick.map((p,i)=>({side:"es",text:p.es,id:i}))),...shuffle(pick.map((p,i)=>({side:"en",text:practiceMeaning(p),id:i})))];const grid=document.getElementById("matchGrid");grid.innerHTML="";cells.forEach(cell=>{const b=document.createElement("button");b.type="button";b.textContent=cell.text;b.dataset.original=cell.text;b.dataset.side=cell.side;b.dataset.id=cell.id;b.onclick=()=>onMatch(b);grid.append(b)});show(matchPanel)}
+function onMatch(btn){if(btn.disabled||btn.classList.contains("correct"))return;if(!selected){selected=btn;btn.classList.add("selected");return}if(selected===btn){selected.classList.remove("selected");selected=null;return}if(selected.dataset.side===btn.dataset.side){selected.classList.remove("selected");selected=btn;btn.classList.add("selected");return}const a=selected,b=btn;a.classList.remove("selected");const feedback=document.getElementById("matchFeedback"),copy=matchCopy();if(a.dataset.id===b.dataset.id){a.classList.add("correct");b.classList.add("correct");a.textContent="✓ "+a.dataset.original;b.textContent="✓ "+b.dataset.original;a.disabled=true;b.disabled=true;matched++;document.getElementById("matchScore").textContent=matched+"/6";if(feedback)feedback.textContent=copy.right+" "+matched+"/6";selected=null;if(matched===6){document.getElementById("matchDone").hidden=false;document.getElementById("matchDone").textContent=copy.done;document.getElementById("matchNew").hidden=false}}else{a.classList.add("wrong");b.classList.add("wrong");a.textContent="✗ "+a.dataset.original;b.textContent="✗ "+b.dataset.original;if(feedback)feedback.textContent=copy.wrong;setTimeout(()=>{a.classList.remove("wrong");b.classList.remove("wrong");a.textContent=a.dataset.original;b.textContent=b.dataset.original;selected=null},650);selected=null}}
 document.getElementById("startMatch").onclick=startMatch;document.getElementById("matchNew").onclick=startMatch;document.getElementById("matchHome").onclick=()=>show(home);
 
-let L=[],Li=0,Lc=0,La=false;
-function startListen(){L=shuffle(DECK).slice(0,10);Li=0;Lc=0;document.getElementById("listenNext").hidden=true;show(listenPanel);rL()}
-function rL(){const c=L[Li];La=false;document.getElementById("listenScore").textContent=Lc+"/"+Li+" · Q"+(Li+1);document.getElementById("listenNext").hidden=true;const opts=shuffle([c.en,...shuffle(DECK.filter(x=>x.en!==c.en)).slice(0,3).map(x=>x.en)]);const box=document.getElementById("listenOpts");box.innerHTML="";opts.forEach(en=>{const b=document.createElement("button");b.type="button";b.textContent=en;b.onclick=()=>{if(La)return;La=true;if(en===c.en)Lc++;box.querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.textContent===c.en)x.classList.add("correct")});if(en!==c.en)b.classList.add("wrong");document.getElementById("listenScore").textContent=Lc+"/"+(Li+1);document.getElementById("listenNext").hidden=false};box.append(b)});document.getElementById("listenPlay").onclick=()=>{if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}}}
-document.getElementById("startListen").onclick=startListen;document.getElementById("listenNext").onclick=()=>{if(Li+1>=L.length){show(home);return}Li++;rL()};document.getElementById("listenHome").onclick=()=>show(home);
+let L=[],Li=0,Lc=0,La=false,Lwrong=[];
+function startListen(){L=shuffle(PRACTICE_DECK).slice(0,10);Li=0;Lc=0;Lwrong=[];document.getElementById("listenNext").hidden=true;document.getElementById("listenRetry").hidden=true;document.getElementById("listenSummary").hidden=true;document.getElementById("listenOpts").hidden=false;document.getElementById("listenPlay").disabled=false;show(listenPanel);rL()}
+function rL(){const c=L[Li];La=false;document.getElementById("listenScore").textContent=Lc+"/"+Li+" · Q"+(Li+1);document.getElementById("listenNext").hidden=true;document.getElementById("listenPlay").disabled=false;document.getElementById("listenFeedback").textContent="";const correctMeaning=practiceMeaning(c);const opts=shuffle([correctMeaning,...shuffle(PRACTICE_DECK.filter(x=>practiceMeaning(x)!==correctMeaning)).slice(0,3).map(x=>practiceMeaning(x))]);const box=document.getElementById("listenOpts");box.hidden=false;box.innerHTML="";opts.forEach(en=>{const b=document.createElement("button");b.type="button";b.textContent=en;b.onclick=()=>{if(La)return;La=true;const correct=en===correctMeaning;if(correct)Lc++;else Lwrong.push(c.es);box.querySelectorAll("button").forEach(x=>{x.disabled=true;if(x.textContent===correctMeaning){x.classList.add("correct");x.textContent="✓ "+x.textContent}});if(!correct){b.classList.add("wrong");b.textContent="✗ "+b.textContent}document.getElementById("listenFeedback").textContent=correct?practiceCopy().listenRight:practiceCopy().listenWrong;document.getElementById("listenScore").textContent=Lc+"/"+(Li+1);document.getElementById("listenNext").hidden=false};box.append(b)});document.getElementById("listenPlay").onclick=()=>{if(window.ssSpeakSpanish)window.ssSpeakSpanish(c.es);else if("speechSynthesis"in window){const u=new SpeechSynthesisUtterance(c.es);u.lang="es-ES";speechSynthesis.cancel();speechSynthesis.speak(u)}}}
+document.getElementById("startListen").onclick=startListen;document.getElementById("listenNext").onclick=()=>{if(Li+1>=L.length){const summary=document.getElementById("listenSummary");summary.textContent=practiceCopy().listenDone(Lc,L.length,Lwrong);summary.hidden=false;document.getElementById("listenOpts").hidden=true;document.getElementById("listenPlay").disabled=true;document.getElementById("listenNext").hidden=true;document.getElementById("listenRetry").hidden=false;return}Li++;rL()};document.getElementById("listenRetry").onclick=startListen;document.getElementById("listenHome").onclick=()=>show(home);
 
-let S=[],Si=0,Sc=0,built=[];
-function startSent(){S=shuffle(SENT);Si=0;Sc=0;document.getElementById("sentenceNext").hidden=true;document.getElementById("sentenceFeedback").textContent="";show(sentencePanel);rS()}
-function rS(){const s=S[Si];built=[];document.getElementById("sentenceHint").textContent=s.en;document.getElementById("sentenceScore").textContent=Sc+"/"+Si+" · Q"+(Si+1);document.getElementById("sentenceFeedback").textContent="";document.getElementById("sentenceNext").hidden=true;document.getElementById("sentenceCheck").disabled=false;const bank=document.getElementById("sentenceBank"),be=document.getElementById("sentenceBuilt");bank.innerHTML="";be.innerHTML="";shuffle([...s.p]).forEach(w=>{const b=document.createElement("button");b.type="button";b.textContent=w;b.style.cssText="padding:10px 12px;border-radius:10px;border:1.5px solid #e5e0d5;background:#fff";b.onclick=()=>{if(b.disabled)return;b.disabled=true;b.style.opacity=".4";built.push(w);const t=document.createElement("button");t.type="button";t.textContent=w;t.style.cssText=b.style.cssText+";opacity:1";t.onclick=()=>{const i=[...be.children].indexOf(t);built.splice(i,1);t.remove();b.disabled=false;b.style.opacity="1"};be.append(t)};bank.append(b)})}
+let S=[],Si=0,Sc=0,built=[],Swrong=[];
+function startSent(){S=shuffle(PRACTICE_SENT);Si=0;Sc=0;Swrong=[];document.getElementById("sentenceNext").hidden=true;document.getElementById("sentenceRetry").hidden=true;document.getElementById("sentenceSummary").hidden=true;document.getElementById("sentenceFeedback").textContent="";document.getElementById("sentenceBank").hidden=false;document.getElementById("sentenceBuilt").hidden=false;document.getElementById("sentenceCheck").disabled=false;document.getElementById("sentenceClear").disabled=false;show(sentencePanel);rS()}
+function rS(){const s=S[Si];built=[];document.getElementById("sentenceHint").textContent=sentenceMeaning(s);document.getElementById("sentenceScore").textContent=Sc+"/"+Si+" · Q"+(Si+1);document.getElementById("sentenceFeedback").textContent="";document.getElementById("sentenceNext").hidden=true;document.getElementById("sentenceCheck").disabled=false;const bank=document.getElementById("sentenceBank"),be=document.getElementById("sentenceBuilt");bank.innerHTML="";be.innerHTML="";shuffle([...s.p]).forEach(w=>{const b=document.createElement("button");b.type="button";b.textContent=w;b.style.cssText="padding:10px 12px;border-radius:10px;border:1.5px solid #e5e0d5;background:#fff";b.onclick=()=>{if(b.disabled)return;b.disabled=true;b.style.opacity=".4";built.push(w);const t=document.createElement("button");t.type="button";t.textContent=w;t.style.cssText=b.style.cssText+";opacity:1";t.onclick=()=>{const i=[...be.children].indexOf(t);built.splice(i,1);t.remove();b.disabled=false;b.style.opacity="1"};be.append(t)};bank.append(b)})}
 document.getElementById("startSentence").onclick=startSent;document.getElementById("sentenceClear").onclick=()=>rS();
-document.getElementById("sentenceCheck").onclick=()=>{const s=S[Si];const ok=built.join(" ")===s.p.join(" ");document.getElementById("sentenceFeedback").textContent=(ok?"✓ ":"✗ ")+s.p.join(" ");if(ok)Sc++;document.getElementById("sentenceCheck").disabled=true;document.getElementById("sentenceNext").hidden=false;document.getElementById("sentenceScore").textContent=Sc+"/"+(Si+1)};
-document.getElementById("sentenceNext").onclick=()=>{if(Si+1>=S.length){show(home);return}Si++;rS()};document.getElementById("sentenceHome").onclick=()=>show(home);
+document.getElementById("sentenceCheck").onclick=()=>{if(!built.length){document.getElementById("sentenceFeedback").textContent=practiceCopy().empty;return}const s=S[Si];const ok=built.join(" ")===s.p.join(" ");document.getElementById("sentenceFeedback").textContent=(ok?"✓ "+practiceCopy().sentenceRight:"✗ "+practiceCopy().sentenceWrong)+" "+s.p.join(" ");if(ok)Sc++;else Swrong.push(s.en);document.getElementById("sentenceCheck").disabled=true;document.getElementById("sentenceNext").hidden=false;document.getElementById("sentenceScore").textContent=Sc+"/"+(Si+1)};
+document.getElementById("sentenceNext").onclick=()=>{if(Si+1>=S.length){document.getElementById("sentenceSummary").textContent=practiceCopy().sentenceDone(Sc,S.length,Swrong);document.getElementById("sentenceSummary").hidden=false;document.getElementById("sentenceBank").hidden=true;document.getElementById("sentenceBuilt").hidden=true;document.getElementById("sentenceHint").textContent="";document.getElementById("sentenceCheck").disabled=true;document.getElementById("sentenceClear").disabled=true;document.getElementById("sentenceNext").hidden=true;document.getElementById("sentenceRetry").hidden=false;return}Si++;rS()};document.getElementById("sentenceRetry").onclick=startSent;document.getElementById("sentenceHome").onclick=()=>show(home);
 
 updateHomeNote();
+
+// Open the activity requested by a homepage Practice Studio link.
+const requestedMode = {
+  "#flash": "startFlash",
+  "#matching": "startMatch",
+  "#listening": "startListen",
+  "#sentence": "startSentence"
+}[window.location.hash];
+if (requestedMode) document.getElementById(requestedMode)?.click();
 </script><script src="app-shell.js"></script></body></html>

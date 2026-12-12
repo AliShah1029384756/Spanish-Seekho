@@ -50,7 +50,7 @@ function setStatus(message, kind = "") {
 }
 function escapeHTML(value) {
   return String(value ?? "").replace(/[&<>"']/g, (char) => ({
-    "&":"&","<":"<",">":">",'"':""","'":"&#39;"
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
   }[char]));
 }
 function cacheRead(key) {

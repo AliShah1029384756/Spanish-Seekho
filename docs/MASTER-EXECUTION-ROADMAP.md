@@ -581,3 +581,39 @@ The next priority is to inspect the deployed homepage as a first-time learner an
 
 
 **Follow-up enhancement in the same homepage batch:** A conditional **Continue learning** card now appears only when an existing core-lesson progress key contains a recognised completed lesson. It reads (without writing or migrating) the existing `ss-a1-done` through `ss-c2-done` arrays, selects the highest level with saved progress, and links to the lesson after the highest-numbered completed lesson (or the first incomplete lesson if the core sequence is already complete). First-time visitors with no saved lesson progress do not see the card. End-of-level keys and all learner data remain untouched. All six key names were cross-checked against their level index pages. Homepage language mapping now covers 91 labelled strings including this resume card.
+
+## Independent UX audit repair track — 12 December 2026
+
+The owner-provided 18-section UX/UI and functional audit (SS-01–SS-24) is now an additional evidence source for controlled product repairs. Work is isolated on `fix/word-explorer-syntax-2026-12-12`; `main` remains unchanged pending review. SS-01 source correction is committed and parse-validated. SS-02 homepage Practice Studio direct links, SS-03 completed/next lesson states across all six level indexes, and SS-08 homepage quiz feedback/retry are implemented on the repair branch; static checks and synthetic DOM/localStorage interaction simulations pass. Cache version is v123. SS-17 duplicate speech listeners were removed from A1 Lessons 01–11; source syntax and shared-handler checks pass. SS-06 has targeted pronunciation corrections aligned with the project notation policy; full inventory and fluent-speaker review remain pending. SS-05 has a first A1 Lesson 1 learning-to-practice slice; other lesson mappings remain open. SS-07 has source-level feedback, audio and summary improvements in A1 Practice Studio; runtime verification remains pending. SS-04 has a Roman Urdu-first A1 Lesson 1 pilot; the remaining A1/A2 language coverage remains open. SS-09 latest-lesson Continue tracking is implemented in the shared shell and homepage, with synthetic selection tests passing. SS-10 homepage Progress view is implemented with six level summaries and existing known-word/Quick Check data; syntax and synthetic rendering tests pass. SS-11 labels the A1-only practice destination on A2–C2 navigation; SS-20 aligns the Matching/Jor milayein label across homepage and Practice Studio; SS-12 restores the Word Explorer logo with the existing local asset; SS-13 adds a locally rotating daily word set and tappable speech card; syntax and date-selection tests pass. SS-14 adds desktop/tablet navigation alongside the existing mobile bar; source syntax and relative-route simulations pass. SS-15 applies targeted readability and touch-target improvements; formal contrast and device QA remain open. SS-16 corrects B2's misleading in-development wording while retaining the live-QA disclosure. Browser/mobile/live verification remains pending. None of these changes is considered deployed or live-verified. The complete audit's limitations (local browser simulation, no physical Android, audible TTS, screen reader, live site or real-learner test) must remain visible in all acceptance reporting. See the dated log in `MASTER-IMPLEMENTATION-REPAIR-TRACKER.md` and `PROJECT-HANDOFF.md`.
+SS-22 B2 assessment dropdowns are constrained to mobile width in shared course CSS; visual viewport verification remains pending.
+
+SS-18 lesson orientation bar added through shared shell; syntax and six-level representative mapping checks pass, while scroll/device regression remains pending.
+
+A1 Lesson 02 has a Roman Urdu-first content pilot and lesson-specific practice slice; syntax and synthetic deck/localization checks pass. Real browser/audio/mobile/live checks remain pending.
+
+A1 Matching feedback now has visible symbols and localized live text; synthetic six-pair interaction tests pass; physical touch/live checks remain pending.
+
+A1 Lesson 03 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
+
+A1 Lesson 04 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
+
+A1 Lesson 05 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
+
+A1 Lesson 06 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
+
+A1 Lesson 05 practice coverage expanded to 19 lesson-specific cards and seven sentence-building patterns; syntax and synthetic checks pass; browser/audio/mobile/live checks remain pending.
+
+A1 Lesson 05/06 practice coverage expanded (19/20 cards respectively; seven sentence patterns each); source and synthetic checks recorded, browser/audio/live checks pending.
+
+A1 Lesson 07 Roman Urdu-first pass and lesson-specific practice added (14 cards, seven sentence patterns); static/synthetic checks pending.
+
+A1 Lesson 08 checkpoint made Roman Urdu-first with a 12-card recap deck and six sentence patterns. Syntax, recap-deck localization, ten-question count, 7/10 pass threshold and beginner disclaimer checks pass; browser/audio/mobile/live checks remain pending.
+
+
+A1 Lessons 01–08 source pass consolidated: all eight Roman Urdu pages and matching practice links; inline scripts parse; 97 localized unique cards and 35 sentence patterns. Physical mobile/audio/offline/live checks still pending.
+
+A1 course landing page now uses Roman Urdu-first headings and lesson labels; Lesson 1 remains the primary action. Static checks pending.
+
+A1 course directory follow-up translated lesson card titles and progress/action labels into Roman Urdu; Lesson 1 remains the first action.
+
+Practice Studio Roman Urdu UI, localized feedback/summaries and larger action targets implemented; practice scripts parse and localized feedback hooks are present; physical touch/audio/live checks remain pending.

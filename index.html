@@ -41,9 +41,9 @@
 </div>
 <div class="trust-line"><span aria-hidden="true">✦</span> <span data-i18n="trustLine">Free core learning · Roman Urdu first · Made for Pakistan</span></div>
 </div>
-<div class="hero-art" role="img" aria-label="Spanish learning illustration">
-<div class="sun"></div><div class="speech-card"><small data-i18n="wordOfDay">SPANISH WORD OF THE DAY</small><strong>¡Hola!</strong><span data-i18n="holaMeaning">Hello · Salam</span><b>OH-la</b></div>
-<div class="tile tile-one">¿Cómo estás?</div><div class="tile tile-two">¡Vamos!</div><div class="art-flower" aria-hidden="true">✿</div>
+<div class="hero-art" aria-label="Spanish learning illustration">
+<div class="sun" aria-hidden="true"></div><button class="speech-card" id="dailySpeak" type="button" aria-label="Listen to the Spanish word of the day"><small data-i18n="wordOfDay">SPANISH WORD OF THE DAY</small><strong id="dailyWord" lang="es">¡Hola!</strong><span id="dailyMeaning" data-i18n="holaMeaning">Hello · Salam</span><b id="dailyPronounce">OH-la</b><span class="speech-card-action" aria-hidden="true">▶ Listen</span></button>
+<div class="tile tile-one" aria-hidden="true">¿Cómo estás?</div><div class="tile tile-two" aria-hidden="true">¡Vamos!</div><div class="art-flower" aria-hidden="true">✿</div>
 </div>
 </section>
 <section class="stats" aria-label="Platform highlights">
@@ -62,8 +62,14 @@
 <button type="button" data-answer="Goodbye" data-i18n="answerGoodbye">Goodbye</button>
 <button type="button" data-answer="Please" data-i18n="answerPlease">Please</button>
 </div>
+<button type="button" class="primary-btn quiz-retry" id="retryQuiz" data-i18n="retryQuiz" hidden>Dobara koshish karein</button>
 <p class="feedback" id="feedback" aria-live="polite"></p>
 </div>
+</section>
+<section class="section progress-overview" id="progress">
+<div class="section-heading"><div><span class="eyebrow" data-i18n="progressEyebrow">YOUR LEARNING</span><h2 data-i18n="progressTitle">Aap ki progress</h2><p data-i18n="progressSubtitle">Har level par apni learning aur agla qadam dekhein.</p></div></div>
+<div class="progress-overview-grid" id="progressOverview"></div>
+<div class="progress-extra"><p id="knownWordsSummary"></p><p id="quickCheckSummary"></p></div>
 </section>
 <section class="section path-section" id="all-lessons">
 <div class="section-heading"><div><span class="eyebrow" data-i18n="pathEyebrow">CHOOSE YOUR LEVEL</span><h2 data-i18n="pathTitle">Apna learning path chunein</h2><p data-i18n="pathSub">Bilkul beginner hain? A1 se shuru karein. Har level ka apna course page hai.</p></div></div>
@@ -89,10 +95,10 @@
 <section class="section practice-section" id="practice-tools">
 <div class="section-heading"><div><span class="eyebrow" data-i18n="practiceEyebrow">PRACTISE WHAT YOU LEARN</span><h2 data-i18n="practiceTitle">A1 Practice Studio</h2><p data-i18n="practiceSub">A1 practice page par chaar learning modes available hain. Inhein try karein.</p></div><a class="text-link dark-link" href="a1/practice.html" data-i18n="openPractice">Open practice studio →</a></div>
 <div class="practice-grid">
-<article class="feature-card"><span>✦</span><h3 data-i18n="flashcardsTitle">Flashcards</h3><p data-i18n="flashcardsDesc">Spanish words ko recall karne ki practice.</p></article>
-<article class="feature-card"><span>↔</span><h3 data-i18n="matchingTitle">Matching</h3><p data-i18n="matchingDesc">Spanish words ko unke meanings ke saath match karein.</p></article>
-<article class="feature-card"><span>♫</span><h3 data-i18n="listeningTitle">Listening</h3><p data-i18n="listeningDesc">Sun kar sahi Spanish word ya meaning choose karein.</p></article>
-<article class="feature-card"><span>✎</span><h3 data-i18n="sentenceTitle">Sentence building</h3><p data-i18n="sentenceDesc">Words ko sahi order mein rakh kar sentences banayein.</p></article>
+<a class="feature-card" href="a1/practice.html#flash"><span>✦</span><h3 data-i18n="flashcardsTitle">Flashcards</h3><p data-i18n="flashcardsDesc">Spanish words ko recall karne ki practice.</p></a>
+<a class="feature-card" href="a1/practice.html#matching"><span>↔</span><h3 data-i18n="matchingTitle">Matching</h3><p data-i18n="matchingDesc">Spanish words ko unke meanings ke saath match karein.</p></a>
+<a class="feature-card" href="a1/practice.html#listening"><span>♫</span><h3 data-i18n="listeningTitle">Listening</h3><p data-i18n="listeningDesc">Sun kar sahi Spanish word ya meaning choose karein.</p></a>
+<a class="feature-card" href="a1/practice.html#sentence"><span>✎</span><h3 data-i18n="sentenceTitle">Sentence building</h3><p data-i18n="sentenceDesc">Words ko sahi order mein rakh kar sentences banayein.</p></a>
 </div>
 <p class="section-note" data-i18n="practiceNote">Yeh practice modes A1 Practice Studio mein hain. Har mode ko open karke use karein.</p>
 </section>
