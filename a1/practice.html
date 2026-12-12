@@ -33,7 +33,7 @@
 <button class="mode-card" type="button" id="startListen"><b>Listening</b><small>Hear and choose the meaning</small></button>
 <button class="mode-card" type="button" id="startSentence"><b>Sentence building</b><small>Put the words in order</small></button>
 </div>
-<a class="primary-btn" href="index.html">← A1 course</a>
+<a class="primary-btn" id="practiceHomeLink" href="index.html">← A1 course</a>
 </section>
 <section class="learning-box" id="flashPanel" hidden>
 <div class="score-pill" id="flashScore">1/0</div>
@@ -45,6 +45,7 @@
 <button id="flashHome" type="button">Modes</button>
 </div>
 <p class="practice-note" id="flashKnownNote"></p>
+<a class="practice-return" id="flashReturn" href="lesson-01.html" hidden>Lesson par wapas →</a>
 </section>
 <section class="learning-box" id="matchPanel" hidden>
 <div class="score-pill" id="matchScore">0/6</div>
@@ -69,66 +70,66 @@
 </main>
 <script>
 const DECK=[
-{es:"Hola",en:"Hello"},
-{es:"Gracias",en:"Thank you"},
-{es:"Buenos días",en:"Good morning"},
-{es:"Buenas noches",en:"Good night"},
-{es:"Por favor",en:"Please"},
-{es:"De nada",en:"You're welcome"},
-{es:"el café",en:"the coffee"},
-{es:"el baño",en:"the bathroom"},
-{es:"el agua",en:"the water"},
-{es:"el pan",en:"the bread"},
-{es:"Tengo hambre",en:"I am hungry"},
-{es:"Tengo sed",en:"I am thirsty"},
-{es:"Estoy en casa",en:"I am at home"},
-{es:"el metro",en:"the metro"},
-{es:"la farmacia",en:"the pharmacy"},
-{es:"el alquiler",en:"the rent"},
-{es:"la fianza",en:"the deposit"},
-{es:"el vuelo",en:"the flight"},
-{es:"Me llamo",en:"My name is"},
-{es:"¿Cómo estás?",en:"How are you?"},
-{es:"Me levanto",en:"I get up"},
-{es:"Me acuesto",en:"I go to bed"},
-{es:"por la mañana",en:"in the morning"},
-{es:"por la noche",en:"at night"},
-{es:"siempre",en:"always"},
-{es:"a veces",en:"sometimes"},
-{es:"nunca",en:"never"},
-{es:"Me gusta",en:"I like (singular)"},
-{es:"Me gustan",en:"I like (plural)"},
-{es:"¿Cuánto cuesta?",en:"How much does it cost?"},
-{es:"la estación",en:"the station"},
-{es:"el supermercado",en:"the supermarket"},
-{es:"al lado de",en:"next to"},
-{es:"enfrente de",en:"opposite / in front of"},
-{es:"Hoy",en:"Today"},
-{es:"Mañana",en:"Tomorrow"},
-{es:"Hace sol",en:"It is sunny"},
-{es:"Hace frío",en:"It is cold"},
-{es:"Hace calor",en:"It is hot"},
-{es:"Llueve",en:"It is raining"},
-{es:"el verano",en:"summer"},
-{es:"el invierno",en:"winter"},
-{es:"la primavera",en:"spring"},
-{es:"la cocina",en:"the kitchen"},
-{es:"el salón",en:"the living room"},
-{es:"el dormitorio",en:"the bedroom"},
-{es:"la cama",en:"the bed"},
-{es:"la mesa",en:"the table"},
-{es:"la llave",en:"the key"},
-{es:"la camiseta",en:"the T-shirt"},
-{es:"el pantalón",en:"the trousers"},
-{es:"los zapatos",en:"the shoes"},
-{es:"el abrigo",en:"the coat"},
-{es:"rojo",en:"red"},
-{es:"azul",en:"blue"},
-{es:"Llevo",en:"I am wearing"},
-{es:"la cabeza",en:"the head"},
-{es:"Me duele",en:"It hurts me"},
-{es:"Tengo fiebre",en:"I have a fever"},
-{es:"Necesito un médico",en:"I need a doctor"}
+{es:"Hola",en:"Hello",lesson:1},
+{es:"Gracias",en:"Thank you",lesson:6},
+{es:"Buenos días",en:"Good morning",lesson:1},
+{es:"Buenas noches",en:"Good night",lesson:1},
+{es:"Por favor",en:"Please",lesson:6},
+{es:"De nada",en:"You're welcome",lesson:6},
+{es:"el café",en:"the coffee",lesson:6},
+{es:"el baño",en:"the bathroom",lesson:5},
+{es:"el agua",en:"the water",lesson:6},
+{es:"el pan",en:"the bread",lesson:6},
+{es:"Tengo hambre",en:"I am hungry",lesson:7},
+{es:"Tengo sed",en:"I am thirsty",lesson:7},
+{es:"Estoy en casa",en:"I am at home",lesson:7},
+{es:"el metro",en:"the metro",lesson:16},
+{es:"la farmacia",en:"the pharmacy",lesson:23},
+{es:"el alquiler",en:"the rent",lesson:21},
+{es:"la fianza",en:"the deposit",lesson:21},
+{es:"el vuelo",en:"the flight",lesson:16},
+{es:"Me llamo",en:"My name is",lesson:1},
+{es:"¿Cómo estás?",en:"How are you?",lesson:9},
+{es:"Me levanto",en:"I get up",lesson:7},
+{es:"Me acuesto",en:"I go to bed",lesson:18},
+{es:"por la mañana",en:"in the morning",lesson:18},
+{es:"por la noche",en:"at night",lesson:18},
+{es:"siempre",en:"always",lesson:18},
+{es:"a veces",en:"sometimes",lesson:18},
+{es:"nunca",en:"never",lesson:18},
+{es:"Me gusta",en:"I like (singular)",lesson:18},
+{es:"Me gustan",en:"I like (plural)",lesson:18},
+{es:"¿Cuánto cuesta?",en:"How much does it cost?",lesson:17},
+{es:"la estación",en:"the station",lesson:16},
+{es:"el supermercado",en:"the supermarket",lesson:16},
+{es:"al lado de",en:"next to",lesson:16},
+{es:"enfrente de",en:"opposite / in front of",lesson:16},
+{es:"Hoy",en:"Today",lesson:15},
+{es:"Mañana",en:"Tomorrow",lesson:15},
+{es:"Hace sol",en:"It is sunny",lesson:20},
+{es:"Hace frío",en:"It is cold",lesson:20},
+{es:"Hace calor",en:"It is hot",lesson:20},
+{es:"Llueve",en:"It is raining",lesson:20},
+{es:"el verano",en:"summer",lesson:20},
+{es:"el invierno",en:"winter",lesson:20},
+{es:"la primavera",en:"spring",lesson:20},
+{es:"la cocina",en:"the kitchen",lesson:21},
+{es:"el salón",en:"the living room",lesson:21},
+{es:"el dormitorio",en:"the bedroom",lesson:21},
+{es:"la cama",en:"the bed",lesson:21},
+{es:"la mesa",en:"the table",lesson:5},
+{es:"la llave",en:"the key",lesson:21},
+{es:"la camiseta",en:"the T-shirt",lesson:22},
+{es:"el pantalón",en:"the trousers",lesson:22},
+{es:"los zapatos",en:"the shoes",lesson:22},
+{es:"el abrigo",en:"the coat",lesson:22},
+{es:"rojo",en:"red",lesson:22},
+{es:"azul",en:"blue",lesson:22},
+{es:"Llevo",en:"I am wearing",lesson:22},
+{es:"la cabeza",en:"the head",lesson:23},
+{es:"Me duele",en:"It hurts me",lesson:23},
+{es:"Tengo fiebre",en:"I have a fever",lesson:23},
+{es:"Necesito un médico",en:"I need a doctor",lesson:23}
 ];
 
 const SENT=[
@@ -158,18 +159,29 @@ const SENT=[
 {en:"Open the window please",p:["Abre","la","ventana,","por","favor"]}
 ];
 
+const flashRoute = /^flash-lesson-(\d{2})$/.exec(location.hash.slice(1).toLowerCase());
+const selectedLesson = flashRoute ? Number(flashRoute[1]) : null;
+const flashDeck = selectedLesson ? DECK.filter(card => card.lesson === selectedLesson) : DECK;
+
 const FLASH_KEY="ss-practice-flash";
 function loadKnown(){try{return JSON.parse(localStorage.getItem(FLASH_KEY)||"[]")}catch(e){return[]}}
 function saveKnown(list){localStorage.setItem(FLASH_KEY,JSON.stringify(list))}
-function updateHomeNote(){const k=loadKnown();const el=document.getElementById("flashProgressNote");el.textContent=k.length?("Flashcards: "+k.length+" / "+DECK.length+" marked as known on this device."):("Flashcards: 0 / "+DECK.length+" marked as known. Tap “I know this” while practising.")}
+function updateHomeNote(){const known=loadKnown().filter(word=>flashDeck.some(card=>card.es===word));const el=document.getElementById("flashProgressNote");const label=selectedLesson?("Lesson "+selectedLesson+" flashcards: "):"Flashcards: ";el.textContent=known.length?(label+known.length+" / "+flashDeck.length+" marked as known on this device."): (label+"0 / "+flashDeck.length+" marked as known. Tap “I know this” while practising.")}
 
 const home=document.getElementById("homePanel"),flashPanel=document.getElementById("flashPanel"),matchPanel=document.getElementById("matchPanel"),listenPanel=document.getElementById("listenPanel"),sentencePanel=document.getElementById("sentencePanel");
 function show(p){[home,flashPanel,matchPanel,listenPanel,sentencePanel].forEach(x=>x.hidden=x!==p);if(p===home)updateHomeNote()}
+if(selectedLesson){
+ const heading=home.querySelector("h2");if(heading)heading.textContent="Lesson "+selectedLesson+" ki mashq";
+ document.querySelectorAll("#homePanel .mode-card").forEach(button=>{if(button.id!=="startFlash")button.hidden=true});
+ const flashButton=document.getElementById("startFlash");if(flashButton){const title=flashButton.querySelector("b"),sub=flashButton.querySelector("small");if(title)title.textContent="Lesson "+selectedLesson+" flashcards";if(sub)sub.textContent="Is lesson ke words aur phrases revise karein"}
+ const back=document.getElementById("practiceHomeLink");if(back){back.href="lesson-"+String(selectedLesson).padStart(2,"0")+".html";back.textContent="Lesson "+selectedLesson+" par wapas"}
+ const returnLink=document.getElementById("flashReturn");if(returnLink){returnLink.hidden=false;returnLink.href="lesson-"+String(selectedLesson).padStart(2,"0")+".html";returnLink.textContent="Lesson "+selectedLesson+" par wapas →"}
+}
 function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 
 let order=[],idx=0,flipped=false;
 function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=c.en;back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?"This card is marked known on this device.":""}
-document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=DECK.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:DECK);idx=0;flipped=false;show(flashPanel);renderFlash()};
+document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=flashDeck.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:flashDeck);idx=0;flipped=false;show(flashPanel);renderFlash()};
 document.getElementById("flashFlip").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashCard").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashKnown").onclick=()=>{const c=order[idx];let known=loadKnown();if(!known.includes(c.es)){known.push(c.es);saveKnown(known)}renderFlash()};
@@ -196,7 +208,8 @@ document.getElementById("sentenceNext").onclick=()=>{if(Si+1>=S.length){show(hom
 updateHomeNote();
 
 // Open a requested activity when a learner arrives from a homepage shortcut.
-const requestedMode = location.hash.slice(1).toLowerCase();
+const requestedHash = location.hash.slice(1).toLowerCase();
+const requestedMode = /^flash-lesson-\d{2}$/.test(requestedHash) ? "flash" : requestedHash;
 const modeLaunchers = {
   flash: () => document.getElementById("startFlash").click(),
   matching: startMatch,
