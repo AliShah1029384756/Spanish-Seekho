@@ -66,6 +66,7 @@
       if (copy[key]) el.textContent = copy[key];
     });
     if (typeof window.ssRefreshLessonSteps === "function") window.ssRefreshLessonSteps(language);
+    if (typeof window.ssRefreshLessonQuiz === "function") window.ssRefreshLessonQuiz(language);
   }
 
   function openPicker() {
