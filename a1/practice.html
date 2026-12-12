@@ -152,7 +152,15 @@ const DECK=[
 {es:"veinte",en:"twenty",lesson:"03",roman:"Bees",urdu:"بیس"},
 {es:"¿Qué hora es?",en:"What time is it?",lesson:"03",roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},
 {es:"Son las dos.",en:"It is two o'clock",lesson:"03",roman:"Do bajay hain",urdu:"دو بجے ہیں"},
-{es:"viernes",en:"Friday",lesson:"03",roman:"Jumma",urdu:"جمعہ"}
+{es:"viernes",en:"Friday",lesson:"03",roman:"Jumma",urdu:"جمعہ"},
+{es:"la familia",en:"the family",lesson:"04",roman:"Khandaan",urdu:"خاندان"},
+{es:"la madre",en:"the mother",lesson:"04",roman:"Walida",urdu:"والدہ"},
+{es:"el padre",en:"the father",lesson:"04",roman:"Walid",urdu:"والد"},
+{es:"el hermano",en:"the brother",lesson:"04",roman:"Bhai",urdu:"بھائی"},
+{es:"la hermana",en:"the sister",lesson:"04",roman:"Behen",urdu:"بہن"},
+{es:"Pakistán",en:"Pakistan",lesson:"04",roman:"Pakistan",urdu:"پاکستان"},
+{es:"¿De dónde eres?",en:"Where are you from?",lesson:"04",roman:"Aap kahan se hain?",urdu:"آپ کہاں سے ہیں؟"},
+{es:"Soy de Pakistán.",en:"I am from Pakistan",lesson:"04",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"}
 ];
 const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
 const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
@@ -179,6 +187,9 @@ const SENT=[
 {en:"What time is it?",p:["¿Qué","hora","es?"],lesson:"03"},
 {en:"It is two o'clock",p:["Son","las","dos."],lesson:"03"},
 {en:"Today is Friday",p:["Hoy","es","viernes."],lesson:"03"},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"04"},
+{en:"I have one sister",p:["Tengo","una","hermana."],lesson:"04"},
+{en:"Where are you from?",p:["¿De","dónde","eres?"],lesson:"04"},
 {en:"I get up at seven",p:["Me","levanto","a","las","siete"]},
 {en:"I like reading",p:["Me","gusta","leer"]},
 {en:"I never work on Sundays",p:["Nunca","trabajo","los","domingos"]},
