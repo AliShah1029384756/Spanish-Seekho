@@ -1534,3 +1534,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** Lesson 05 route, shared practice modes and global mixed-deck behavior remain unchanged.
 - **Source verification:** pending syntax and synthetic deck/sentence tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+
+
+### SS-05 — A1 Lesson 05/06 practice coverage and verification
+
+- **Lesson 05:** Already Roman Urdu-first with direct practice link. Lesson-specific deck expanded from 8 to 19 unique cards covering rooms, objects and location phrases; Sentence Building expanded from 3 to 7 patterns. Existing six-question quiz, 4/6 threshold and progress key unchanged.
+- **Lesson 06:** Already Roman Urdu-first. Lesson-specific deck expanded from 8 to 20 unique cards covering food, drinks, polite ordering and shopping phrases; Sentence Building expanded from 3 to 7 patterns. Roman Urdu and Urdu meanings are supplied for each card.
+- **Source verification:** practice scripts parse; Lesson 05/06 deck uniqueness and translation coverage verified synthetically. Lesson 05 quiz count/pass threshold verified. Cache advanced one version. Real browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
