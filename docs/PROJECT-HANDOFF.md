@@ -948,3 +948,6 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **A1 Lesson 07:** Roman Urdu headings/quiz/navigation and lesson-specific practice link added. Fourteen cards and seven Sentence Building patterns cover ser, estar, tener, ir, querer and daily routines. Existing quiz/progress behavior unchanged. Syntax and synthetic tests pending.
 
 **A1 Lesson 08 checkpoint:** Roman Urdu-first review/checkpoint interface and direct recap-practice link added. Twelve localized recap cards and six sentence patterns cover the starter pathway. Ten-question quiz, 7/10 pass threshold and beginner milestone disclaimer are unchanged. Syntax/synthetic checks pending.
+
+
+**A1 consolidated QA:** Lessons 01–08 all declare Roman Urdu as the document language, have matching direct practice links, and pass inline-script syntax checks. The shared practice page parses; 97 unique lesson-scoped cards all have Roman Urdu/Urdu meanings, plus 35 sentence patterns (Lesson 02 intentionally has none). Physical mobile, audio, offline and live-site tests remain outstanding.
