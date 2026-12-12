@@ -951,3 +951,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 
 
 **A1 consolidated QA:** Lessons 01–08 all declare Roman Urdu as the document language, have matching direct practice links, and pass inline-script syntax checks. The shared practice page parses; 97 unique lesson-scoped cards all have Roman Urdu/Urdu meanings, plus 35 sentence patterns (Lesson 02 intentionally has none). Physical mobile, audio, offline and live-site tests remain outstanding.
+
+**SS-04 A1 landing page:** Main heading, progress labels, lesson directory and section headings now use simple Roman Urdu. Lesson 1 remains the primary action and all links/progress keys are preserved. Static checks pending.
