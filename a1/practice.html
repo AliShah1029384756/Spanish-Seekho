@@ -213,7 +213,19 @@ const DECK=[
 {es:"Me levanto a las siete.",en:"I get up at seven",lesson:"07",roman:"Main saat bajay uthta/uthti hoon",urdu:"میں سات بجے اٹھتا/اٹھتی ہوں"},
 {es:"Desayuno y voy a trabajar.",en:"I have breakfast and go to work",lesson:"07",roman:"Main nashta karta/karti hoon aur kaam par jata/jati hoon",urdu:"میں ناشتہ کرتا/کرتی ہوں اور کام پر جاتا/جاتی ہوں"},
 {es:"Como a las dos.",en:"I eat lunch at two",lesson:"07",roman:"Main do bajay khana khata/khati hoon",urdu:"میں دو بجے کھانا کھاتا/کھاتی ہوں"},
-{es:"Por la noche descanso.",en:"I rest at night",lesson:"07",roman:"Main raat ko aaram karta/karti hoon",urdu:"میں رات کو آرام کرتا/کرتی ہوں"}
+{es:"Por la noche descanso.",en:"I rest at night",lesson:"07",roman:"Main raat ko aaram karta/karti hoon",urdu:"میں رات کو آرام کرتا/کرتی ہوں"},
+{es:"Hola",en:"Hello",lesson:"08",roman:"Salam",urdu:"سلام"},
+{es:"Buenos días",en:"Good morning",lesson:"08",roman:"Subah bakhair",urdu:"صبح بخیر"},
+{es:"¿Cómo te llamas?",en:"What is your name?",lesson:"08",roman:"Aap ka naam kya hai?",urdu:"آپ کا نام کیا ہے؟"},
+{es:"¿Dónde está el baño?",en:"Where is the bathroom?",lesson:"08",roman:"Bathroom kahan hai?",urdu:"باتھ روم کہاں ہے؟"},
+{es:"la madre",en:"the mother",lesson:"08",roman:"Walida",urdu:"والدہ"},
+{es:"la hermana",en:"the sister",lesson:"08",roman:"Behen",urdu:"بہن"},
+{es:"siete",en:"seven",lesson:"08",roman:"Saat",urdu:"سات"},
+{es:"¿Qué hora es?",en:"What time is it?",lesson:"08",roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},
+{es:"Un café con leche, por favor.",en:"A coffee with milk, please",lesson:"08",roman:"Doodh wali coffee de dein, please",urdu:"دودھ والی کافی دے دیں، براہِ کرم"},
+{es:"Soy de Pakistán.",en:"I am from Pakistan",lesson:"08",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},
+{es:"Estoy en casa.",en:"I am at home",lesson:"08",roman:"Main ghar par hoon",urdu:"میں گھر پر ہوں"},
+{es:"Tengo hambre.",en:"I am hungry",lesson:"08",roman:"Mujhe bhook lagi hai",urdu:"مجھے بھوک لگی ہے"}
 ];
 const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
 const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
@@ -279,7 +291,13 @@ const SENT=[
 {en:"I am going to school",p:["Voy","a","la","escuela."],lesson:"07"},
 {en:"I want to go to the market",p:["Quiero","ir","al","mercado."],lesson:"07"},
 {en:"I get up at seven",p:["Me","levanto","a","las","siete."],lesson:"07"},
-{en:"I have breakfast and go to work",p:["Desayuno","y","voy","a","trabajar."],lesson:"07"}
+{en:"I have breakfast and go to work",p:["Desayuno","y","voy","a","trabajar."],lesson:"07"},
+{en:"Good morning",p:["Buenos","días."],lesson:"08"},
+{en:"What is your name?",p:["¿Cómo","te","llamas?"],lesson:"08"},
+{en:"Where is the bathroom?",p:["¿Dónde","está","el","baño?"],lesson:"08"},
+{en:"A coffee with milk, please",p:["Un","café","con","leche,","por","favor."],lesson:"08"},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"08"},
+{en:"I am going to school",p:["Voy","a","la","escuela."],lesson:"08"}
 ];
 const PRACTICE_SENT = activeLesson ? SENT.filter(item => item.lesson === activeLesson) : SENT;
 if(activeLesson==="02"&&!PRACTICE_SENT.length){
