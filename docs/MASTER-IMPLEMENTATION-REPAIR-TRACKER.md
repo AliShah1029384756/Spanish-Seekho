@@ -1542,3 +1542,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Lesson 06:** Already Roman Urdu-first. Lesson-specific deck expanded from 8 to 20 unique cards covering food, drinks, polite ordering and shopping phrases; Sentence Building expanded from 3 to 7 patterns. Roman Urdu and Urdu meanings are supplied for each card.
 - **Source verification:** practice scripts parse; Lesson 05/06 deck uniqueness and translation coverage verified synthetically. Lesson 05 quiz count/pass threshold verified. Cache advanced one version. Real browser/audio/mobile/live checks remain pending.
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+
+
+### SS-04 / SS-05 — A1 Lesson 07 Roman Urdu and practice repair
+
+- **SS-04 repair:** Lesson 07 now declares `ur-Latn`; main/section headings, quiz questions/instructions, quiz result messages and navigation use Roman Urdu. Existing explanatory grammar notes and English glosses remain where useful.
+- **SS-05 repair:** Added a direct link to `practice.html#lesson-07`. Fourteen lesson-specific cards cover ser, estar, tener, ir, querer and daily routine phrases; each has Roman Urdu and Urdu meanings with English fallback. Seven sentence-building patterns added.
+- **Preservation:** Lesson 07 URL, six-question quiz, 4/6 pass threshold and `ss-a1-done` completion key remain unchanged.
+- **Source verification:** pending syntax and synthetic deck/sentence tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
