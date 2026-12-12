@@ -1351,3 +1351,10 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Cache:** service-worker cache advanced from v117 to v118; all 11 lesson routes were already precached.
 - **Source verification:** all 11 lesson inline scripts parse; each still loads `app-shell.js` and retains its `data-say` controls; none retains a local `[data-say]` click handler. Actual audible output on Android remains unverified.
 - **Status:** source implementation committed on the repair branch; not deployed or live-verified.
+### SS-06 — P1 — Targeted Castilian pronunciation-guide corrections (partial)
+
+- **Project policy checked:** `docs/PRONUNCIATION-NOTATION-POLICY.md` explicitly specifies Roman Urdu `th` for Castilian /θ/ (English *think*), permits Urdu `تھ` only as a labelled approximation, and prohibits unqualified `ث` because Urdu readers commonly read it as /s/.
+- **Repairs:** homepage `Hola` Urdu aid corrected from `ہولا` to `اولا`; homepage `Gracias` Urdu aid corrected from `گراسیاس` to `گرا تھیاس` and the Roman Urdu/Urdu/English footer notes now explain the Castilian /θ/ approximation. `propietario` stress corrected to `pro-pye-TA-ryo` in Spain Housing. Unqualified `ث` pronunciation spellings were replaced with `تھ` in A1 Lesson 06 and 20 and A2 Lessons 04, 08 and 09.
+- **Source verification:** homepage JS and all six changed HTML pages parse; no unqualified `ث` remains in the inspected changed pages; cache v120 is present.
+- **Remaining work:** this is not a complete phonetic sign-off. A full A1/A2 pronunciation inventory and fluent-speaker review of all cues remain open. Roman Urdu/Urdu cues remain approximate, and audible TTS was not tested.
+- **Status:** targeted source corrections committed on the repair branch; broader SS-06 review and live/device verification pending.
