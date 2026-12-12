@@ -1499,3 +1499,18 @@ Repository main now contains service-worker cache **v126**. This supersedes v125
 ### Deployment checkpoint — after SS-20 matching terminology
 
 Repository main now contains service-worker cache **v127**. This supersedes v126. Public propagation and rendered language-switching remain unverified.
+
+### SS-04 — A1 Roman Urdu-first localization, first lesson batch (12 December 2026)
+
+- **Status:** First A1 entry/lesson/practice batch implemented; JavaScript syntax and three-language quiz simulations passed; the full A1/A2 localization remains open.
+- **A1 course entry:** Changed the course heading, pathway/progress labels, lesson-list heading and first lesson title to Roman Urdu-first wording. Lesson 01 is still the primary CTA; mixed practice remains below the core lesson list.
+- **A1 Lesson 01:** Changed the main heading, lesson section headings, instructions, phrase meanings and dialogue support to include clear Roman Urdu. Spanish phrases and audio text remain unchanged.
+- **Quiz localization:** Lesson 01 questions, answer options, explanations, status, check button, score feedback and completion message now support Roman Urdu, Urdu and English. The quiz preserves selected answers by original option identity when the language changes, and preserves the existing pass threshold and ss-a1-done save key. Shared app-shell.js calls the lesson quiz refresh hook after a language change.
+- **A1 Practice page:** Changed the mode-selection headings, flashcard/matching/listening/sentence labels and key controls/feedback to Roman Urdu-first wording. Existing ss-practice-flash storage remains unchanged.
+- **Commits:** shared shell quiz refresh 4e73b649bf9eaddd362f60f69a231502ad545787; Lesson 01 quiz language support dc4f520046c1ca387dea2fa12f65833050aaebd0; Lesson 01 static headings/instructions f343d599368879bef2c51f5bfcc81f03fc229e30; Roman Urdu phrase/dialogue support 799e509bd83bbface9b5aca9154b3d36599bb3ba; A1 course entry aa2552f4efd9a492f1380ed7820442c53f8a5966; practice labels fccd67795222bda556efdae2369d3b6e8a62c979; practice controls/feedback c503e8f4a3213d3a51c5230b74330de416e974e8 and 8fb66dd3dd3722deb2eb6c5457d4b55fb47ce713; service worker 870ccd312dd3f853c6afdb3d8ee8fcb2f4496cbc.
+- **Verification:** app.js and app-shell.js parsed; Lesson 01, practice and A1 index inline scripts parsed; CSS braces balanced. Mocked quiz run passed all six answers in Roman Urdu, saved completion through the existing ss-a1-done path, then switched to Urdu and confirmed the score/completion text changed without losing answers. Source check confirms Roman Urdu, Urdu and English question strings exist. Service-worker cache advanced from v127 to **v128**.
+- **Still open:** This is not a full SS-04 fix. Remaining A1 lesson headings, explanations, quizzes and practice meanings still need page-by-page localization and review; then repeat for A2. Some static practice meanings remain English, and the rest of the course index remains English. Test the language switch on a real browser and have the Roman Urdu/Urdu copy reviewed for naturalness.
+
+### Deployment checkpoint — after SS-04 first A1 localization batch
+
+Repository main now contains service-worker cache **v128**. This supersedes v127. Public propagation, installed-client cache activation and rendered language switching remain unverified.
