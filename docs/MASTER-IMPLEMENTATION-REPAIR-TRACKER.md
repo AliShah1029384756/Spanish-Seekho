@@ -1575,3 +1575,15 @@ Repository main now contains service-worker cache **v132**. This supersedes v131
 ### Deployment checkpoint — after SS-04 Lesson 06 localization
 
 Repository main now contains service-worker cache **v133**. This supersedes v132. Public propagation and real browser language switching remain unverified.
+
+### SS-04 incremental update — A1 Lesson 07 quiz localization (12 December 2026)
+
+- **Status:** A1 Lessons 01–07 quiz content supports Roman Urdu, Urdu and English; broader A1 localization remains open.
+- **Change:** Lesson 07 ser/estar/tener/ir/querer quiz questions, options, explanations, status, score and completion copy now use the shared language-refresh hook. Main title, section headings and quiz instruction are Roman Urdu-first. Existing pass threshold and ss-a1-done lesson-07 key remain unchanged.
+- **Commit:** Lesson 07 localization b5f35b017fb8644f60201c6d15150f1f23f28dc8.
+- **Verification:** Inline script parsed; mocked six-question run passed 6/6, showed completion through the existing save path and switched feedback to Urdu. Service-worker cache advanced from v133 to **v134** (commit 2f666a71a41c412e9cede5b128ebf70d46607f8c).
+- **Still open:** Continue A1 Lessons 08–25, phrase explanations and practice meanings, then A2; human copy review and real browser language switching remain pending.
+
+### Deployment checkpoint — after SS-04 Lesson 07 localization
+
+Repository main now contains service-worker cache **v134**. This supersedes v133. Public propagation and real browser language switching remain unverified.
