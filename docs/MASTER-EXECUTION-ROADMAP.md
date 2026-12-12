@@ -600,3 +600,5 @@ A1 Lesson 04 Roman Urdu and lesson-specific practice slice implemented; syntax a
 A1 Lesson 05 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
 
 A1 Lesson 06 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
+
+A1 Lesson 05 practice coverage expanded to 19 lesson-specific cards and seven sentence-building patterns; static/synthetic checks pending.
