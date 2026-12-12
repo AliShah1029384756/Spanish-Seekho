@@ -927,4 +927,4 @@ The source changes are not a deployment claim. Browser interaction, cache update
 
 **SS-22:** constrained the B2 assessment's four `.task-list` dropdowns to the available width, with a 14 px narrow-phone style. Source selector/markup check passed; actual 360 px viewport and device verification pending.
 
-**SS-18:** shared shell now adds a sticky three-step Learn/Listen/Quiz anchor bar to core lessons across A1–C2. It links to existing content sections, reusing audio and quiz elements without removing content or changing progress. Representative mapping and syntax tests pending; mobile/scroll/live verification remains open.
+**SS-18:** shared shell now adds a sticky three-step Learn/Listen/Quiz anchor bar to core lessons across A1–C2. It links to existing content sections, reusing audio and quiz elements without removing content or changing progress. Shared-shell syntax and six-level route/label simulations passed; six representative Lesson 01 pages have distinct step destinations. Mobile/scroll/live verification remains open.
