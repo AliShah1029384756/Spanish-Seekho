@@ -1472,3 +1472,18 @@ Repository main now contains service-worker cache **v123**. This supersedes v121
 ### Deployment checkpoint — after SS-07 practice feedback
 
 Repository main now contains service-worker cache **v124**. This supersedes v123. Public propagation, installed-client cache activation and actual browser/audio behavior remain unverified.
+
+### SS-18 — Lesson position bar (Seekhein · Sunein · Quiz) (12 December 2026)
+
+- **Status:** Shared source implementation committed; JavaScript syntax, CSS structure and mocked three-step rendering passed; rendered-browser scroll/anchor testing pending.
+- **Change:** Shared a1/app-shell.js now adds a sticky step bar to lesson pages when it can identify a learning section, an audio phrase and a quiz. The bar links directly to those existing targets, highlights the current step as the learner scrolls, and does not remove, collapse or rewrite lesson content.
+- **Language:** Labels follow the existing ss-language setting: Roman Urdu (Seekhein / Sunein / Quiz), Urdu (سیکھیں / سنیں / کوئز), or English (Learn / Listen / Quiz). The bar refreshes after the lesson language is changed. Storage access for the initial label is guarded.
+- **Layout/accessibility:** Added responsive three-column styling, sticky placement below the mobile top bar, visible keyboard focus, anchor scroll offset, semantic nav label, and aria-current='step' for the active stage. If a page lacks a detectable audio or quiz target, the bar only includes valid steps or is omitted rather than creating a dead link.
+- **Preservation:** Existing lesson content, URLs, quiz IDs, progress keys, audio handlers and completion logic remain unchanged. No new storage keys.
+- **Commits:** shared shell stepbar 5d57c6f00a58c7df926448245d82ac7328a1169e; guarded language initialization 2fed51a664dbaaaf25fe22880faa7590d0bc640c; CSS cc1cb0c4ff3fb10af65e7c285287e2a0cb4199f8; service worker e8c91a152c016b07fc70be1ca51a3ddf136bae28.
+- **Verification:** app-shell.js parses successfully; styles.css braces balanced. Mocked lesson DOM produced three links (Seekhein, Sunein, Quiz), selected the Learn step at the initial scroll position, and exposed language-refresh logic. Service-worker cache advanced from v125 to **v126**.
+- **Limitations:** Mocked DOM does not confirm actual sticky behavior, anchor offsets, scroll tracking or RTL appearance on Android. Test A1 short and long lessons at 360px, tap each step, scroll through Learn/Listen/Quiz, switch Roman Urdu/Urdu/English and confirm active state. SS-18 remains open for device QA.
+
+### Deployment checkpoint — after SS-18 lesson step bar
+
+Repository main now contains service-worker cache **v126**. This supersedes v125. Public propagation, installed-client cache activation and actual mobile scrolling remain unverified.
