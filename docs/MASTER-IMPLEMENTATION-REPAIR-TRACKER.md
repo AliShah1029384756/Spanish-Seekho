@@ -1422,3 +1422,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** replaced both Word Explorer text-only brand fragments with the existing `logo-horizontal.svg` image and added explicit header/footer dimensions in the tool stylesheet. Existing asset is already in the offline cache list.
 - **Source verification:** both header/footer links now contain the image asset; tool CSS defines visible dimensions; no external image dependency added. Cache advanced one version. Visual browser and device verification remain pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-13 — P2 — Daily word rotates locally and the hero card plays audio
+
+- **Source finding:** the hero ¡Hola! card was static and silent; the same five words appeared on the homepage every day.
+- **Repair:** expanded the local, no-API word pool to ten common Spanish items and deterministically selects five based on the visitor's local calendar date. The first selected word becomes the featured hero word. Tapping the featured card uses the existing browser Spanish speech function; each word card retains its own Listen control.
+- **Preservation:** no remote API, account or storage key added. The existing es-ES speech voice/rate behavior is reused.
+- **Source verification:** pending syntax and date-selection simulation. Cache advanced one version. Actual audible output remains device-dependent and unverified.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
