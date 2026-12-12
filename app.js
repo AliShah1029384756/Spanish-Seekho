@@ -17,7 +17,7 @@ const copy={
   spainEyebrow:"ROZMARrah ZINDAGI KE LIYE SPANISH",spainTitle:"Spain ki rozmarrah zindagi ke halaat",spainSub:"Spain mein safar, rehne aur roz ke kaam karne mein kaam aane wali Spanish.",transportTitle:"Transport",transportDesc:"Metro, bus aur tickets.",healthTitle:"Healthcare",healthDesc:"Doctor aur pharmacy.",airportTitle:"Airport",airportDesc:"Check-in aur airport par madad.",housingTitle:"Housing",housingDesc:"Rent, ghar aur contract.",officesTitle:"Public offices",officesDesc:"Appointments aur documents.",shoppingTitle:"Shopping",shoppingDesc:"Market, prices aur payment.",
   explorerEyebrow:"TALAASH KAREIN · SAMJHEIN · SEEKHEIN",explorerTitle:"Spanish alfaaz ki talaash",explorerSub:"Spanish alfaaz ke matlab, misaalein aur tarjume dhoondein.",explorerCardTitle:"Online lughat kholein",explorerCardDesc:"Spanish words search karein aur available meanings, examples aur Roman Urdu, Urdu ya English translations dekhein.",explorerAction:"Alfaaz dhoondein →",
   ctaEyebrow:"AAP KA SPANISH SAFAR",ctaTitle:"Aaj hi shuru karein.<br><em>Aik lesson se.</em>",ctaDesc:"Agar aap bilkul naye hain to A1 se shuru karein. Apni raftaar se sabaq, mashq aur Spain ki rozmarrah zindagi ke halaat dekhein.",ctaStart:"A1 se shuru karein →",ctaAllLevels:"Tamam levels dekhein",footerMission:"Making Spanish Learning Accessible to Every Pakistani.",footerNote:"Roman Urdu aur Urdu mein talaffuz ki likhai sirf qareebi rehnumai hai. Browser ki awaaz aap ke phone aur browser par depend karti hai.",
-  languageHeading:"Apni language chunein",languageSub:"Website ki zaban select karein.",languageRoman:"Asaan Roman Urdu mein",languageUrdu:"Urdu rasm-ul-khat mein",languageEnglish:"Learn with English support",listen:"▶ Sunen",correct:"¡Muy bien! Gracias ka matlab Shukriya hai.",incorrect:"Dobara koshish karein — Gracias ka matlab Shukriya hai. ¡Sigue practicando!"
+  languageHeading:"Apni language chunein",languageSub:"Website ki zaban select karein.",languageRoman:"Asaan Roman Urdu mein",languageUrdu:"Urdu rasm-ul-khat mein",languageEnglish:"Learn with English support",listen:"▶ Sunen",correct:"¡Muy bien! Gracias ka matlab Shukriya hai.",incorrect:"Dobara koshish karein — Gracias ka matlab Shukriya hai. ¡Sigue practicando!",retryQuiz:"Dobara koshish karein"
  },
  urdu:{
   wordExplorerLink:"ورڈ ایکسپلورر ↗",continueEyebrow:"آپ کا اگلا قدم",continueProgress:"آپ نے {total} میں سے {done} اسباق مکمل کیے ہیں۔ اگلا سبق کھولیں۔",continueDone:"آپ نے {level} کے تمام بنیادی اسباق مکمل کر لیے ہیں۔ اختتامی سرگرمیوں کے لیے کورس صفحہ کھولیں۔",continueAction:"جاری رکھیں →",heroEyebrow:"پاکستان کے لیے مفت ہسپانوی تعلیم",headline:"ہسپانوی سیکھنا<br><em>اب آسان ہے۔</em>",intro:"بالکل ابتدا سے سیکھیں۔ رومن اردو میں سمجھیں، اور اردو و انگریزی کی مدد سے روزمرہ ہسپانوی سیکھیں۔",start:"A1 سے شروع کریں",explorePractice:"مشق دیکھیں",trustLine:"بنیادی اسباق مفت · رومن اردو پہلے · پاکستان کے لیے",
@@ -30,7 +30,7 @@ const copy={
   spainEyebrow:"روزمرہ زندگی کے لیے ہسپانوی",spainTitle:"اسپین لائف کے حالات",spainSub:"اسپین میں روزمرہ کاموں کے لیے عملی زبان۔",transportTitle:"آمدورفت",transportDesc:"میٹرو، بس اور ٹکٹ۔",healthTitle:"صحت",healthDesc:"ڈاکٹر اور فارمیسی۔",airportTitle:"ہوائی اڈہ",airportDesc:"چیک اِن اور ہوائی اڈے پر مدد۔",housingTitle:"رہائش",housingDesc:"کرایہ، گھر اور معاہدہ۔",officesTitle:"سرکاری دفاتر",officesDesc:"ملاقاتیں اور دستاویزات۔",shoppingTitle:"خریداری",shoppingDesc:"بازار، قیمتیں اور ادائیگی۔",
   explorerEyebrow:"تلاش کریں · سمجھیں · سیکھیں",explorerTitle:"ہسپانوی لفظ ایکسپلورر",explorerSub:"ہسپانوی الفاظ کے معنی، مثالیں اور ترجمے دیکھیں۔",explorerCardTitle:"آن لائن لغت کھولیں",explorerCardDesc:"ہسپانوی الفاظ تلاش کریں اور دستیاب معنی، مثالیں اور رومن اردو، اردو یا انگریزی ترجمے دیکھیں۔",explorerAction:"دیکھیں →",
   ctaEyebrow:"آپ کا ہسپانوی سفر",ctaTitle:"آج ہی شروع کریں۔<br><em>ایک سبق سے۔</em>",ctaDesc:"اگر آپ بالکل نئے ہیں تو A1 سے شروع کریں۔ اپنی رفتار سے اسباق، مشق کے اوزار اور اسپین لائف کے حالات دیکھیں۔",ctaStart:"A1 سے شروع کریں →",ctaAllLevels:"تمام درجے دیکھیں",footerMission:"ہر پاکستانی کے لیے ہسپانوی سیکھنا آسان بنانا۔",footerNote:"رومن اردو اور اردو میں تلفظ کی املا صرف قریب ترین مدد ہے۔ براؤزر کی آواز آپ کے آلے اور براؤزر پر منحصر ہے۔",
-  languageHeading:"اپنی زبان منتخب کریں",languageSub:"ویب سائٹ کی زبان منتخب کریں۔",languageRoman:"آسان رومن اردو میں",languageUrdu:"اردو رسم الخط میں",languageEnglish:"انگریزی کی مدد سے سیکھیں",listen:"▶ سنیں",correct:"بہت خوب! Gracias کا مطلب شکریہ ہے۔",incorrect:"دوبارہ کوشش کریں — Gracias کا مطلب شکریہ ہے۔"
+  languageHeading:"اپنی زبان منتخب کریں",languageSub:"ویب سائٹ کی زبان منتخب کریں۔",languageRoman:"آسان رومن اردو میں",languageUrdu:"اردو رسم الخط میں",languageEnglish:"انگریزی کی مدد سے سیکھیں",listen:"▶ سنیں",correct:"بہت خوب! Gracias کا مطلب شکریہ ہے۔",incorrect:"دوبارہ کوشش کریں — Gracias کا مطلب شکریہ ہے۔",retryQuiz:"دوبارہ کوشش کریں"
  },
  english:{
   wordExplorerLink:"Word Explorer ↗",continueEyebrow:"YOUR NEXT STEP",continueProgress:"You have completed {done} of {total} lessons. Open your next lesson.",continueDone:"You have completed all {level} core lessons. Open the course page for end-of-level activities.",continueAction:"Continue →",heroEyebrow:"FREE SPANISH LEARNING FOR PAKISTAN",headline:"Learn Spanish<br><em>the friendly way.</em>",intro:"Start from zero. Learn everyday Spanish with Roman Urdu explanations and Urdu and English support.",start:"Start with A1",explorePractice:"Explore practice",trustLine:"Free core learning · Roman Urdu first · Made for Pakistan",
@@ -43,7 +43,7 @@ const copy={
   spainEyebrow:"SPANISH FOR EVERYDAY LIFE",spainTitle:"Spain Life scenarios",spainSub:"Practical language for everyday situations in Spain.",transportTitle:"Transport",transportDesc:"Metro, buses and tickets.",healthTitle:"Healthcare",healthDesc:"Doctors and pharmacies.",airportTitle:"Airport",airportDesc:"Check-in and getting help at the airport.",housingTitle:"Housing",housingDesc:"Renting, homes and contracts.",officesTitle:"Public offices",officesDesc:"Appointments and documents.",shoppingTitle:"Shopping",shoppingDesc:"Markets, prices and payment.",
   explorerEyebrow:"LOOK UP · UNDERSTAND · LEARN",explorerTitle:"Spanish Word Explorer",explorerSub:"Explore meanings, examples and translations for Spanish words.",explorerCardTitle:"Open the online dictionary",explorerCardDesc:"Search Spanish words and explore available meanings, examples and translations in Roman Urdu, Urdu or English.",explorerAction:"Explore →",
   ctaEyebrow:"YOUR SPANISH JOURNEY",ctaTitle:"Start today.<br><em>One lesson at a time.</em>",ctaDesc:"If you are a complete beginner, start with A1. Explore lessons, practice tools and Spain Life scenarios at your own pace.",ctaStart:"Start with A1 →",ctaAllLevels:"Explore all levels",footerMission:"Making Spanish Learning Accessible to Every Pakistani.",footerNote:"Roman Urdu and Urdu pronunciation spellings are approximate learning aids. Browser speech playback depends on your device and browser.",
-  languageHeading:"Choose your language",languageSub:"Select the website language.",languageRoman:"Simple Roman Urdu",languageUrdu:"In Urdu script",languageEnglish:"Learn with English support",listen:"▶ Listen",correct:"¡Muy bien! Gracias means Thank you.",incorrect:"Not quite — Gracias means Thank you. ¡Sigue practicando!"
+  languageHeading:"Choose your language",languageSub:"Select the website language.",languageRoman:"Simple Roman Urdu",languageUrdu:"In Urdu script",languageEnglish:"Learn with English support",listen:"▶ Listen",correct:"¡Muy bien! Gracias means Thank you.",incorrect:"Not quite — Gracias means Thank you. ¡Sigue practicando!",retryQuiz:"Try again"
  }
 };
 const labels={roman:"Roman Urdu",urdu:"اردو",english:"English"};
@@ -137,7 +137,44 @@ copy.urdu.navHome="گھر";copy.urdu.navLearn="سیکھیں";copy.urdu.navPracti
 copy.english.navHome="Home";copy.english.navLearn="Learn";copy.english.navPractice="Practice";copy.english.navProgress="Progress";copy.english.navLanguage="Language";
 const languageButton=document.getElementById("languageButton");if(languageButton)languageButton.addEventListener("click",openLanguagePicker);
 const answers=document.getElementById("answers");
-if(answers)answers.addEventListener("click",event=>{const selected=event.target.closest("button[data-answer]");if(!selected)return;const correct=selected.dataset.answer==="Thank you";const feedback=document.getElementById("feedback");if(feedback)feedback.textContent=correct?copy[language].correct:copy[language].incorrect;answers.querySelectorAll("button").forEach(button=>button.disabled=true);if(correct&&!completed.includes("quiz1")){completed.push("quiz1");try{localStorage.setItem("ss-completed",JSON.stringify(completed))}catch(_){}}});
+const retryButton=document.getElementById("retryQuiz");
+function shuffleQuickAnswers(){
+ if(!answers)return;
+ const options=[...answers.querySelectorAll("button[data-answer]")];
+ for(let i=options.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[options[i],options[j]]=[options[j],options[i]];}
+ options.forEach(button=>answers.append(button));
+}
+if(answers){
+ shuffleQuickAnswers();
+ answers.addEventListener("click",event=>{
+  const selected=event.target.closest("button[data-answer]");
+  if(!selected||selected.disabled)return;
+  const correct=selected.dataset.answer==="Thank you";
+  const feedback=document.getElementById("feedback");
+  answers.querySelectorAll("button[data-answer]").forEach(button=>{
+   button.disabled=true;
+   button.classList.remove("correct","wrong");
+   if(button.dataset.answer==="Thank you")button.classList.add("correct");
+  });
+  if(!correct){selected.classList.remove("correct");selected.classList.add("wrong");}
+  if(feedback)feedback.textContent=correct?copy[language].correct:copy[language].incorrect;
+  if(correct&&!completed.includes("quiz1")){
+   completed.push("quiz1");
+   try{localStorage.setItem("ss-completed",JSON.stringify(completed))}catch(_){}
+  }
+  if(retryButton)retryButton.hidden=false;
+ });
+}
+if(retryButton)retryButton.addEventListener("click",()=>{
+ if(answers)answers.querySelectorAll("button[data-answer]").forEach(button=>{
+  button.disabled=false;
+  button.classList.remove("correct","wrong");
+ });
+ const feedback=document.getElementById("feedback");
+ if(feedback)feedback.textContent="";
+ retryButton.hidden=true;
+ shuffleQuickAnswers();
+});
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 addMobileNavigation();applyLanguage();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
