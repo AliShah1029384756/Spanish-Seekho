@@ -1457,3 +1457,18 @@ Repository main now contains service-worker cache **v121**. This supersedes v120
 ### Deployment checkpoint — after SS-05 A1 practice path
 
 Repository main now contains service-worker cache **v123**. This supersedes v121/v122. Public propagation, installed-client cache activation and real learner tap-through remain unverified.
+
+### SS-07 — Useful practice feedback, audio and round endings (12 December 2026)
+
+- **Status:** Source implementation committed; inline JavaScript syntax, CSS structure and mocked summary rendering passed; real browser/audio interaction pending.
+- **Flashcards:** Added a Listen button for the current card. It uses the shared es-ES speech handler when available, with a browser SpeechSynthesis fallback. Existing flip, known-word and next-card behavior is preserved.
+- **Listening:** Each selected answer now receives both a visible ✓/✕ and textual feedback naming the Spanish phrase and correct meaning. After the 10-question round, the activity shows the score and a deduplicated 'Ghalat alfaaz' list; learner can retry or return to Modes.
+- **Sentence building:** Pressing Check on an empty answer now prompts the learner to choose words and does not count as an incorrect response or disable Check. Non-empty wrong answers show the correct sentence and are tracked. At the end, the learner sees score, a 'Ghalat jumlay' list and a retry option.
+- **Preservation:** No new storage keys or paid services. Existing ss-practice-flash known-word key and deck progress behavior remain unchanged. No lesson URLs, quiz data or course completion keys were altered.
+- **Commits:** practice HTML/feedback/audio/summaries 52315d36a7d2f4be65a704c7adbdbe873720df14; service worker d3faebcb5bc50bab2d39489b208df7a7e0a50a31.
+- **Verification:** Inline practice JavaScript parsed successfully; inline CSS braces balanced. All new feedback/summary IDs exist. Mocked finish handlers displayed Listening 7/10 with two deduplicated missed words and Sentence Building 6/1 with the missed correct phrase; summary panels became visible and question controls were hidden. Service-worker cache advanced from v123 to **v124**.
+- **Limitations:** Mocked DOM checks do not prove rendered layout or actual speech playback. Test flashcard audio on Android with an installed Spanish voice, wrong/correct listening feedback, complete 10-question summary, empty sentence Check, wrong/correct sentence handling, retry and return-to-modes. SS-07 remains open for device QA.
+
+### Deployment checkpoint — after SS-07 practice feedback
+
+Repository main now contains service-worker cache **v124**. This supersedes v123. Public propagation, installed-client cache activation and actual browser/audio behavior remain unverified.
