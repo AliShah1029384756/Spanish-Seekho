@@ -30,15 +30,15 @@
 </style></head>
 <body><header class="topbar"><a class="brand" href="../index.html" aria-label="Spanish Seekho home"><img class="brand-logo" src="../assets/logo-horizontal.svg" alt="Spanish Seekho"></a><button class="lang-toggle" id="languageButton" type="button">Roman Urdu ▾</button></header>
 <main class="lesson-wrap">
-<div class="lesson-top"><span class="eyebrow">PRACTICE</span><h1>Practice your <em>Spanish.</em></h1><p class="muted">Vocabulary A1 lessons (including weather, home, clothes, body) se liya gaya hai. Progress is device par save hota hai.</p></div>
+<div class="lesson-top"><span class="eyebrow">MASHQ</span><h1>Apni <em>Spanish</em> ki mashq karein.</h1><p class="muted">Yeh alfaaz A1 ke mukhtalif lessons se liye gaye hain. Aap ki practice isi device par save hoti hai.</p></div>
 <section class="learning-box" id="homePanel">
-<span class="eyebrow">MODES</span><h2>Choose a mode</h2>
+<span class="eyebrow">MASHQ KE TAREEQAY</span><h2>Mashq ka tareeqa chunein</h2>
 <p class="practice-note" id="flashProgressNote"></p>
 <div class="practice-modes">
-<button class="mode-card" type="button" id="startFlash"><b>Flashcards</b><small>Tap to flip · mark as known</small></button>
-<button class="mode-card" type="button" id="startMatch"><b>Matching · Jor milayein</b><small>Pair Spanish words with their meanings</small></button>
-<button class="mode-card" type="button" id="startListen"><b>Listening</b><small>Hear and choose the meaning</small></button>
-<button class="mode-card" type="button" id="startSentence"><b>Sentence building</b><small>Put the words in order</small></button>
+<button class="mode-card" type="button" id="startFlash"><b>Flashcards · Yaad karne ke cards</b><small>Palat kar matlab dekhein · yaad ho to mark karein</small></button>
+<button class="mode-card" type="button" id="startMatch"><b>Matching · Jor milayein</b><small>Spanish alfaaz ko unke sahi matlab se milayein</small></button>
+<button class="mode-card" type="button" id="startListen"><b>Listening · Sun kar pehchanein</b><small>Awaaz sun kar sahi matlab chunein</small></button>
+<button class="mode-card" type="button" id="startSentence"><b>Sentence building · Jumlay banayein</b><small>Alfaaz ko sahi tarteeb mein rakhein</small></button>
 </div>
 <a class="primary-btn" id="practiceHomeLink" href="index.html">← A1 course</a>
 </section>
@@ -47,10 +47,10 @@
 <div class="flash-card" id="flashCard"><div class="es" id="flashFront">—</div><div class="meta" id="flashBack" hidden></div></div>
 <button type="button" class="listen-play" id="flashListen">▶ Listen</button>
 <div class="flash-actions">
-<button class="primary-btn" id="flashFlip" type="button">Flip</button>
-<button class="known-btn" id="flashKnown" type="button">I know this</button>
-<button id="flashNext" type="button">Next</button>
-<button id="flashHome" type="button">Modes</button>
+<button class="primary-btn" id="flashFlip" type="button">Palat dein</button>
+<button class="known-btn" id="flashKnown" type="button">Yeh mujhe aata hai</button>
+<button id="flashNext" type="button">Agla card</button>
+<button id="flashHome" type="button">Tareeqay</button>
 </div>
 <p class="practice-note" id="flashKnownNote"></p>
 <a class="practice-return" id="flashReturn" href="lesson-01.html" hidden>Lesson par wapas →</a>
@@ -58,12 +58,12 @@
 <section class="learning-box" id="matchPanel" hidden>
 <div class="score-pill" id="matchScore">0/6</div>
 <div class="match-grid" id="matchGrid"></div>
-<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>New round</button><button id="matchHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Nayi baari</button><button id="matchHome" type="button">Modes</button></div>
 <p id="matchDone" class="quiz-result" hidden></p>
 </section>
 <section class="learning-box" id="listenPanel" hidden>
 <div class="score-pill" id="listenScore">0</div>
-<button type="button" class="listen-play" id="listenPlay">▶ Play</button>
+<button type="button" class="listen-play" id="listenPlay">▶ Sunen</button>
 <div class="listen-opts" id="listenOpts"></div>
 <p class="practice-feedback" id="listenFeedback" aria-live="polite"></p>
 <div class="practice-summary" id="listenSummary" hidden><h3>Round complete!</h3><p id="listenSummaryScore"></p><p id="listenSummaryMissed"></p><button class="primary-btn" id="listenRetry" type="button">Dobara</button></div>
@@ -74,7 +74,7 @@
 <p class="muted" id="sentenceHint"></p>
 <div id="sentenceBank" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px"></div>
 <div id="sentenceBuilt" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px;padding:12px;border:1.5px dashed #e5e0d5;border-radius:12px"></div>
-<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check</button><button id="sentenceClear" type="button">Clear</button><button id="sentenceNext" type="button" hidden>Next</button><button id="sentenceHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Next</button><button id="sentenceHome" type="button">Modes</button></div>
 <p id="sentenceFeedback" class="quiz-result" aria-live="polite"></p>
 <div class="practice-summary" id="sentenceSummary" hidden><h3>Round complete!</h3><p id="sentenceSummaryScore"></p><p id="sentenceSummaryMissed"></p><button class="primary-btn" id="sentenceRetry" type="button">Dobara</button></div>
 </section>
