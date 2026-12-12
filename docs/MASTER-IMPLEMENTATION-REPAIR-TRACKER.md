@@ -1320,9 +1320,18 @@ Source: owner-provided **Spanish Seekho UX/UI and functional audit** dated 12 De
 - **Source finding:** four homepage practice cards were non-interactive `article` elements even though they looked tappable.
 - **Repair:** converted each card into a semantic link targeting its matching activity on `a1/practice.html` with a URL fragment (`#flash`, `#matching`, `#listening`, `#sentence`). The practice page now reads the fragment and starts the requested mode using its existing start control. Existing activity logic and progress storage are unchanged. Link cards receive visible hover/focus affordances.
 - **Cache:** app-shell cache version advanced from `spanish-seekho-v113` to `spanish-seekho-v114`; existing precache paths already include the homepage, stylesheet and A1 practice page.
-- **Source verification:** pending automated route/fragment checks and browser interaction test in this batch.
-- **Status:** implementation prepared on the repair branch; do not treat as deployed or live-verified.
+- **Source verification:** all four homepage links match their target start controls; A1 practice inline JavaScript parses; Word Explorer JavaScript parses; CSS brace balance passes; service-worker cache v114 and existing precache entries are confirmed. Browser interaction, cache update and live verification remain pending.
+- **Status:** source implementation committed on the repair branch; do not treat as deployed or live-verified.
 
 ### Next queue
 
 Continue with SS-03 (visible completed-lesson states) after checking all six level index progress-key schemas. Then address SS-05/SS-07 as a coherent A1 learning-to-practice loop, followed by the A1-first Roman Urdu and pronunciation work. Keep SS-04 language scope incremental; do not claim whole-site translation coverage.
+### SS-03 — P1 — Completed lesson states missing from all six level indexes
+
+- **Source finding:** completed lesson counts were visible, but the lesson cards themselves did not identify completed lessons or the next step.
+- **Preservation check:** each index's existing core key was confirmed (`ss-a1-done` through `ss-c2-done`). The core lesson cards are 25 for A1, 23 for A2 and 24 each for B1–C2. Existing progress arrays remain read-only; no key, value, route, denominator or completion threshold was changed.
+- **Repair:** all six index pages now read their existing level-specific key, mark matching lesson cards with `✓ Mukammal` and a saved-on-this-device label, and highlight the first unfinished core lesson as `Agla lesson` once any lesson has been completed. End-of-level activities are excluded from this core lesson calculation.
+- **Shared styling:** `a1/course.css` adds distinct completed and next-lesson card states; all six level indexes already load this shared stylesheet.
+- **Cache:** service-worker cache advanced from v114 to v115. The existing index and shared stylesheet paths were already precached.
+- **Source verification:** all six inline scripts parse; each uses its correct existing progress key; completed/next-state code is present; card counts match the existing index inventory; shared CSS and cache v115 are present. Runtime localStorage scenarios, browser rendering, mobile and live deployment remain pending.
+- **Status:** source implementation committed on the repair branch; not deployed or live-verified.
