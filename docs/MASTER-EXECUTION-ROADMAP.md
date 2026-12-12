@@ -588,3 +588,5 @@ The owner-provided 18-section UX/UI and functional audit (SS-01–SS-24) is now 
 SS-22 B2 assessment dropdowns are constrained to mobile width in shared course CSS; visual viewport verification remains pending.
 
 SS-18 lesson orientation bar added through shared shell; syntax and six-level representative mapping checks pass, while scroll/device regression remains pending.
+
+A1 Lesson 02 has a Roman Urdu-first content pilot and lesson-specific practice slice; static/synthetic checks pending before marking verified.
