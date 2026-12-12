@@ -1570,3 +1570,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - Existing quiz/completion behavior was preserved in the targeted edits: lesson URLs and progress keys retained; Lessons 01–07 quiz counts/pass thresholds retained; Lesson 08 remains a 10-question checkpoint with 7/10 threshold and explicit beginner-not-formal-CEFR disclaimer.
 - Cache is `spanish-seekho-v145`.
 - **Not yet verified:** real browser rendering, actual Android touch interaction, device speech output, PWA offline/cache behavior, and live deployment. Source/synthetic checks are not substitutes for those tests.
+
+
+### SS-04 — A1 course landing page language pass
+
+- **Repair:** Main A1 heading, first-step navigation, progress labels, lesson directory titles, end-of-level introduction and real-life module heading now use simple Roman Urdu with familiar course terms retained.
+- **Preservation:** Lesson 1 remains the primary first action; Practice Studio remains secondary; all lesson/module URLs and saved progress keys remain unchanged. Completed and next lesson indicators are retained.
+- **Verification:** pending syntax and link/DOM checks. Cache advanced one version. Physical mobile and live-site checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
