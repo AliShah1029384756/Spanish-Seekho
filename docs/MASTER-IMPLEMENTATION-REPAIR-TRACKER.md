@@ -1411,3 +1411,18 @@ Repository `main` now contains service-worker cache **v118**. This supersedes v1
 ### Deployment checkpoint — after SS-06 pronunciation consistency batch
 
 Repository main now contains service-worker cache **v119**. This supersedes v118 as the current source cache version. Public propagation, installed-client cache activation, and real-device audio/pronunciation review remain unverified.
+
+### SS-09 — Continue Learning follows the last visited lesson (12 December 2026)
+
+- **Status:** Source implementation committed; JavaScript syntax and three progress-selection simulations passed; browser/localStorage interaction and live deployment pending.
+- **Finding confirmed:** Homepage previously selected the last level in the progress list with any completed lessons, then used the highest completed lesson number + 1. This could jump from A1 progress to B2 merely because B2 had one completed lesson, or skip unfinished A1 lessons when a later-numbered lesson had been completed. The message also did not name the suggested level or lesson.
+- **Change in shared a1/app-shell.js:** Every A1–C2 lesson visit now records one new key, ss-last-lesson, containing the level, lesson number and page heading. It does not modify any existing completion key or mark a lesson complete. Storage failure is safely ignored.
+- **Change in homepage app.js:** Continue Learning first resumes the last visited lesson if it is not complete; if complete, it selects the next unfinished lesson after that activity, then wraps to the first unfinished lesson if needed. If the new key is absent or invalid, it falls back to the first unfinished lesson in the earliest level with saved progress. It now names the level, lesson number and lesson title. Added lesson-title lists from the six existing course indexes so the card can name all 144 core lessons without a network request.
+- **Preservation:** Existing ss-a1-done through ss-c2-done keys and ss-completed are unchanged. No existing progress is migrated, reset or rewritten. All six level lesson samples reference the shared shell. The service-worker cache advanced from v119 to **v120**.
+- **Commits:** shared shell 2d3690d423b575d44507dbd49696f9adb38ed05c; homepage selection logic 7024c63bc0e2b710f836e1f68a346c680740d012; regex validation correction 90e77383d437e2034068db808eebcc48d3c94561; service worker d345689b388ac8159a04d17d2fb06a08c4573493.
+- **Verification:** Both app.js and a1/app-shell.js parse successfully. Simulated case 1 (A1 lessons 01/02 plus B2 lesson 01, last activity A1 lesson 02) correctly selects A1 Lesson 3: Numbers, dates & time. Simulated fallback with no last-lesson key selects A1 Lesson 3 rather than B2 Lesson 2. Simulated unfinished last visit correctly resumes that same lesson. Re-fetched all six level Lesson 01 pages and confirmed each references the shared shell; re-fetched sw.js and confirmed v120.
+- **Limitations:** Simulations are not browser tests. Still verify that visiting a lesson writes ss-last-lesson, that the homepage card renders in all three language settings, that tapping it opens the correct lesson, and that offline/installed PWA behavior remains sound. Do not mark SS-09 fully release-verified yet.
+
+### Deployment checkpoint — after SS-09 source change
+
+Repository main now contains service-worker cache **v120**. This supersedes v119. Public propagation, service-worker activation and real browser/localStorage behavior remain unverified.
