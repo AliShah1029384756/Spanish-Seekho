@@ -1532,8 +1532,8 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Existing lesson:** Lesson 05 was already Roman Urdu-first and linked to `practice.html#lesson-05`; its six-question quiz, 4/6 pass threshold and progress key remain unchanged.
 - **Practice expansion:** Expanded the lesson-specific deck from 8 to 19 unique cards, covering rooms, places, objects, location phrases and `hay` examples. All new cards include Roman Urdu and Urdu meanings with English fallback. Expanded Sentence Building from 3 to 7 lesson-specific patterns.
 - **Preservation:** Lesson 05 route, shared practice modes and global mixed-deck behavior remain unchanged.
-- **Source verification:** pending syntax and synthetic deck/sentence tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** Lesson 07 and practice scripts parse; document language is `ur-Latn`; direct practice link exists; six quiz questions and existing 4/6 pass threshold remain intact. Synthetic deck checks confirm 14 unique cards with Roman Urdu/Urdu meanings and seven lesson-specific sentence patterns. Cache v144 is present. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
 
 
 ### SS-05 — A1 Lesson 05/06 practice coverage and verification
