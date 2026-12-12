@@ -1034,3 +1034,10 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - A1 Lesson 12 regular -AR/-ER/-IR verb quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, score and completion feedback; headings and progress text are Roman Urdu-first.
 - Mocked quiz passed 8/8, completion/save path ran, and result switched to Urdu; inline script parsed.
 - SS-04 remains open for A1 Lessons 13–25, practice meanings, A2, human copy review and real browser switching.
+
+## SS-04 A1 Lesson 13 localization update — 12 December 2026
+
+- Repository service-worker cache is now **v140** (supersedes v139).
+- A1 Lesson 13 essential irregular verbs (ser, estar, tener, ir and hacer) quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, score and completion feedback; visible lesson title, section labels and quiz instruction are Roman Urdu-first.
+- JavaScript syntax parsing passed and question content was checked against the lesson's verb forms. Interactive mock run, real browser rendering/language switching, RTL layout and human copy review remain pending.
+- SS-04 remains open for A1 Lessons 14–25, full practice meanings, A2, human copy review and real browser switching.
