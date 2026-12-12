@@ -1623,3 +1623,15 @@ Repository main now contains service-worker cache **v136**. Public propagation a
 ### Deployment checkpoint — after SS-04 Lesson 10 localization
 
 Repository main now contains service-worker cache **v137**. Public propagation and real browser language switching remain unverified.
+
+### SS-04 incremental update — A1 Lesson 11 localization (12 December 2026)
+
+- **Status:** A1 Lessons 01–11 quiz content supports Roman Urdu, Urdu and English; broader A1 localization remains open.
+- **Change:** Lesson 11 adjectives/descriptions quiz now localizes all eight questions, options, explanations, status, score and completion feedback. Lesson title, section labels and initial progress text are Roman Urdu-first. Existing 6/8 pass threshold and `ss-a1-done` lesson-11 progress key remain unchanged.
+- **Commit:** Lesson 11 localization `1b3b6c80516f521daf477ff73d79c7c98d44ce69`.
+- **Verification:** Inline script parsed; mocked eight-question run passed 8/8, completion panel appeared through the existing save path, and result feedback switched to Urdu. Service worker advanced from v137 to **v138** (commit `9dcfcdbacdce162e712a8d3492e8c65313291444`).
+- **Still open:** Continue A1 Lessons 12–25, practice meanings, then A2. Human copy review and real browser language switching remain pending.
+
+### Deployment checkpoint — after SS-04 Lesson 11 localization
+
+Repository main now contains service-worker cache **v138**. Public propagation and real browser language switching remain unverified.
