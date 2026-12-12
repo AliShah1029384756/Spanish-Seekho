@@ -3,7 +3,12 @@ const words=[
  {es:"Gracias",en:"Thank you",romanMeaning:"Shukriya",urduMeaning:"شکریہ",roman:"GRA-thyas",urdu:"گرا تھیاس"},
  {es:"Por favor",en:"Please",romanMeaning:"Meherbani karke",urduMeaning:"براہِ کرم",roman:"por fa-VOR",urdu:"پور فابور"},
  {es:"Adiós",en:"Goodbye",romanMeaning:"Khuda hafiz",urduMeaning:"خدا حافظ",roman:"a-DYOS",urdu:"ادیوس"},
- {es:"Buenos días",en:"Good morning",romanMeaning:"Subah bakhair",urduMeaning:"صبح بخیر",roman:"BWE-nos DEE-as",urdu:"بوینوس دیاس"}
+ {es:"Buenos días",en:"Good morning",romanMeaning:"Subah bakhair",urduMeaning:"صبح بخیر",roman:"BWE-nos DEE-as",urdu:"بوینوس دیاس"},
+ {es:"Buenas tardes",en:"Good afternoon",romanMeaning:"Dopahar bakhair",urduMeaning:"دوپہر بخیر",roman:"BWE-nas TAR-des",urdu:"بویناس تاردیس"},
+ {es:"Buenas noches",en:"Good evening / Good night",romanMeaning:"Shab bakhair",urduMeaning:"شب بخیر",roman:"BWE-nas NO-ches",urdu:"بویناس نوچیس"},
+ {es:"Agua",en:"Water",romanMeaning:"Pani",urduMeaning:"پانی",roman:"AH-gwa",urdu:"آگوا"},
+ {es:"Casa",en:"House",romanMeaning:"Ghar",urduMeaning:"گھر",roman:"KA-sa",urdu:"کاسا"},
+ {es:"Amigo",en:"Friend (male)",romanMeaning:"Dost",urduMeaning:"دوست",roman:"a-MEE-go",urdu:"امیگو"}
 ];
 const copy={
  roman:{
@@ -57,10 +62,24 @@ function speak(text){
  const utterance=new SpeechSynthesisUtterance(text);utterance.lang="es-ES";utterance.rate=.85;
  window.speechSynthesis.cancel();window.speechSynthesis.speak(utterance);
 }
+function getDailyWords(){
+ const today=new Date();
+ const dayNumber=Math.floor((Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())-Date.UTC(today.getFullYear(),0,0))/86400000);
+ const start=dayNumber%words.length;
+ return Array.from({length:5},(_,index)=>words[(start+index)%words.length]);
+}
 function renderWords(){
  const grid=document.getElementById("wordGrid");if(!grid)return;
- grid.innerHTML=words.map(word=>{const meaning=language==="urdu"?word.urduMeaning:language==="english"?word.en:word.romanMeaning;return '<article class="word-card"><span class="spanish" lang="es">'+word.es+'</span><span class="meaning">'+meaning+'</span><span class="pronounce">'+word.roman+'</span><span class="urdu" lang="ur" dir="rtl">'+word.urdu+'</span><button class="speak" data-speak="'+word.es+'" type="button">'+copy[language].listen+'</button></article>'}).join("");
+ const daily=getDailyWords();
+ grid.innerHTML=daily.map(word=>{const meaning=language==="urdu"?word.urduMeaning:language==="english"?word.en:word.romanMeaning;return '<article class="word-card"><span class="spanish" lang="es">'+word.es+'</span><span class="meaning">'+meaning+'</span><span class="pronounce">'+word.roman+'</span><span class="urdu" lang="ur" dir="rtl">'+word.urdu+'</span><button class="speak" data-speak="'+word.es+'" type="button">'+copy[language].listen+'</button></article>'}).join("");
  grid.querySelectorAll("[data-speak]").forEach(button=>button.addEventListener("click",()=>speak(button.dataset.speak)));
+ const featured=daily[0];
+ const featuredMeaning=language==="urdu"?featured.urduMeaning:language==="english"?featured.en:featured.romanMeaning;
+ const dailyWord=document.getElementById("dailyWord"),dailyMeaning=document.getElementById("dailyMeaning"),dailyPronounce=document.getElementById("dailyPronounce"),dailySpeak=document.getElementById("dailySpeak");
+ if(dailyWord)dailyWord.textContent=featured.es;
+ if(dailyMeaning)dailyMeaning.textContent=featuredMeaning;
+ if(dailyPronounce)dailyPronounce.textContent=featured.roman;
+ if(dailySpeak){dailySpeak.setAttribute("aria-label","Listen to "+featured.es+" in Spanish");dailySpeak.onclick=()=>speak(featured.es);}
 }
 
 const progressLevels=[
