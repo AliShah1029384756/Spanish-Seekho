@@ -1578,3 +1578,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** Lesson 1 remains the primary first action; Practice Studio remains secondary; all lesson/module URLs and saved progress keys remain unchanged. Completed and next lesson indicators are retained.
 - **Verification:** pending syntax and link/DOM checks. Cache advanced one version. Physical mobile and live-site checks remain pending.
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+
+- **Follow-up:** A1 course directory now has Roman Urdu lesson titles, progress labels and clearer start/open/completion labels; first action remains Lesson 1. Script syntax and all 25 lesson links are being checked.
