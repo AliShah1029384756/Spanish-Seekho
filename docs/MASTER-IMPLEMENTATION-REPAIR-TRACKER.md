@@ -1560,3 +1560,13 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** Ten-question checkpoint, 7/10 completion threshold, `ss-a1-done` progress key and beginner-not-formal-CEFR disclaimer remain unchanged.
 - **Source verification:** Lesson 08 and practice scripts parse; document language is `ur-Latn`; recap practice link is present; ten-question checkpoint and 7/10 completion threshold remain unchanged. Synthetic deck checks confirm 12 unique recap cards with Roman Urdu/Urdu meanings and six recap sentence patterns. The beginner-not-formal-CEFR disclaimer remains present. Cache v145 is present. Browser/audio/mobile/live checks remain pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### A1 starter pathway — consolidated source QA (Lessons 01–08)
+
+- All eight lesson pages declare `lang="ur-Latn"` and link directly to their matching `practice.html#lesson-NN` slice.
+- All eight lesson inline scripts parse successfully; shared practice scripts parse successfully.
+- Practice deck: 97 unique lesson-scoped cards across Lessons 01–08; every card has Roman Urdu and Urdu meanings. Sentence Building has 35 lesson-scoped patterns across the eight lessons. Lesson 02 intentionally has no Sentence Building set because it is a pronunciation-focused lesson.
+- Existing quiz/completion behavior was preserved in the targeted edits: lesson URLs and progress keys retained; Lessons 01–07 quiz counts/pass thresholds retained; Lesson 08 remains a 10-question checkpoint with 7/10 threshold and explicit beginner-not-formal-CEFR disclaimer.
+- Cache is `spanish-seekho-v145`.
+- **Not yet verified:** real browser rendering, actual Android touch interaction, device speech output, PWA offline/cache behavior, and live deployment. Source/synthetic checks are not substitutes for those tests.
