@@ -935,3 +935,10 @@ No browser automation wallet or paid testing service was used. The current web r
 - Source-level JavaScript parse and targeted string/behavior checks passed. Browser and physical Android verification remain pending.
 
 - Follow-up source check confirmed lesson Urdu pronunciation is marked with the `.urdu-text` class rather than pre-existing language attributes. The shared shell now explicitly applies `lang="ur"` and `dir="rtl"` to those passages while preserving left-to-right page flow. JavaScript syntax check passed.
+
+
+## Shared branding consistency correction — 12 December 2026
+
+- Added a shared brand-normalisation step to `a1/app-shell.js`. On pages using the shared course shell, every header/footer `.brand` now renders the same `../assets/logo-horizontal.svg` asset and receives an accessible home label. This removes the text-mark/logo mismatch across lesson and pathway pages without editing 144 individual lesson files.
+- Bumped the service-worker cache from `spanish-seekho-v109` to `spanish-seekho-v110`; the existing app-shell precache entry remains present so the updated shared shell can be fetched after cache refresh.
+- JavaScript parse check passed; source confirms the normalizer targets all `.brand` elements and skips those already using `.brand-logo`. This is a source-level implementation check, not visual browser/device verification.
