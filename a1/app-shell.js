@@ -389,7 +389,9 @@
       if (links[step.key]) links[step.key].label.textContent = words[step.key];
     });
   };
-  window.ssRefreshLessonSteps(localStorage.getItem("ss-language") || "roman");
+  let preferredLanguage = "roman";
+  try { preferredLanguage = localStorage.getItem("ss-language") || "roman"; } catch (_) {}
+  window.ssRefreshLessonSteps(preferredLanguage);
 
   function updateActiveStep() {
     const threshold = Math.min(window.innerHeight * 0.42, 320);
