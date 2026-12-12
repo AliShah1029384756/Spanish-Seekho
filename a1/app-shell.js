@@ -1,21 +1,33 @@
 (() => {
   const labels = { roman: "Roman Urdu", urdu: "اردو", english: "English" };
   const valid = ["roman", "urdu", "english"];
+  const shellCopy = {
+    roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" },
+    urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", progress: "پیش رفت", language: "زبان" },
+    english: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" }
+  };
   let language = localStorage.getItem("ss-language") || "roman";
   if (!valid.includes(language)) language = "roman";
 
   function applyLanguage() {
-    const isUrdu = language === "urdu";
-    document.documentElement.lang = isUrdu ? "ur" : "en";
-    document.documentElement.dir = isUrdu ? "rtl" : "ltr";
-    document.body.dir = isUrdu ? "rtl" : "ltr";
+    const copy = shellCopy[language] || shellCopy.roman;
+    // Keep the page's reading flow left-to-right. Urdu passages already carry
+    // their own lang="ur" and dir="rtl" attributes; flipping the whole lesson
+    // also reverses Spanish and Roman Urdu learning content.
+    document.documentElement.lang = language === "urdu" ? "ur" : language === "roman" ? "ur-Latn" : "en";
+    document.documentElement.dir = "ltr";
+    document.body.dir = "ltr";
     document.querySelectorAll(".es").forEach(el => {
       if (!el.hasAttribute("lang")) el.setAttribute("lang", "es");
     });
     const button = document.getElementById("languageButton");
-    if (button) button.textContent = labels[language] + " \u25BE";
+    if (button) button.textContent = labels[language] + " ▾";
     document.querySelectorAll("[data-language-choice]").forEach(choice => {
       choice.setAttribute("aria-pressed", String(choice.dataset.languageChoice === language));
+    });
+    document.querySelectorAll("[data-shell-copy]").forEach(el => {
+      const key = el.dataset.shellCopy;
+      if (copy[key]) el.textContent = copy[key];
     });
   }
 
@@ -26,7 +38,7 @@
       dialog.id = "languageDialog";
       dialog.className = "language-dialog";
       dialog.innerHTML =
-        '<form method="dialog" class="language-sheet"><div class="sheet-handle"></div><div class="sheet-heading"><div><span class="eyebrow">LANGUAGE / \u0632\u0628\u0627\u0646</span><h2>Choose your preference</h2><p>Yeh setting text direction aur saved language preference control karti hai.</p></div><button class="sheet-close" aria-label="Close">\u00D7</button></div><div class="language-options"><button type="button" data-language-choice="roman"><span>Roman Urdu</span><small>Roman Urdu layout</small><b>\u2713</b></button><button type="button" data-language-choice="urdu"><span lang="ur" dir="rtl">\u0627\u0631\u062F\u0648</span><small>\u0627\u0631\u062F\u0648 \u06A9\u06CC \u0633\u0645\u062A \u0645\u06CC\u06BA \u0635\u0641\u062D\u06C1</small><b>\u2713</b></button><button type="button" data-language-choice="english"><span>English</span><small>Left-to-right layout</small><b>\u2713</b></button></div></form>';
+        '<form method="dialog" class="language-sheet"><div class="sheet-handle"></div><div class="sheet-heading"><div><span class="eyebrow">LANGUAGE / \u0632\u0628\u0627\u0646</span><h2 data-shell-copy="heading">Reading preference</h2><p data-shell-copy="sub">Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.</p></div><button class="sheet-close" aria-label="Close">\u00D7</button></div><div class="language-options"><button type="button" data-language-choice="roman"><span>Roman Urdu</span><small>Roman Urdu layout</small><b>\u2713</b></button><button type="button" data-language-choice="urdu"><span lang="ur" dir="rtl">\u0627\u0631\u062F\u0648</span><small>\u0627\u0631\u062F\u0648 \u06A9\u06CC \u0633\u0645\u062A \u0645\u06CC\u06BA \u0635\u0641\u062D\u06C1</small><b>\u2713</b></button><button type="button" data-language-choice="english"><span>English</span><small>Left-to-right layout</small><b>\u2713</b></button></div></form>';
       document.body.append(dialog);
       dialog.addEventListener("click", event => {
         if (event.target === dialog) dialog.close();
@@ -59,11 +71,11 @@
     nav.className = "mobile-nav";
     nav.setAttribute("aria-label", "Main navigation");
     nav.innerHTML =
-      '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small>Home</small></a>' +
-      '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small>Learn</small></a>' +
-      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small>Practice</small></a>' +
-      '<a href="' + levelIndexPrefix + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small>Progress</small></a>' +
-      '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small>Language</small></button>';
+      '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small data-shell-copy="home">Home</small></a>' +
+      '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small data-shell-copy="learn">Learn</small></a>' +
+      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="practice">Practice</small></a>' +
+      '<a href="' + levelIndexPrefix + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
+      '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small data-shell-copy="language">Language</small></button>';
     document.body.append(nav);
     document.getElementById("navLanguage").addEventListener("click", openPicker);
   }
