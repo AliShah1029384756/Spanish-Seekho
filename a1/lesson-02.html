@@ -74,42 +74,64 @@
 <footer><a class="brand" href="../index.html" aria-label="Spanish Seekho home"><img class="brand-logo" src="../assets/logo-horizontal.svg" alt="Spanish Seekho"></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation guides are approximations. Listen to the Spanish audio on your device when available.</small></footer>
 
 <script>
-const questions=[
-{q:"How many main vowel sounds does Spanish have?",o:["5","10","26"],a:0,why:"Spanish has five clear vowels: a, e, i, o, u."},
-{q:"What does the letter “h” sound like in Spanish?",o:["Like English h","It is silent","Like Urdu ح"],a:1,why:"The letter h is always silent in Spanish (hola sounds like OH-la)."},
-{q:"The letter “ñ” is closest to which sound?",o:["n","ny (as in canyon)","m"],a:1,why:"ñ is pronounced like the “ny” in canyon (España)."},
-{q:"In much of Spain, how does “c” sound before e or i?",o:["Like k","Like s","Like th in think"],a:2,why:"In central/northern Spain, c before e/i and z are often pronounced like English th."},
-{q:"If a Spanish word ends in a vowel, n or s, the stress is usually on…",o:["the last syllable","the second-last syllable","the first syllable"],a:1,why:"Words ending in a vowel, n or s are usually stressed on the second-last syllable."}
+const questionBank=[
+ {a:0,english:{q:"How many main vowel sounds does Spanish have?",o:["5","10","26"],why:"Spanish has five clear vowels: a, e, i, o, u."},roman:{q:"Spanish mein bunyadi vowel sounds kitni hain?",o:["5","10","26"],why:"Spanish mein 5 saaf vowel sounds hoti hain: a, e, i, o, u."},urdu:{q:"ہسپانوی میں بنیادی vowel sounds کتنی ہیں؟",o:["5","10","26"],why:"ہسپانوی میں پانچ واضح vowel sounds ہیں: a, e, i, o, u۔"}},
+ {a:1,english:{q:"What does the letter “h” sound like in Spanish?",o:["Like English h","It is silent","Like Urdu ح"],why:"The letter h is always silent in Spanish (hola sounds like OH-la)."},roman:{q:"Spanish mein letter “h” ki awaaz kya hoti hai?",o:["English h jaisi","Yeh khamosh hota hai","Urdu ح jaisi"],why:"Spanish mein h hamesha silent hota hai. Hola ko OH-la bola jata hai."},urdu:{q:"ہسپانوی میں حرف “h” کی آواز کیا ہوتی ہے؟",o:["English h جیسی","یہ خاموش ہوتا ہے","اردو ح جیسی"],why:"ہسپانوی میں h ہمیشہ خاموش ہوتا ہے۔ Hola کو OH-la بولا جاتا ہے۔"}},
+ {a:1,english:{q:"The letter “ñ” is closest to which sound?",o:["n","ny (as in canyon)","m"],why:"ñ is pronounced like the “ny” in canyon (España)."},roman:{q:"Letter “ñ” kis awaaz ke qareeb hai?",o:["n","ny (canyon ke ny jaisi)","m"],why:"ñ ki awaaz canyon ke ny jaisi hoti hai. Misal: España."},urdu:{q:"حرف “ñ” کس آواز کے قریب ہے؟",o:["n","ny (canyon کے ny جیسی)","m"],why:"ñ کی آواز canyon کے ny جیسی ہوتی ہے۔ مثال: España۔"}},
+ {a:2,english:{q:"In much of Spain, how does “c” sound before e or i?",o:["Like k","Like s","Like th in think"],why:"In central/northern Spain, c before e/i and z are often pronounced like English th."},roman:{q:"Spain ke aksar hisson mein e ya i se pehle “c” ki awaaz kaisi hoti hai?",o:["k jaisi","s jaisi","think ke th jaisi"],why:"Central aur northern Spain mein e/i se pehle c aur z ki awaaz English think ke th jaisi hoti hai."},urdu:{q:"اسپین کے زیادہ تر حصوں میں e یا i سے پہلے “c” کی آواز کیسی ہوتی ہے؟",o:["k جیسی","s جیسی","think کے th جیسی"],why:"وسطی اور شمالی اسپین میں e/i سے پہلے c اور z کی آواز English think کے th جیسی ہوتی ہے۔"}},
+ {a:1,english:{q:"If a Spanish word ends in a vowel, n or s, the stress is usually on…",o:["the last syllable","the second-last syllable","the first syllable"],why:"Words ending in a vowel, n or s are usually stressed on the second-last syllable."},roman:{q:"Agar Spanish lafz vowel, n ya s par khatam ho, to aam tor par zor kis syllable par hota hai?",o:["Aakhri syllable","Doosri aakhri syllable","Pehli syllable"],why:"Vowel, n ya s par khatam hone wale lafzon mein aam tor par doosri aakhri syllable par zor hota hai."},urdu:{q:"اگر ہسپانوی لفظ vowel، n یا s پر ختم ہو تو عام طور پر زور کس syllable پر ہوتا ہے؟",o:["آخری syllable","دوسری آخری syllable","پہلی syllable"],why:"vowel، n یا s پر ختم ہونے والے الفاظ میں عام طور پر دوسری آخری syllable پر زور ہوتا ہے۔"}}
 ];
-questions.forEach(q=>{const c=q.o[q.a];for(let i=q.o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.o[i],q.o[j]]=[q.o[j],q.o[i]]}q.a=q.o.indexOf(c)});
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{
-  const b=e.target.closest("button[data-q]");
-  if(!b||document.getElementById("finishQuiz").dataset.done)return;
-  const q=+b.dataset.q;
-  answers[q]=+b.dataset.a;
-  quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));
-  document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 5 answered";
-  document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==5;
+const quizCopy={
+ roman:{finish:"Jawab check karein →",status:"{count} mein se 5 jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 5. {message}",excellent:"Bohat khoob!",retry:"Wazahat dobara dekhein aur tayyar hon to phir koshish karein.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Aap ne A1 ka doosra lesson complete kar liya.",completeLink:"A1 course par wapas →"},
+ urdu:{finish:"جوابات چیک کریں →",status:"5 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 5۔ {message}",excellent:"بہت خوب!",retry:"وضاحتیں دوبارہ دیکھیں اور تیار ہوں تو پھر کوشش کریں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! آپ نے A1 کا دوسرا سبق مکمل کر لیا۔",completeLink:"A1 کورس پر واپس →"},
+ english:{finish:"Check my answers →",status:"{count} of 5 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 5. {message}",excellent:"Excellent work!",retry:"Review the explanations and try again when ready.",completeTitle:"Lesson completed!",completeText:"Well done! You have completed your second A1 lesson.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz");
+const finishButton=document.getElementById("finishQuiz");
+const quizStatus=document.getElementById("quizStatus");
+const quizResult=document.getElementById("quizResult");
+const completeBox=document.getElementById("completeBox");
+let answers={},finished=false,renderedQuestions=[],currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ renderedQuestions=questionBank.map(item=>{
+  const translated=item[lang]||item.english;const order=[0,1,2];
+  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+  return {...translated,a:item.a,order};
+ });
+ quiz.innerHTML=renderedQuestions.map((q,i)=>{
+  const options=q.order.map(originalIndex=>{
+   const selected=answers[i]===originalIndex,correct=questionBank[i].a===originalIndex,classes=[];
+   if(selected)classes.push("selected");if(finished&&correct)classes.push("correct");if(finished&&selected&&!correct)classes.push("wrong");
+   return '<button type="button" data-q="'+i+'" data-a="'+originalIndex+'"'+(classes.length?' class="'+classes.join(" ")+'"':'')+(selected?' aria-pressed="true"':'')+(finished?' disabled':'')+'>'+q.o[originalIndex]+'</button>';
+  }).join("");
+  const explanation=finished?((answers[i]===questionBank[i].a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"";
+  return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+options+'</div><p class="quiz-explain'+(finished?(answers[i]===questionBank[i].a?" good":" needs-work"):"")+'" id="explain'+i+'">'+explanation+'</p></article>';
+ }).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;finishButton.disabled=finished||Object.keys(answers).length!==questionBank.length;finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",score>=4?currentQuizCopy.excellent:currentQuizCopy.retry);
+  if(!completeBox.hidden){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink}
+ }else quizResult.textContent="";
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");if(!button||finished)return;
+ const question=Number(button.dataset.q);answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{const selected=Number(option.dataset.a)===answers[question];option.classList.toggle("selected",selected);if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed")});
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));finishButton.disabled=Object.keys(answers).length!==questionBank.length;
 });
-document.getElementById("finishQuiz").addEventListener("click",()=>{
-  let score=0;
-  questions.forEach((q,i)=>{
-    const ok=answers[i]===q.a;
-    if(ok)score++;
-    const exp=document.getElementById("explain"+i);
-    exp.textContent=(ok?"✓ ":"✗ ")+q.why;
-    exp.classList.add(ok?"good":"needs-work");
-    quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});
-  });
-  document.getElementById("quizResult").textContent="Your score: "+score+" / 5. "+(score>=4?"Excellent work!":"Review the explanations and try again when ready.");
-  document.getElementById("finishQuiz").dataset.done="yes";
-  if(score>=4){
-    if(window.ssSaveProgress("ss-a1-done","lesson-02")){document.getElementById("completeBox").hidden=false;}
-  }
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questionBank.length)return;
+ finished=true;renderQuiz();const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ if(score>=4&&window.ssSaveProgress("ss-a1-done","lesson-02")){
+  completeBox.hidden=false;completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;
+ }
 });
-
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script>
 <script src="app-shell.js"></script>
 </body></html>
