@@ -140,7 +140,7 @@ function renderProgressOverview(){
  if(!grid)return;
  const strings=copy[language]||copy.roman;
  grid.innerHTML=progressLevels.map(pathway=>{
-  const done=new Set(readProgressIds(pathway.key).filter(id=>/^lesson-(\\d{2})$/.test(id)&&Number(id.slice(-2))<=pathway.total));
+  const done=new Set(readProgressIds(pathway.key).filter(id=>/^lesson-(\d{2})$/.test(id)&&Number(id.slice(-2))<=pathway.total));
   let next=0;
   for(let number=1;number<=pathway.total;number++)if(!done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break;}
   const percent=Math.round(done.size/pathway.total*100);
