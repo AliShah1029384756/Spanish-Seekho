@@ -944,3 +944,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-05 practice expansion:** Lesson 05 already had Roman Urdu-first content and a direct practice link. Its lesson-specific deck now expands to 19 unique cards with Roman Urdu/Urdu meanings and Sentence Building expands to seven patterns. Quiz/progress logic is unchanged. Syntax and synthetic tests pending.
 
 **A1 practice update:** Lesson 05 now has 19 lesson-specific cards and 7 sentence patterns; Lesson 06 now has 20 cards and 7 patterns. Both lessons were already Roman Urdu-first with direct practice links. Source syntax and synthetic deck checks are being recorded; live browser/audio/mobile verification remains pending.
+
+**A1 Lesson 07:** Roman Urdu headings/quiz/navigation and lesson-specific practice link added. Fourteen cards and seven Sentence Building patterns cover ser, estar, tener, ir, querer and daily routines. Existing quiz/progress behavior unchanged. Syntax and synthetic tests pending.
