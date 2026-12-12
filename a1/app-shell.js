@@ -263,3 +263,50 @@
     }
   };
 })();
+
+
+// Show lesson completion and the next suggested lesson on every level index.
+// Reads the existing per-level keys only; never migrates, clears or rewrites progress.
+(() => {
+  const match = location.pathname.match(/(?:^|\/)(a1|a2|b1|b2|c1|c2)(?:\/index\.html|\/)?$/i);
+  if (!match) return;
+
+  const level = match[1].toLowerCase();
+  let saved;
+  try {
+    saved = JSON.parse(localStorage.getItem("ss-" + level + "-done") || "[]");
+  } catch (_) {
+    return;
+  }
+  if (!Array.isArray(saved)) return;
+
+  const completed = new Set(saved.filter(value => typeof value === "string"));
+  const cards = Array.from(document.querySelectorAll("a.unit-card[href]"))
+    .map(card => {
+      const match = card.getAttribute("href").match(/lesson-(\d+)\.html(?:[?#]|$)/i);
+      if (!match) return null;
+      const id = "lesson-" + String(Number(match[1])).padStart(2, "0");
+      return { card, id };
+    })
+    .filter(Boolean);
+
+  let nextCard = null;
+  cards.forEach(({ card, id }) => {
+    const state = card.querySelector(".unit-state");
+    if (completed.has(id)) {
+      card.classList.add("is-complete");
+      if (state) state.textContent = "Mukammal ✓ · Dobara dekhein";
+      card.setAttribute("data-lesson-status", "completed");
+    } else if (!nextCard) {
+      nextCard = card;
+    }
+  });
+
+  if (nextCard) {
+    nextCard.classList.add("is-next");
+    nextCard.setAttribute("aria-current", "step");
+    nextCard.setAttribute("data-lesson-status", "next");
+    const state = nextCard.querySelector(".unit-state");
+    if (state) state.textContent = "Agla lesson →";
+  }
+})();
