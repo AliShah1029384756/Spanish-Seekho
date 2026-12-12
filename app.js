@@ -79,7 +79,7 @@ function renderContinueLearning(){
  card.hidden=true;
  const states=progressLevels.map(pathway=>{
   const done=new Set(readProgressIds(pathway.key).filter(id=>{
-   const match=/^lesson-(\\d{2})$/.exec(id);
+   const match=/^lesson-(\d{2})$/.exec(id);
    return match&&Number(match[1])>=1&&Number(match[1])<=pathway.total;
   }));
   return {...pathway,done};
