@@ -1505,5 +1505,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **SS-04 repair:** A1 Lesson 04 now declares `ur-Latn`; section headings, quiz questions/options/explanations, completion text and navigation use Roman Urdu while English glosses remain available for support.
 - **SS-05 repair:** Lesson 04 links to `practice.html#lesson-04`. Eight lesson-derived items (family words, Pakistan and introduction phrases) are scoped to Flashcards, Matching and Listening with Roman Urdu/Urdu meanings and English fallback. Three lesson-specific sentence patterns support Sentence Building.
 - **Preservation:** Lesson 04 URL, six-question quiz, 4/6 pass threshold and `ss-a1-done` key are unchanged; no existing mixed-deck route or progress schema changed.
-- **Source verification:** pending syntax and synthetic deck/sentence tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** Lesson 04 and practice scripts parse; Lesson 04 remains six questions with its existing 4/6 pass threshold and `ss-a1-done` key; direct practice link is present. Synthetic deck checks confirm eight unique lesson cards with Roman Urdu/Urdu meanings and three lesson-specific sentence patterns. Cache v139 is present. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
