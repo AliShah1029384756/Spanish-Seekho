@@ -934,3 +934,11 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Dialog reads existing A1–C2 completion arrays and the existing A1 flashcard known-word key; it shows 3 parts of the picture: 144-lesson total, six per-level bars/counts, known-word count, and the current next-step link. No saved data is changed.
 - Dialog labels support Roman Urdu, Urdu and English. Mocked rendering verified all three languages, six level rows, 3/144 lesson count, two unique known words and A1 Lesson 3 next link. JavaScript parse and CSS brace checks passed.
 - Real mobile/browser open/close, focus, 360px/RTL layout, updated-progress refresh and offline checks remain pending.
+## SS-05 A1 learning-to-practice update — 12 December 2026
+
+- Repository service-worker cache is now **v123** (supersedes v121/v122).
+- A1 course page now makes Lesson 01 the primary CTA; general mixed practice has moved below the 25 core lesson links.
+- All 65 A1 practice flashcards now carry a lesson tag. Five missing Lesson 01 greetings/intro phrases were added from the lesson and its dialogue. Lesson 01 has nine cards.
+- Added lesson-specific practice links for A1 Lessons 01, 05, 06, 07, 09, 15, 16, 17, 18, 20, 21, 22 and 23. They use hash-only routes (e.g. `practice.html#flash-lesson-01`) so the service worker still requests the cached practice page without a query-string cache miss.
+- In a lesson-specific session, practice opens filtered flashcards, hides unrelated mixed modes, and provides a return-to-lesson link. Existing `ss-practice-flash` known-word storage remains unchanged.
+- Source checks: 65/65 deck entries tagged; Lesson 01 filtered deck = 9; all 13 routes have matching cards; A1 index and 13 lesson inline scripts parse. No browser or Android interaction test has been run. Remaining A1 lessons without tagged words need reviewed deck content before lesson-specific links are added.
