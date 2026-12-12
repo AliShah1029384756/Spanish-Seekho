@@ -918,3 +918,10 @@ No browser automation wallet or paid testing service was used. The current web r
 
 
 **Continue-learning verification update:** Confirmed all six existing core progress keys against the six level index pages. A synthetic, read-only storage simulation passed four cases: no saved lesson progress keeps the card hidden; partial A1 progress links to the next lesson; a fully completed A1 core sequence links to the A1 course hub; and progress in both A1 and B1 selects the higher B1 pathway. The resume helper does not write to or migrate localStorage. This is a logic-level simulation, not browser/device QA.
+
+## Practice Studio follow-up source inspection — 12 December 2026
+
+- Confirmed the A1 practice page contains four implemented modes: Flashcards, Matching, Listening, and Sentence Building. The inline script includes card marking saved under `ss-practice-flash`, matching rounds, Spanish speech playback through the shared `ssSpeakSpanish` helper (with a browser fallback), and sentence-order checking. This is source inspection only; real-device interaction and audio output remain unverified.
+- Confirmed `a1/app-shell.js` supplies the language picker, shared mobile navigation, Spanish speech helper, and safe lesson-progress writer. On practice/course pages, the language choice currently changes text direction and the selected label, but does not translate the page's hard-coded copy. Record this as an open cross-page localization issue; do not describe the selector as full-page translation.
+- Fixed the practice page header to use the same `assets/logo-horizontal.svg` brand asset as the A1 course hub. Commit: `7f8be261390758000d9d27a1afc5d5d69836cba6`.
+- Live GitHub Pages deployment and physical Android verification remain pending because the current verification environment cannot resolve the site/network host. No browser-pass claim is made.
