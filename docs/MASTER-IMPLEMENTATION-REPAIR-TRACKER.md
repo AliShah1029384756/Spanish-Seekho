@@ -1647,3 +1647,17 @@ Repository main now contains service-worker cache **v138**. Public propagation a
 ### Deployment checkpoint — after SS-04 Lesson 12 localization
 
 Repository main now contains service-worker cache **v139**. Public propagation and real browser language switching remain unverified.
+
+
+### SS-04 incremental update — A1 Lesson 13 localization (12 December 2026)
+
+- **Status:** A1 Lessons 01–13 quiz content supports Roman Urdu, Urdu and English; broader A1 localization remains open.
+- **Change:** Lesson 13 essential irregular verbs (ser, estar, tener, ir and hacer) quiz now localizes all eight questions, options, explanations, status, score and completion feedback in Roman Urdu, Urdu and English. Visible lesson title, section labels, quiz instruction and initial progress text are Roman Urdu-first. Existing 6/8 pass threshold and `ss-a1-done` lesson-13 progress key remain unchanged.
+- **Commit:** Lesson 13 localization `c454ec899aa15a060264b1ae4ad90b515b3bdc4c`.
+- **Verification:** Quiz script passed JavaScript syntax parsing; content was checked against the lesson's five verb paradigms and examples. Interactive mock run, real browser language switching, RTL rendering and human copy review remain pending.
+- **Cache:** Service worker advanced from v139 to **v140** (commit `d7bbc8d20f32489ada0a30522de8363aeb2f5f5a`).
+- **Still open:** Continue A1 Lessons 14–25, practice meanings, then A2. Human copy review and real browser language switching remain pending.
+
+### Deployment checkpoint — after SS-04 Lesson 13 localization
+
+Repository main now contains service-worker cache **v140**. Public propagation and real browser testing remain unverified.
