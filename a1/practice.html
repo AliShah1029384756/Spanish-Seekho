@@ -144,7 +144,15 @@ const DECK=[
 {es:"gracias",en:"thank you",lesson:"02",roman:"Shukriya",urdu:"شکریہ"},
 {es:"pero",en:"but",lesson:"02",roman:"Lekin",urdu:"لیکن"},
 {es:"perro",en:"dog",lesson:"02",roman:"Kutta",urdu:"کتا"},
-{es:"boca",en:"mouth",lesson:"02",roman:"Munh",urdu:"منہ"}
+{es:"boca",en:"mouth",lesson:"02",roman:"Munh",urdu:"منہ"},
+{es:"cero",en:"zero",lesson:"03",roman:"Sifr",urdu:"صفر"},
+{es:"uno",en:"one",lesson:"03",roman:"Aik",urdu:"ایک"},
+{es:"siete",en:"seven",lesson:"03",roman:"Saat",urdu:"سات"},
+{es:"quince",en:"fifteen",lesson:"03",roman:"Pandrah",urdu:"پندرہ"},
+{es:"veinte",en:"twenty",lesson:"03",roman:"Bees",urdu:"بیس"},
+{es:"¿Qué hora es?",en:"What time is it?",lesson:"03",roman:"Kitne bajay hain?",urdu:"کتنے بجے ہیں؟"},
+{es:"Son las dos.",en:"It is two o'clock",lesson:"03",roman:"Do bajay hain",urdu:"دو بجے ہیں"},
+{es:"viernes",en:"Friday",lesson:"03",roman:"Jumma",urdu:"جمعہ"}
 ];
 const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
 const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
@@ -168,6 +176,9 @@ const SENT=[
 {en:"I am at home",p:["Estoy","en","casa"]},
 {en:"My name is Ali",p:["Me","llamo","Ali."],lesson:"01"},
 {en:"Nice to meet you",p:["Mucho","gusto."],lesson:"01"},
+{en:"What time is it?",p:["¿Qué","hora","es?"],lesson:"03"},
+{en:"It is two o'clock",p:["Son","las","dos."],lesson:"03"},
+{en:"Today is Friday",p:["Hoy","es","viernes."],lesson:"03"},
 {en:"I get up at seven",p:["Me","levanto","a","las","siete"]},
 {en:"I like reading",p:["Me","gusta","leer"]},
 {en:"I never work on Sundays",p:["Nunca","trabajo","los","domingos"]},
