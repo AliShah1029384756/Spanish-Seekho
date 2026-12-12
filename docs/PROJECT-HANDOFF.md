@@ -1028,3 +1028,9 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - A1 Lesson 11 adjectives/descriptions quiz supports Roman Urdu, Urdu and English across all eight questions, options, explanations, score and completion feedback; headings and progress text are Roman Urdu-first.
 - Mocked quiz passed 8/8, completion/save path ran, and result switched to Urdu; inline script parsed.
 - SS-04 remains open for A1 Lessons 12–25, practice meanings, A2, human copy review and real browser switching.
+## SS-04 A1 Lesson 12 localization update — 12 December 2026
+
+- Repository service-worker cache is now **v139** (supersedes v138).
+- A1 Lesson 12 regular -AR/-ER/-IR verb quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, score and completion feedback; headings and progress text are Roman Urdu-first.
+- Mocked quiz passed 8/8, completion/save path ran, and result switched to Urdu; inline script parsed.
+- SS-04 remains open for A1 Lessons 13–25, practice meanings, A2, human copy review and real browser switching.
