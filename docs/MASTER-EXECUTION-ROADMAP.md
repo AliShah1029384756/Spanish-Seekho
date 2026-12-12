@@ -616,4 +616,4 @@ A1 course landing page now uses Roman Urdu-first headings and lesson labels; Les
 
 A1 course directory follow-up translated lesson card titles and progress/action labels into Roman Urdu; Lesson 1 remains the first action.
 
-Practice Studio Roman Urdu UI, localized feedback/summaries and larger action targets implemented; static/synthetic tests pending.
+Practice Studio Roman Urdu UI, localized feedback/summaries and larger action targets implemented; practice scripts parse and localized feedback hooks are present; physical touch/audio/live checks remain pending.
