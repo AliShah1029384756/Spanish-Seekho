@@ -94,3 +94,6 @@ html[dir="rtl"] .unit-state{text-align:left}
 .unit-card.next-lesson .unit-state{color:#805b1c}
 .unit-info .completion-status{display:block;margin-top:5px;color:#286b40;font-weight:700}
 .unit-info .next-lesson-status{display:block;margin-top:5px;color:#805b1c;font-weight:700}
+/* Keep long self-assessment dropdowns inside narrow phone layouts. */
+.task-list select{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+@media(max-width:480px){.task-list select{font-size:14px;padding:10px 9px}}
