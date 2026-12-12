@@ -20,6 +20,10 @@
     document.querySelectorAll(".es").forEach(el => {
       if (!el.hasAttribute("lang")) el.setAttribute("lang", "es");
     });
+    document.querySelectorAll(".urdu-text").forEach(el => {
+      el.setAttribute("lang", "ur");
+      el.setAttribute("dir", "rtl");
+    });
     const button = document.getElementById("languageButton");
     if (button) button.textContent = labels[language] + " ▾";
     document.querySelectorAll("[data-language-choice]").forEach(choice => {
