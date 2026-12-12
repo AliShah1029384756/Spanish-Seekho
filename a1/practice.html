@@ -23,7 +23,7 @@
 </style></head>
 <body><header class="topbar"><a class="brand" href="../index.html" aria-label="Spanish Seekho home"><img class="brand-logo" src="../assets/logo-horizontal.svg" alt="Spanish Seekho"></a><button class="lang-toggle" id="languageButton" type="button">Roman Urdu ▾</button></header>
 <main class="lesson-wrap">
-<div class="lesson-top"><span class="eyebrow">PRACTICE</span><h1>Apni <em>Spanish ki mashq karein.</em></h1><p class="muted">A1 lessons ke alfaaz aur jumlay yahan practice karein. Aap ki progress isi device par save hoti hai.</p></div>
+<div class="lesson-top"><span class="eyebrow">MASHQ</span><h1>Apni <em>Spanish ki mashq karein.</em></h1><p class="muted">A1 lessons ke alfaaz aur jumlay yahan practice karein. Aap ki progress isi device par save hoti hai.</p></div>
 <section class="learning-box" id="homePanel">
 <span class="eyebrow">MASHQ KE MODES</span><h2>Mashq ka tareeqa chunein</h2>
 <p class="practice-note" id="flashProgressNote"></p>
@@ -51,14 +51,14 @@
 <div class="score-pill" id="matchScore">0/6</div>
 <div class="match-grid" id="matchGrid"></div>
 <p id="matchFeedback" class="practice-note" aria-live="polite"></p>
-<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Naya round</button><button id="matchHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Naya round</button><button id="matchHome" type="button">Mashq ke modes</button></div>
 <p id="matchDone" class="quiz-result" hidden></p>
 </section>
 <section class="learning-box" id="listenPanel" hidden>
 <div class="score-pill" id="listenScore">0</div>
 <button type="button" class="listen-play" id="listenPlay">▶ Sunen</button>
 <div class="listen-opts" id="listenOpts"></div><p id="listenFeedback" class="practice-note" aria-live="polite"></p>
-<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Next</button><button class="primary-btn" id="listenRetry" type="button" hidden>Dobara koshish karein</button><button id="listenHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Agla</button><button class="primary-btn" id="listenRetry" type="button" hidden>Dobara koshish karein</button><button id="listenHome" type="button">Mashq ke modes</button></div>
 <p id="listenSummary" class="quiz-result" aria-live="polite" hidden></p>
 </section>
 <section class="learning-box" id="sentencePanel" hidden>
@@ -66,7 +66,7 @@
 <p class="muted" id="sentenceHint"></p>
 <div id="sentenceBank" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px"></div>
 <div id="sentenceBuilt" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px;padding:12px;border:1.5px dashed #e5e0d5;border-radius:12px"></div>
-<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Jawab check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Next</button><button class="primary-btn" id="sentenceRetry" type="button" hidden>Try again</button><button id="sentenceHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Jawab check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Agla</button><button class="primary-btn" id="sentenceRetry" type="button" hidden>Dobara koshish karein</button><button id="sentenceHome" type="button">Mashq ke modes</button></div>
 <p id="sentenceFeedback" class="quiz-result" aria-live="polite"></p>
 <p id="sentenceSummary" class="quiz-result" aria-live="polite" hidden></p>
 </section>
@@ -312,7 +312,7 @@ function sentenceMeaning(s){const m=SENTENCE_MEANINGS[s.en],lang=practiceLanguag
 
 if(activeLesson==="02"&&!PRACTICE_SENT.length){
  const sentenceButton=document.getElementById("startSentence");
- if(sentenceButton){sentenceButton.disabled=true;sentenceButton.innerHTML='<b>Sentence building</b><small>Is lesson mein jumle banana zaroori nahi — sounds par focus karein.</small>';}
+ if(sentenceButton){sentenceButton.disabled=true;sentenceButton.innerHTML='<b>Sentence building · Jumlay banayein</b><small>Is lesson mein jumlay banana zaroori nahi — pronunciation par focus karein.</small>';}
 }
 
 const FLASH_KEY="ss-practice-flash";
