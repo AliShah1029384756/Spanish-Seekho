@@ -886,3 +886,12 @@ The owner set the immediate priority: fix the real learner-facing homepage so a 
 
 
 **Continue-learning verification update:** Confirmed all six existing core progress keys against the six level index pages. A synthetic, read-only storage simulation passed four cases: no saved lesson progress keeps the card hidden; partial A1 progress links to the next lesson; a fully completed A1 core sequence links to the A1 course hub; and progress in both A1 and B1 selects the higher B1 pathway. The resume helper does not write to or migrate localStorage. This is a logic-level simulation, not browser/device QA.
+
+## UX/UI audit repair execution — 12 December 2026
+
+The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active evidence source for the learner-experience repair track. Do not repeat its completed audit. Implement findings in small batches and preserve existing routes, localStorage keys, the static HTML/CSS/vanilla-JS architecture and the service-worker update discipline.
+
+- **SS-01 — Word Explorer JavaScript syntax:** corrected the malformed HTML-escaping object in `tools/word-explorer.js` (the `escapeHTML` helper). The replacement restores `&amp;`, `&lt;`, `&gt;`, `&quot;` and `&#39;`. Commit: `5e397cf5c00a878b1f49c9dcaa2f19feb8ab4842`.
+- **Source verification:** fetched the committed file again; its blob SHA is `41391cd13485f64a42edcadcabc2f4d26907b39e`. JavaScript parse check passed using the JS runtime compiler.
+- **Not yet verified:** actual dictionary/translation network responses, browser interaction, deployed GitHub Pages behavior and live cache refresh. The commit lookup returned no push workflow runs, so deployment must not be claimed.
+- **Next repair:** SS-02 — make each homepage Practice Studio activity tile a working link and ensure the corresponding activity opens in the practice page. Inspect the practice page's actual mode IDs and URL handling before changing links.
