@@ -194,4 +194,13 @@ document.getElementById("sentenceCheck").onclick=()=>{const s=S[Si];const ok=bui
 document.getElementById("sentenceNext").onclick=()=>{if(Si+1>=S.length){show(home);return}Si++;rS()};document.getElementById("sentenceHome").onclick=()=>show(home);
 
 updateHomeNote();
+
+// Open the activity requested by a homepage Practice Studio link.
+const requestedMode = {
+  "#flash": "startFlash",
+  "#matching": "startMatch",
+  "#listening": "startListen",
+  "#sentence": "startSentence"
+}[window.location.hash];
+if (requestedMode) document.getElementById(requestedMode)?.click();
 </script><script src="app-shell.js"></script></body></html>
