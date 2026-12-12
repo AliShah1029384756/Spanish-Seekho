@@ -296,3 +296,42 @@
     // Continue remains available through the existing saved-completion fallback.
   }
 })();
+
+
+// Add a compact three-step orientation bar to long lesson pages without hiding or rewriting content.
+(() => {
+  if (!/\/(?:a1|a2|b1|b2|c1|c2)\/lesson-\d+\.html$/i.test(location.pathname)) return;
+  const wrap = document.querySelector(".lesson-wrap");
+  const intro = wrap?.querySelector(".lesson-top");
+  if (!wrap || !intro || wrap.querySelector(".lesson-stepbar")) return;
+  const sections = Array.from(wrap.querySelectorAll("section.learning-box"));
+  if (sections.length < 3) return;
+  const learnTarget = sections[0];
+  const quizNode = wrap.querySelector("#quiz, .quiz-area, #quizBox");
+  const quizTarget = quizNode?.closest("section.learning-box") || sections[sections.length - 1];
+  const listenTarget = sections.find((section, index) => index > 0 && section !== quizTarget && section.querySelector("[data-say], [data-speak]")) || sections.find((section, index) => index > 0 && section !== quizTarget) || sections[1];
+  const targets = [learnTarget, listenTarget, quizTarget];
+  if (new Set(targets).size !== 3) return;
+  const ids = ["lesson-step-learn", "lesson-step-listen", "lesson-step-quiz"];
+  targets.forEach((target, index) => { if (!target.id) target.id = ids[index]; });
+  let language = "roman";
+  try { language = localStorage.getItem("ss-language") || "roman"; } catch (_) {}
+  const labels = language === "urdu"
+    ? ["سیکھیں", "سنیں", "کوئز"]
+    : language === "english"
+      ? ["Learn", "Listen", "Quiz"]
+      : ["Seekhein", "Sunein", "Quiz"];
+  const nav = document.createElement("nav");
+  nav.className = "lesson-stepbar";
+  nav.setAttribute("aria-label", language === "urdu" ? "سبق کے مراحل" : "Lesson steps");
+  nav.innerHTML = targets.map((target, index) =>
+    '<a href="#' + target.id + '"' + (index === 0 ? ' aria-current="step"' : '') + '><span>' + (index + 1) + '</span><b>' + labels[index] + '</b></a>'
+  ).join("");
+  intro.insertAdjacentElement("afterend", nav);
+  nav.addEventListener("click", event => {
+    const link = event.target.closest("a[href^='#']");
+    if (!link) return;
+    nav.querySelectorAll("a").forEach(item => item.removeAttribute("aria-current"));
+    link.setAttribute("aria-current", "step");
+  });
+})();
