@@ -1335,3 +1335,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Cache:** service-worker cache advanced from v114 to v115. The existing index and shared stylesheet paths were already precached.
 - **Source verification:** all six inline scripts parse; each uses its correct existing progress key; card counts match the existing index inventory; shared CSS and cache v115 are present. A synthetic DOM/localStorage simulation passed on all six levels: saved Lessons 01 and 07 receive completion states and Lesson 02 is selected as the first unfinished next step. Real browser rendering, physical-device/mobile and live deployment remain pending.
 - **Status:** source implementation committed on the repair branch; not deployed or live-verified.
+### SS-08 — P1 — Homepage quick-quiz feedback and retry
+
+- **Source finding:** the homepage quick quiz did not visually identify the selected/correct answer; the correct option was fixed first and every answer became disabled without a retry control.
+- **Repair:** shuffled the three answer buttons on initial load and on retry; a checked response now gives the correct option a clear green state and a wrong selection a red state; added a translated retry button in Roman Urdu, Urdu and English. Existing `quiz1` completion is still saved only after a correct answer, using the unchanged `ss-completed` key.
+- **Accessibility:** disabled answer text remains full-strength; answer feedback continues to use the existing `aria-live` region.
+- **Cache:** service-worker cache advanced from v115 to v116; homepage/app.js/styles.css were already precached.
+- **Source verification:** `app.js` parses; a synthetic DOM test passed wrong-answer highlighting, correct-answer highlighting, retry reset, correct-answer persistence and all three retry translations. Browser rendering and live verification remain pending.
+- **Status:** source implementation committed on the repair branch; not deployed or live-verified.
