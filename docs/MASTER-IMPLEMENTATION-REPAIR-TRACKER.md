@@ -1343,3 +1343,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Cache:** service-worker cache advanced from v115 to v116; homepage/app.js/styles.css were already precached.
 - **Source verification:** `app.js` parses; a synthetic DOM test passed wrong-answer highlighting, correct-answer highlighting, retry reset, correct-answer persistence and all three retry translations. Browser rendering and live verification remain pending.
 - **Status:** source implementation committed on the repair branch; not deployed or live-verified.
+### SS-17 — P2 — Duplicate A1 lesson speech handlers
+
+- **Source finding:** the shared `a1/app-shell.js` captures clicks on `[data-say]` and invokes the configured Spanish speech engine, while A1 Lessons 01–11 also attached a second local speech listener to the same buttons. One tap could therefore start two competing utterances.
+- **Repair:** removed the redundant page-level listeners from A1 Lessons 01–11. The shared app-shell remains the single handler and retains its es-ES voice selection, playback state and error handling. Speech buttons and their `data-say` text remain unchanged.
+- **Scope check:** source search identified the 11 duplicated lesson handlers; A1 practice and assessment use the shared speech function as a guarded fallback rather than a second `data-say` listener.
+- **Cache:** service-worker cache advanced from v117 to v118; all 11 lesson routes were already precached.
+- **Source verification:** all 11 lesson inline scripts parse; each still loads `app-shell.js` and retains its `data-say` controls; none retains a local `[data-say]` click handler. Actual audible output on Android remains unverified.
+- **Status:** source implementation committed on the repair branch; not deployed or live-verified.
