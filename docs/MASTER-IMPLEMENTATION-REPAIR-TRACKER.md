@@ -1464,3 +1464,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** shared course CSS now makes `.task-list select` full-width, max-width 100%, min-width 0 and border-box; narrow-phone font/padding are slightly reduced while retaining readable 14 px text.
 - **Source verification:** all four dropdowns are inside `.task-list`; the CSS rule constrains width. Cache advanced one version. The reported 360 px visual layout still needs browser/device confirmation.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-18 — P2 — Long lesson orientation bar
+
+- **Source finding:** lesson pages run for several phone screens without a clear sense of position or a quick way to reach listening/practice and quiz sections.
+- **Repair:** the shared lesson shell now adds a compact three-step sticky anchor bar (Seekhein, Sunein, Quiz) to core lesson routes A1–C2. It detects the first teaching section, a later section with audio controls, and the quiz section; it adds stable in-page IDs only where missing. Existing lesson content, quiz IDs, URLs and progress logic are untouched. Labels follow the saved Roman Urdu/Urdu/English preference.
+- **Source verification:** pending representative six-level target mapping and syntax checks. Cache advanced one version. Actual scroll/touch behavior and all 144+ lesson layouts remain pending browser/device verification.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
