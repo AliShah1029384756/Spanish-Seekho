@@ -955,3 +955,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-04 A1 landing page:** Main heading, progress labels, lesson directory and section headings now use simple Roman Urdu. Lesson 1 remains the primary action and all links/progress keys are preserved. Static checks pending.
 
 A1 course directory labels now use Roman Urdu-first wording for lessons, progress, and completion status; Lesson 1 remains primary.
+
+**Practice Studio update:** Roman Urdu-first mode labels and instructions; localized Listening and Sentence Building feedback/summaries; sentence hints include Roman Urdu/Urdu support; practice controls have larger touch targets. Existing storage keys and lesson filters preserved. Syntax/interaction tests pending.
