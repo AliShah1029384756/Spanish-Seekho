@@ -961,3 +961,10 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Repository service-worker cache is now **v127** (supersedes v126).
 - Homepage matching cards now pair the English mode name with the familiar Urdu/Roman Urdu wording; the A1 Practice Studio mode card now says 'Matching · Jor milayein' and describes pairing Spanish words with meanings.
 - Source strings updated in homepage `app.js` and `a1/practice.html`; rendered language-switch and tap-through checks remain pending.
+## SS-04 first A1 Roman Urdu localization update — 12 December 2026
+
+- Repository service-worker cache is now **v128** (supersedes v127).
+- A1 course entry and first lesson headings/instructions are more Roman Urdu-first. Lesson 01 quiz questions, options, explanations, status, result and completion message now switch between Roman Urdu, Urdu and English; answer selections survive language changes.
+- Lesson 01 dialogue/phrase meanings include Roman Urdu support. A1 Practice page mode labels and key controls/feedback are Roman Urdu-first. Existing lesson and flashcard progress keys are unchanged.
+- Source checks: app.js, app-shell.js, Lesson 01, practice and A1 index scripts parse; CSS braces balanced. Mocked six-question quiz passed, saved through the existing key, then switched to Urdu without losing answers.
+- **SS-04 remains open:** other A1 lesson content, full practice meanings, remaining course titles, and A2 still need localization and review. Real browser language switching and human copy review remain pending.
