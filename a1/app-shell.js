@@ -1,6 +1,24 @@
 (() => {
   const labels = { roman: "Roman Urdu", urdu: "اردو", english: "English" };
   const valid = ["roman", "urdu", "english"];
+
+  // Remember the most recently opened lesson without changing completion data.
+  // This single key lets the homepage resume the learner's actual last activity.
+  (() => {
+    const match = location.pathname.match(/\/(a1|a2|b1|b2|c1|c2)\/lesson-(\d{2})\.html$/i);
+    if (!match) return;
+    const level = match[1].toUpperCase();
+    const lesson = Number(match[2]);
+    const totals = { A1: 25, A2: 23, B1: 24, B2: 24, C1: 24, C2: 24 };
+    if (!totals[level] || lesson < 1 || lesson > totals[level]) return;
+    const heading = document.querySelector("main h1");
+    const title = heading ? heading.textContent.replace(/\s+/g, " ").trim().replace(/[.!?]+$/, "") : "";
+    try {
+      localStorage.setItem("ss-last-lesson", JSON.stringify({ level, lesson, title }));
+    } catch (_) {
+      // Continue to work normally if storage is unavailable or full.
+    }
+  })();
   const shellCopy = {
     roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" },
     urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", progress: "پیش رفت", language: "زبان" },
