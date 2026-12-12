@@ -1302,3 +1302,27 @@ This overlay does not create duplicate work for existing MIR items. Reconcile th
 
 
 **Continue-learning verification update:** Confirmed all six existing core progress keys against the six level index pages. A synthetic, read-only storage simulation passed four cases: no saved lesson progress keeps the card hidden; partial A1 progress links to the next lesson; a fully completed A1 core sequence links to the A1 course hub; and progress in both A1 and B1 selects the higher B1 pathway. The resume helper does not write to or migrate localStorage. This is a logic-level simulation, not browser/device QA.
+---
+
+## 14. Independent UX audit — controlled repair log (12 December 2026)
+
+Source: owner-provided **Spanish Seekho UX/UI and functional audit** dated 12 December 2026 (18 sections; local repository snapshot at commit 8cded06). Its testing limitations remain in force: no live Pages access, physical Android device, audible TTS check, real dictionary-service validation, screen-reader run or learner study was completed by that reviewer.
+
+### SS-01 — P0 — Word Explorer JavaScript parse failure
+
+- **Source finding:** `tools/word-explorer.js`, `escapeHTML()`, malformed quote mapping prevented the entire script from parsing.
+- **Repair:** restored the five HTML entities (`&amp;`, `&lt;`, `&gt;`, `&quot;`, `&#39;`).
+- **Evidence:** source parsed successfully with `new Function()` on the repaired script. Committed on this repair branch; external dictionary/translation services and live browser behavior remain unverified.
+- **Status:** source fix committed; runtime/service/live verification pending.
+
+### SS-02 — P1 — Homepage Practice Studio tiles were decorative
+
+- **Source finding:** four homepage practice cards were non-interactive `article` elements even though they looked tappable.
+- **Repair:** converted each card into a semantic link targeting its matching activity on `a1/practice.html` with a URL fragment (`#flash`, `#matching`, `#listening`, `#sentence`). The practice page now reads the fragment and starts the requested mode using its existing start control. Existing activity logic and progress storage are unchanged. Link cards receive visible hover/focus affordances.
+- **Cache:** app-shell cache version advanced from `spanish-seekho-v113` to `spanish-seekho-v114`; existing precache paths already include the homepage, stylesheet and A1 practice page.
+- **Source verification:** pending automated route/fragment checks and browser interaction test in this batch.
+- **Status:** implementation prepared on the repair branch; do not treat as deployed or live-verified.
+
+### Next queue
+
+Continue with SS-03 (visible completed-lesson states) after checking all six level index progress-key schemas. Then address SS-05/SS-07 as a coherent A1 learning-to-practice loop, followed by the A1-first Roman Urdu and pronunciation work. Keep SS-04 language scope incremental; do not claim whole-site translation coverage.
