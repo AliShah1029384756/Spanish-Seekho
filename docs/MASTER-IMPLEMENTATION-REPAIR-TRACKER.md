@@ -1406,3 +1406,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** the shared navigation now labels the item “Practice · A1” (and “مشق · A1” in Urdu) when the learner is on A2–C2 pages. A1 retains the simple “Practice” label. The destination and existing practice deck are unchanged.
 - **Source verification:** shared shell parses; label selection is based on the existing `inLaterLevel` path check; cache advanced one version. Physical-device visual verification remains pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-20 — P2 — Matching mode name aligned with the homepage
+
+- **Source finding:** homepage called the activity “Jor milayein” while the A1 Practice Studio called it only “Matching”.
+- **Repair:** practice mode now displays “Matching · Jor milayein” and a short Roman Urdu instruction, retaining the existing `startMatch` control and activity behavior.
+- **Source verification:** exact mode ID and handler are unchanged; the visible name contains both labels. Cache advanced one version. Browser/mobile verification remains pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
