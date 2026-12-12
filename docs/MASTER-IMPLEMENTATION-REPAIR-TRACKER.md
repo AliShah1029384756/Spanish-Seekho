@@ -1391,3 +1391,23 @@ Repository `main` now contains service-worker cache **v117**. This supersedes th
 ### Deployment checkpoint — after SS-08 source change
 
 Repository `main` now contains service-worker cache **v118**. This supersedes v117 as the current source version. Public propagation, browser rendering and the homepage/lesson quiz interaction sequence remain unverified.
+
+### SS-06 — Phrase-level Castilian /θ/ pronunciation consistency (12 December 2026)
+
+- **Status:** Targeted source corrections committed across A1/A2; source scan of changed pages passed; browser, device and native-speaker review pending. Do not mark the whole pronunciation programme complete.
+- **Audit basis:** The original UX audit identifies Hola with a sounded h on the homepage, a Roman Urdu /θ/ cue paired with Urdu س for gracias, inconsistent Urdu ث/تھ for Spain /θ/, and incorrect stress in propietario. The earlier SS-06 batch already corrected the homepage/Lesson 01 silent-h cue, A1 Lesson 06 zumo and gracias, and Spain Housing propietario.
+- **Policy applied:** Follow docs/PRONUNCIATION-NOTATION-POLICY.md: Roman Urdu th is compared with English think; Urdu تھ is only a labelled approximation because Urdu has no exact equivalent; do not use ث as an unqualified /θ/ guide because Urdu readers may read it as /s/. Do not mechanically replace all occurrences in ordinary Urdu prose.
+- **Additional exact phrase corrections in this batch:**
+  - A1 Lesson 20: آثے → آتھے for hace.
+  - A2 Lesson 03: پارثیال → پار تھیال for parcial.
+  - A2 Lesson 04: corrected the Urdu approximation for funciona / acondicionado to use تھ consistently with the Roman THY cues.
+  - A2 Lesson 07: corrected Urdu spellings for cita, centro, cabeza, hace, despacio, necesito, receta and farmacia (11 exact replacements).
+  - A2 Lesson 08: corrected apetece and cabeza (2 exact replacements).
+  - A2 Lesson 09: corrected estación and centro (3 exact replacements across repeated phrases).
+- **Commits:** A1 L20 983ddc2c657b1b3df81c6e79badd04aafbcd2197; A2 L03 2b0837d45ecc3f893a884d8effaba4e67cf1a3d9; A2 L04 6ef6f4850a256e51e0e61b8908d093203d61cb9c; A2 L07 7906fe5cfb9f3d579f9ec6bf3446533d00d7d381; A2 L08 42d5b65714c734793a69a5fc134b09e475639a80; A2 L09 2a3f896488367fcccb6d9b4983aa521899392eac; service worker c51a2dd030aa76da03e8f9d4a24b521d3532e222.
+- **Verification:** Re-fetched all six edited lesson files after commit. No ث remains in those six pages; each exact phrase was changed only where the identified Spanish /θ/ sound occurs. Existing Spanish phrase text and data-say audio values were left unchanged. Service-worker cache advanced from v118 to **v119**.
+- **Still open:** A1/A2 full pronunciation consistency review (including other sound families), review by Urdu-speaking learners/native Spanish speakers, and actual-device testing with a Spanish voice. The existing policy is the reference for subsequent corrections. Public deployment/activation of v119 remains unverified.
+
+### Deployment checkpoint — after SS-06 pronunciation consistency batch
+
+Repository main now contains service-worker cache **v119**. This supersedes v118 as the current source cache version. Public propagation, installed-client cache activation, and real-device audio/pronunciation review remain unverified.
