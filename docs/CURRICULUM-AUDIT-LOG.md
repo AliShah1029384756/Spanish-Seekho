@@ -944,3 +944,19 @@ No browser automation wallet or paid testing service was used. The current web r
 - JavaScript parse check passed; source confirms the normalizer targets all `.brand` elements and skips those already using `.brand-logo`. This is a source-level implementation check, not visual browser/device verification.
 
 - Follow-up navigation check found that the saved language preference was applied before the dynamically created mobile navigation existed. Added a second `applyLanguage()` after navigation creation so the first render now uses the saved Roman Urdu/Urdu/English labels immediately. Bumped the service-worker cache again to `spanish-seekho-v111` to include this final shell change. Syntax check passed.
+
+
+## UX-AUDIT-02 — Homepage learner review and targeted refinements (12 December 2026)
+
+**Evidence:** Project owner completed a full homepage review on desktop and mobile from the perspective of a Pakistani beginner. Findings: English-heavy feature headings, unnatural “Spain Life scenarios” wording, crowded mobile header, unclear browser-audio quality, a basic one-question check, flat level-card hierarchy, oversized mobile hero illustration, ambiguous practice CTA, inconsistent Roman Urdu spellings, long word-card layout and limited returning-learner warmth.
+
+### Triage and implementation
+
+- **Implemented:** Roman Urdu-first labels for the A1 practice area and its four modes; “Spain ki rozmarrah zindagi ke halaat”; “Spanish alfaaz ki talaash”; practice CTA now says “Mashq ke tareeqe dekhein” because it scrolls to the overview rather than starting an activity.
+- **Implemented:** upfront phone/browser audio and device-variation notice; tighter mobile header, shorter hero illustration, and consistent two-column display for all five word cards.
+- **Preserved:** Urdu/English dictionaries, destinations, routes, ss-language, ss-completed, lesson progress keys, es-ES speech and PWA behavior.
+- **Deferred:** meaningful multi-question check and stronger feedback; A1–C2 progression hierarchy; systematic Roman Urdu spelling review; compact/expandable word cards; real-device verification of Continue Learning.
+
+### Acceptance status
+
+Source checks and deployment checks are pending. Physical Android layout, browser TTS quality, audio voice availability, interaction and deployed/live rendering are not yet verified; no runtime pass is claimed.
