@@ -1375,3 +1375,10 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Source verification:** practice-page JavaScript parses; controls, empty-answer guard, score summaries, missed-item lists and retry handlers are present; cache v122 is set.
 - **Remaining work:** synthetic/browser interaction for full rounds, audio output, mobile touch/keyboard and live deployment remain pending. Matching and all other practice feedback need a broader learner-language/accessibility pass.
 - **Status:** source implementation committed on the repair branch; SS-07 remains partially open pending runtime verification and broader feedback review.
+### SS-04 — P1 — Roman Urdu-first A1 content pilot
+
+- **Source finding:** the Roman Urdu homepage led into English headings, dialogue instructions and quiz questions in A1 Lesson 1. The language selector correctly discloses that it does not translate lesson content; this repair does not misrepresent it as a whole-site translator.
+- **Repair:** A1 Lesson 1 now declares `ur-Latn` as its default document language; its title, section headings, instructions, pronunciation note, self-check and six quiz questions/options/explanations are in simple Roman Urdu. Spanish examples and English glosses remain available as bilingual support. Existing answer keys, quiz count, pass threshold, completion key and practice link are unchanged.
+- **Source verification:** inline JavaScript parses; all six quiz items remain; the prior English quiz question strings are absent; Lesson 1 practice link remains present; cache v123 is set.
+- **Remaining work:** this is the A1 Lesson 1 pilot only. Review and convert A1 Lessons 02–25 incrementally, then A2. The language picker still does not translate lesson bodies; Urdu-script coverage, RTL and device checks remain separate.
+- **Status:** pilot source correction committed on the repair branch; SS-04 remains open.
