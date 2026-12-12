@@ -1390,3 +1390,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Localization:** Continue message now names the level and lesson in Roman Urdu, Urdu and English.
 - **Source verification:** pending syntax and synthetic selection tests. Cache advanced one version so offline users receive the shared-shell update.
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+### SS-10 — P2 — Homepage Progress destination now shows actual progress
+
+- **Source finding:** the mobile navigation item labelled Progress sent users to the level-card list/progress text rather than a consolidated progress view.
+- **Repair:** added a homepage Progress section with six level summaries (completed core lessons, percentage bar and next unfinished lesson/course link), plus a known-word count from the existing `ss-practice-flash` key and the homepage Quick Check state from `ss-completed`.
+- **Navigation:** homepage bottom navigation now targets `#progress`; the shared course/lesson navigation points to the homepage Progress section. No account, server or new progress schema is required.
+- **Localization:** section heading, descriptions and dynamic progress labels are available in Roman Urdu, Urdu and English.
+- **Preservation:** existing lesson completion and flashcard-known keys remain read-only; the existing Continue card still uses `ss-last-lesson`.
+- **Source verification:** pending syntax and synthetic progress-render tests. Cache advanced one version for the new homepage and shared-shell code.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
