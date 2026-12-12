@@ -1397,5 +1397,5 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Navigation:** homepage bottom navigation now targets `#progress`; the shared course/lesson navigation points to the homepage Progress section. No account, server or new progress schema is required.
 - **Localization:** section heading, descriptions and dynamic progress labels are available in Roman Urdu, Urdu and English.
 - **Preservation:** existing lesson completion and flashcard-known keys remain read-only; the existing Continue card still uses `ss-last-lesson`.
-- **Source verification:** pending syntax and synthetic progress-render tests. Cache advanced one version for the new homepage and shared-shell code.
-- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+- **Source verification:** homepage `app.js` and shared `a1/app-shell.js` parse; synthetic rendering produced all six level cards, A1 Lesson 03 and B2 Lesson 04 next links for seeded progress, deduplicated three known words from four stored entries, and displayed the saved Quick Check completion. Homepage and shared-shell nav targets were source-checked; cache v125 is present. Real browser rendering and live/device verification remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
