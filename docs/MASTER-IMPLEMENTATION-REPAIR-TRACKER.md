@@ -1481,3 +1481,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** Lesson 02 URL, five-question quiz, answer keys, 4/5 pass threshold, `ss-a1-done` completion key and existing full practice deck remain unchanged. Lesson 01 entries also gained Roman Urdu/Urdu meaning fields.
 - **Source verification:** Lesson 02 and practice inline scripts parse; Lesson 02 remains five questions with its existing 4/5 pass threshold and `ss-a1-done` completion key; the lesson-specific link is present. Synthetic deck checks confirm eight unique Lesson 02 examples and eight unique Lesson 01 entries, no Sentence Building prompts for Lesson 02, and correct Roman Urdu/Urdu/English meaning selection. Cache v136 is present. Browser/audio/mobile/live checks remain pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-07 — A1 Matching feedback follow-up
+
+- **Source finding:** Matching previously relied on colour-only correct/wrong states and had no live textual feedback.
+- **Repair:** each correct pair now receives a visible ✓ prefix and is disabled; incorrect pairs briefly show ✗ and reset to their original labels. A live region announces correct pairs, wrong attempts and round completion in Roman Urdu, Urdu or English. The score and six-pair round behavior are unchanged.
+- **Source verification:** pending script syntax and synthetic matching interaction test. Cache advanced one version. Touch/audio/browser/live checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
