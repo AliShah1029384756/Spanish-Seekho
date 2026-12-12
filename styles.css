@@ -149,3 +149,18 @@ button,a{-webkit-tap-highlight-color:transparent}
 .audio-note{margin:12px 2px 0;color:var(--muted);font-size:11px;line-height:1.65}
 @media(max-width:760px){.topbar{gap:8px;padding-left:14px;padding-right:14px}.topbar .brand{min-width:0;flex:0 1 auto}.topbar .brand-logo{width:min(146px,34vw);max-height:34px}.top-actions{flex:0 0 auto;gap:5px}.top-actions .lang-toggle{white-space:nowrap;padding:8px 9px;font-size:10px;min-height:36px}.hero{gap:17px;padding-bottom:22px}.hero-art{height:185px}.word-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.word-card:last-child{grid-column:auto}}
 @media(max-width:360px){.topbar{padding-left:10px;padding-right:10px;gap:5px}.topbar .brand-logo{width:112px}.top-actions .lang-toggle{padding:7px 7px;font-size:9px}}
+
+/* Compact learner progress screen */
+.progress-overview{scroll-margin-top:88px}
+.progress-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.progress-level-card{padding:17px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.progress-level-head{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.progress-level-head strong{font-size:17px;color:var(--green)}
+.progress-level-head span{font-size:11px;color:var(--muted)}
+.progress-level-card .progress-track{height:7px;margin:13px 0 10px}
+.progress-level-card>a{display:inline-flex;min-height:36px;align-items:center;gap:6px;color:var(--green);font-size:12px;font-weight:700;text-decoration:none}
+.progress-level-card>a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.progress-extra{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:16px;padding:14px 17px;background:#f1f4ec;border-radius:12px}
+.progress-extra p{margin:0;color:#43574a;font-size:12px;font-weight:600}
+@media(max-width:760px){.progress-overview-grid{grid-template-columns:1fr 1fr;gap:9px}.progress-level-card{padding:13px}.progress-level-head{align-items:flex-start;flex-direction:column;gap:4px}.progress-extra{display:block}.progress-extra p+p{margin-top:8px}}
+@media(max-width:380px){.progress-overview-grid{grid-template-columns:1fr}}
