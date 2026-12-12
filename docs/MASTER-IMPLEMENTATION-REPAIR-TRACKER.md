@@ -1366,3 +1366,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Source verification:** practice, Lesson 1 and A1 index scripts parse; the scoped deck contains eight mapped Lesson 1 phrases and two Lesson 1 sentence patterns; index-to-lesson and lesson-to-practice links are present; cache v121 is set.
 - **Remaining work:** lesson-specific tagging and entry links for A1 Lessons 02–25 remain open. Real browser interaction, offline fragment navigation and live verification remain pending.
 - **Status:** first A1 learning-loop slice committed on the repair branch; SS-05 remains partially open.
+### SS-07 — P1 — A1 Practice Studio feedback and round completion (partial)
+
+- **Flashcards:** added a Listen control that uses the existing shared Spanish speech handler.
+- **Listening:** tracks missed Spanish words; adds visible ✓/✗ text alongside colour states; shows a round score and the words to review; offers a retry action rather than silently returning to the mode menu.
+- **Sentence building:** an empty Check now prompts the learner to select words and does not score or advance the round. Completed rounds show a score and missed sentence prompts, with a retry action.
+- **Preservation:** existing flashcard-known key `ss-practice-flash`, lesson progress keys and the four activity modes remain unchanged. Lesson-specific filtering from SS-05 remains supported.
+- **Source verification:** practice-page JavaScript parses; controls, empty-answer guard, score summaries, missed-item lists and retry handlers are present; cache v122 is set.
+- **Remaining work:** synthetic/browser interaction for full rounds, audio output, mobile touch/keyboard and live deployment remain pending. Matching and all other practice feedback need a broader learner-language/accessibility pass.
+- **Status:** source implementation committed on the repair branch; SS-07 remains partially open pending runtime verification and broader feedback review.
