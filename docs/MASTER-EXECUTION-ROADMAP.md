@@ -592,3 +592,5 @@ SS-18 lesson orientation bar added through shared shell; syntax and six-level re
 A1 Lesson 02 has a Roman Urdu-first content pilot and lesson-specific practice slice; syntax and synthetic deck/localization checks pass. Real browser/audio/mobile/live checks remain pending.
 
 A1 Matching feedback now has visible symbols and localized live text; synthetic six-pair interaction tests pass; physical touch/live checks remain pending.
+
+A1 Lesson 03 Roman Urdu and lesson-specific practice slice implemented; static/synthetic checks pending.
