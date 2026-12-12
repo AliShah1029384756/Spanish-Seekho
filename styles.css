@@ -96,6 +96,8 @@ footer .brand-logo{object-fit:contain}
 .step-card p,.feature-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
 .practice-section{padding-top:15px}
 .practice-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.practice-grid>a.feature-card{display:block;color:inherit;text-decoration:none;cursor:pointer;transition:border-color .16s ease,background-color .16s ease}
+@media(hover:hover){.practice-grid>a.feature-card:hover{border-color:var(--green);background:#f8fbf6}}
 .feature-card>span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#edf3e8;color:var(--green);font-size:18px;font-weight:800}
 .practice-section .section-heading{align-items:center}
 .dark-link{color:var(--green)}
