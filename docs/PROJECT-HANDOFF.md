@@ -914,3 +914,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-11:** shared mobile navigation now clearly labels the A1 practice destination as “Practice · A1” on A2–C2 pages, with the Urdu equivalent. A1 label and route remain unchanged. Source syntax verified; physical-device and live verification pending.
 
 **SS-20:** Matching mode now uses the shared learner-facing name “Matching · Jor milayein” with a Roman Urdu instruction. Existing activity ID and behavior are unchanged; source check passed, browser/live verification pending.
+
+**SS-12:** Word Explorer header and footer now use the existing horizontal logo image instead of clipped text spans. CSS gives the image a visible size; the asset was already cached offline. Source check passed; visual/device/live verification pending.
