@@ -1358,3 +1358,18 @@ A cache-busted public fetch now returns `spanish-seekho-v114`, and the live home
 ### Deployment propagation checkpoint — 12 December 2026
 
 A cache-busted public request now returns service-worker **v115**. The repository has advanced to **v116** after the targeted SS-06 page corrections. Treat SS-03 as deployed at the cache-version level, but do not claim the SS-06 page changes are live until public `sw.js` returns v116 and the changed pages are fetched. Browser interactions and real-device testing remain open.
+
+
+### SS-17 — Remove duplicate A1 speech handlers (12 December 2026)
+
+- **Status:** Source fix committed; duplicate-handler scan passed for the affected A1 pages; live browser/TTS verification pending.
+- **Finding confirmed:** The shared `a1/app-shell.js` already delegates clicks on `[data-say]` to the common `speakSpanish()` implementation (Spain-oriented voice selection, cancellation of prior speech, speaking-state feedback and fallback handling). A1 Lessons 01–11 and Spain Transport also attached a second page-local click handler that independently created and spoke a new utterance. This could make one tap trigger two competing speech requests.
+- **Change:** Removed only the duplicate page-local `[data-say]` listeners from `a1/lesson-01.html` through `a1/lesson-11.html` and `a1/spain-transport.html`. Kept all phrase buttons, `data-say` text, lesson quiz code, completion storage and the shared audio handler unchanged. Lessons 12–25 and the other checked A1 Spain Life/review pages did not contain this duplicate pattern and were left untouched.
+- **Commits:** L01 `3ddd023d462b5ae8729de04eb5d8f4e053cbcebe`; L02 `053373bd5aa8ece1ebb80780d9b348605426caf5`; L03 `d7a20b1e4137f9c21ad12503574ad4ed089b8ac9`; L04 `eb003d506ac31d67790750af15048cd0a94d0f85`; L05 `708112ccb6041ed5a8c4c6b2da2e29a76f6e1b25`; L06 `cf6a505a15688466e1e6329785c77b5b22d42461`; L07 `f7bd2e7ea3eaa03d71a5f6b6596eff7667bf282d`; L08 `aa5dff4fe16b97124c7c37d8b4c8bf5766c0ea68`; L09 `dc5e22d480b876c8f688075f84e85fda03292b90`; L10 `24d6c499c853666bea2f21db15b7e60ad3f76f3f`; L11 `5c41dd3d3d2c415d76fcec88484bf3b5a8d10c97`; Spain Transport `f31a66a2fb35c26944bcc93dcf3482a9512bc45d`.
+- **Cache:** Advanced the service-worker cache from v116 to **v117** so installed clients can receive the updated lesson/module HTML. Service-worker commit: `15a93c5900389cdb51463850c423791cdc957e45`.
+- **Verification:** Re-fetched and inspected the source before each edit; each duplicate listener was isolated and removed without changing the surrounding quiz/completion script. Checked all 25 A1 lesson pages for the duplicate `[data-say]` listener pattern: only Lessons 01–11 had it. Checked A1 Spain Life and review/project/assessment/readiness pages: only Spain Transport had the duplicate. All affected pages retain the shared `app-shell.js` reference.
+- **Limitations:** This is source-level verification, not a real browser/device test. One tap still needs to be tested on an Android browser with an available Spanish voice; verify that one utterance plays and that the shared speaking indicator clears. Do not mark SS-17 fully closed until that test and the live v117 deployment are confirmed.
+
+### Deployment checkpoint — after SS-17 source change
+
+Repository `main` now contains service-worker cache **v117**. This supersedes the earlier v116 checkpoint as the current source version. Public propagation, service-worker activation on an existing installation, and actual one-tap audio playback remain unverified.
