@@ -886,3 +886,15 @@ The owner set the immediate priority: fix the real learner-facing homepage so a 
 
 
 **Continue-learning verification update:** Confirmed all six existing core progress keys against the six level index pages. A synthetic, read-only storage simulation passed four cases: no saved lesson progress keeps the card hidden; partial A1 progress links to the next lesson; a fully completed A1 core sequence links to the A1 course hub; and progress in both A1 and B1 selects the higher B1 pathway. The resume helper does not write to or migrate localStorage. This is a logic-level simulation, not browser/device QA.
+---
+
+## Independent UX audit repair track — 12 December 2026
+
+The owner supplied the complete 18-section **Spanish Seekho UX/UI and functional audit** (12 December 2026). It covers homepage UX, first-time and returning learner journeys, language support, mobile/accessibility, technical reliability and 24 prioritized findings (SS-01–SS-24). Its limitations are retained: local Chromium simulation only; no live Pages, physical Android, audible TTS, screen reader, PWA-install or real-learner sign-off.
+
+A controlled repair branch, `fix/word-explorer-syntax-2026-12-12`, is being used so `main` remains untouched until review/merge.
+
+- **SS-01:** repaired the `escapeHTML()` entity map in `tools/word-explorer.js`. JavaScript parse validation passed with `new Function()`. External dictionary services and browser runtime remain untested.
+- **SS-02:** homepage Practice Studio cards are being converted to direct semantic links for Flashcards, Matching, Listening and Sentence Building. `a1/practice.html` opens the requested activity from its URL fragment; shared CSS adds link hover/focus affordances. Cache version advances to v114.
+
+The source changes are not a deployment claim. Browser interaction, cache update, live Pages and Android verification remain separate gates. Next: SS-03 visible lesson completion across all six level indexes, after cross-checking the existing progress keys and card structures.
