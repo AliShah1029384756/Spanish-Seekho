@@ -7,7 +7,7 @@ const words=[
 ];
 const copy={
  roman:{
-  wordExplorerLink:"Alfaaz ki talaash ↗",continueEyebrow:"AAP KA AGLA QADAM",continueProgress:"Aap ne {done} mein se {total} lessons complete kiye. Agla lesson kholein.",continueDone:"Aap ne {level} ke tamam core lessons complete kar liye hain. Course page par closing activities dekhein.",continueAction:"Continue →",heroEyebrow:"PAKISTAN KE LIYE FREE SPANISH LEARNING",headline:"Spanish seekhna<br><em>ab asaan hai.</em>",intro:"Bilkul zero se shuru karein. Roman Urdu mein samjhein, Urdu aur English support ke saath rozmarrah Spanish seekhein.",start:"A1 se shuru karein",explorePractice:"Mashq ke tareeqe dekhein",trustLine:"Free core learning · Roman Urdu first · Pakistan ke liye",
+  wordExplorerLink:"Alfaaz ki talaash ↗",continueEyebrow:"AAP KA AGLA QADAM",continueProgress:"Aap ka agla qadam: {level} Lesson {lesson}: {title}. Aap ne {done} mein se {total} lessons complete kiye.",continueDone:"Aap ne {level} ke tamam core lessons complete kar liye hain. Course page par closing activities dekhein.",continueAction:"Continue →",heroEyebrow:"PAKISTAN KE LIYE FREE SPANISH LEARNING",headline:"Spanish seekhna<br><em>ab asaan hai.</em>",intro:"Bilkul zero se shuru karein. Roman Urdu mein samjhein, Urdu aur English support ke saath rozmarrah Spanish seekhein.",start:"A1 se shuru karein",explorePractice:"Mashq ke tareeqe dekhein",trustLine:"Free core learning · Roman Urdu first · Pakistan ke liye",
   wordOfDay:"AAJ KA SPANISH LAFZ",holaMeaning:"Hello · Salam",statLevels:"Chhay learning levels",statLanguageValue:"Roman Urdu",statLanguage:"Default learning support",statFreeValue:"Free",statFree:"Core lessons muft hain",
   firstStepEyebrow:"AAP KA PEHLA QADAM",lessonTitle:"Aaj ke 5 Spanish words",lessonSub:"Kaam ke Spanish alfaaz sunein, parhein aur yaad karein.",audioNote:"Audio aap ke phone ke browser ki awaaz se chalegi. Spanish pronunciation device ke mutabiq farq ho sakti hai; neeche di gayi guide se bhi madad lein.",quickCheck:"CHHOTA SA TEST",quizTitle:"Chhota sa test — ready?",question:"“Gracias” ka kya matlab hai?",answerThankYou:"Shukriya",answerGoodbye:"Khuda hafiz",answerPlease:"Meherbani karke",
   pathEyebrow:"APNA LEVEL CHUNEIN",pathTitle:"Apna learning path chunein",pathSub:"Bilkul beginner hain? A1 se shuru karein. Har level ka apna course page hai.",a1Desc:"Spanish ki bunyaad: greetings, daily words aur simple conversations.",a2Desc:"Rozmarrah situations, past experiences aur plans par baat karein.",b1Desc:"Apne tajurbe bayan karein, opinions dein aur connected Spanish use karein.",b2Desc:"Complex ideas, arguments aur detailed conversations ko samjhein.",c1Desc:"Academic, professional aur nuanced communication ko develop karein.",c2Desc:"Complex material aur subtle meanings ke saath precise expression par kaam karein.",startLevel:"A1 shuru karein →",openLevel:"Course kholein →",levelNote:"Har level ke course page par available lessons aur end-of-level activities dekhein. Aap apni munasib level ko seedha open kar sakte hain.",
@@ -20,7 +20,7 @@ const copy={
   languageHeading:"Apni language chunein",languageSub:"Website ki zaban select karein.",languageRoman:"Asaan Roman Urdu mein",languageUrdu:"Urdu rasm-ul-khat mein",languageEnglish:"Learn with English support",listen:"▶ Sunen",correct:"¡Muy bien! Gracias ka matlab Shukriya hai.",incorrect:"Dobara koshish karein — Gracias ka matlab Shukriya hai. ¡Sigue practicando!",retryQuiz:"Dobara koshish karein ↻"
  },
  urdu:{
-  wordExplorerLink:"ورڈ ایکسپلورر ↗",continueEyebrow:"آپ کا اگلا قدم",continueProgress:"آپ نے {total} میں سے {done} اسباق مکمل کیے ہیں۔ اگلا سبق کھولیں۔",continueDone:"آپ نے {level} کے تمام بنیادی اسباق مکمل کر لیے ہیں۔ اختتامی سرگرمیوں کے لیے کورس صفحہ کھولیں۔",continueAction:"جاری رکھیں →",heroEyebrow:"پاکستان کے لیے مفت ہسپانوی تعلیم",headline:"ہسپانوی سیکھنا<br><em>اب آسان ہے۔</em>",intro:"بالکل ابتدا سے سیکھیں۔ رومن اردو میں سمجھیں، اور اردو و انگریزی کی مدد سے روزمرہ ہسپانوی سیکھیں۔",start:"A1 سے شروع کریں",explorePractice:"مشق دیکھیں",trustLine:"بنیادی اسباق مفت · رومن اردو پہلے · پاکستان کے لیے",
+  wordExplorerLink:"ورڈ ایکسپلورر ↗",continueEyebrow:"آپ کا اگلا قدم",continueProgress:"آپ کا اگلا قدم: {level} سبق {lesson}: {title}۔ آپ نے {done} میں سے {total} اسباق مکمل کیے ہیں۔",continueDone:"آپ نے {level} کے تمام بنیادی اسباق مکمل کر لیے ہیں۔ اختتامی سرگرمیوں کے لیے کورس صفحہ کھولیں۔",continueAction:"جاری رکھیں →",heroEyebrow:"پاکستان کے لیے مفت ہسپانوی تعلیم",headline:"ہسپانوی سیکھنا<br><em>اب آسان ہے۔</em>",intro:"بالکل ابتدا سے سیکھیں۔ رومن اردو میں سمجھیں، اور اردو و انگریزی کی مدد سے روزمرہ ہسپانوی سیکھیں۔",start:"A1 سے شروع کریں",explorePractice:"مشق دیکھیں",trustLine:"بنیادی اسباق مفت · رومن اردو پہلے · پاکستان کے لیے",
   wordOfDay:"آج کا ہسپانوی لفظ",holaMeaning:"سلام · Hello",statLevels:"سیکھنے کے چھ درجے",statLanguageValue:"رومن اردو",statLanguage:"بنیادی تدریسی زبان",statFreeValue:"مفت",statFree:"بنیادی اسباق مفت ہیں",
   firstStepEyebrow:"آپ کا پہلا قدم",lessonTitle:"آج کے پانچ ہسپانوی الفاظ",lessonSub:"مفید الفاظ سنیں، پڑھیں اور یاد کریں۔",audioNote:"آڈیو آپ کے فون کے براؤزر کی آواز استعمال کرے گی۔ ہسپانوی تلفظ کی کوالٹی ڈیوائس کے لحاظ سے بدل سکتی ہے؛ نیچے دی گئی رہنمائی بھی دیکھیں۔",quickCheck:"مختصر سوال",quizTitle:"ایک چھوٹا سا ٹیسٹ — تیار؟",question:"“Gracias” کا کیا مطلب ہے؟",answerThankYou:"شکریہ",answerGoodbye:"خدا حافظ",answerPlease:"براہِ کرم",
   pathEyebrow:"اپنا درجہ منتخب کریں",pathTitle:"اپنا تعلیمی راستہ چنیں",pathSub:"بالکل نئے ہیں؟ A1 سے شروع کریں۔ ہر درجے کا اپنا کورس صفحہ ہے۔",a1Desc:"ہسپانوی کی بنیاد: سلام، روزمرہ الفاظ اور آسان گفتگو۔",a2Desc:"روزمرہ حالات، ماضی کے تجربات اور منصوبوں پر بات کریں۔",b1Desc:"اپنے تجربات بیان کریں، رائے دیں اور مربوط ہسپانوی استعمال کریں۔",b2Desc:"پیچیدہ خیالات، دلائل اور تفصیلی گفتگو سمجھیں۔",c1Desc:"تعلیمی، پیشہ ورانہ اور باریک مفہوم والی گفتگو بہتر بنائیں۔",c2Desc:"پیچیدہ مواد اور باریک معانی کو درست انداز میں بیان کرنے کی مشق کریں۔",startLevel:"A1 شروع کریں →",openLevel:"کورس کھولیں →",levelNote:"ہر کورس صفحے پر دستیاب اسباق اور اختتامی سرگرمیاں دیکھیں۔ آپ اپنی مناسب سطح براہِ راست کھول سکتے ہیں۔",
@@ -33,7 +33,7 @@ const copy={
   languageHeading:"اپنی زبان منتخب کریں",languageSub:"ویب سائٹ کی زبان منتخب کریں۔",languageRoman:"آسان رومن اردو میں",languageUrdu:"اردو رسم الخط میں",languageEnglish:"انگریزی کی مدد سے سیکھیں",listen:"▶ سنیں",correct:"بہت خوب! Gracias کا مطلب شکریہ ہے۔",incorrect:"دوبارہ کوشش کریں — Gracias کا مطلب شکریہ ہے۔",retryQuiz:"دوبارہ کوشش کریں ↻"
  },
  english:{
-  wordExplorerLink:"Word Explorer ↗",continueEyebrow:"YOUR NEXT STEP",continueProgress:"You have completed {done} of {total} lessons. Open your next lesson.",continueDone:"You have completed all {level} core lessons. Open the course page for end-of-level activities.",continueAction:"Continue →",heroEyebrow:"FREE SPANISH LEARNING FOR PAKISTAN",headline:"Learn Spanish<br><em>the friendly way.</em>",intro:"Start from zero. Learn everyday Spanish with Roman Urdu explanations and Urdu and English support.",start:"Start with A1",explorePractice:"Explore practice",trustLine:"Free core learning · Roman Urdu first · Made for Pakistan",
+  wordExplorerLink:"Word Explorer ↗",continueEyebrow:"YOUR NEXT STEP",continueProgress:"Next: {level} Lesson {lesson}: {title}. You have completed {done} of {total} lessons.",continueDone:"You have completed all {level} core lessons. Open the course page for end-of-level activities.",continueAction:"Continue →",heroEyebrow:"FREE SPANISH LEARNING FOR PAKISTAN",headline:"Learn Spanish<br><em>the friendly way.</em>",intro:"Start from zero. Learn everyday Spanish with Roman Urdu explanations and Urdu and English support.",start:"Start with A1",explorePractice:"Explore practice",trustLine:"Free core learning · Roman Urdu first · Made for Pakistan",
   wordOfDay:"SPANISH WORD OF THE DAY",holaMeaning:"Hello · Salam",statLevels:"Six learning pathways",statLanguageValue:"Roman Urdu",statLanguage:"Default learning support",statFreeValue:"Free",statFree:"Core lessons are free",
   firstStepEyebrow:"YOUR FIRST STEP",lessonTitle:"5 Spanish words for today",lessonSub:"Listen, read and remember useful words.",audioNote:"Audio uses your phone browser’s speech voice. Spanish pronunciation quality can vary by device; use the written guide below as well.",quickCheck:"QUICK CHECK",quizTitle:"A quick check — ready?",question:"What does “Gracias” mean?",answerThankYou:"Thank you",answerGoodbye:"Goodbye",answerPlease:"Please",
   pathEyebrow:"CHOOSE YOUR LEVEL",pathTitle:"Choose your learning path",pathSub:"Completely new to Spanish? Start with A1. Each level has its own course page.",a1Desc:"Build the basics: greetings, everyday words and simple conversations.",a2Desc:"Talk about everyday situations, past experiences and plans.",b1Desc:"Describe experiences, share opinions and use connected Spanish.",b2Desc:"Understand complex ideas, arguments and detailed conversations.",c1Desc:"Develop academic, professional and nuanced communication.",c2Desc:"Work towards precise expression across complex material and subtle meanings.",startLevel:"Start A1 →",openLevel:"Open course →",levelNote:"Each course page contains its available lessons and end-of-level activities. You can open the level that suits you directly.",
@@ -64,38 +64,72 @@ function renderWords(){
 }
 
 const progressLevels=[
- {level:"A1",key:"ss-a1-done",total:25,folder:"a1"},
- {level:"A2",key:"ss-a2-done",total:23,folder:"a2"},
- {level:"B1",key:"ss-b1-done",total:24,folder:"b1"},
- {level:"B2",key:"ss-b2-done",total:24,folder:"b2"},
- {level:"C1",key:"ss-c1-done",total:24,folder:"c1"},
- {level:"C2",key:"ss-c2-done",total:24,folder:"c2"}
+ {level:"A1",key:"ss-a1-done",total:25,folder:"a1",titles:["Greetings & introductions","Alphabet & pronunciation","Numbers, dates & time","Family, people & countries","Everyday objects & places","Food, cafés & shopping","Daily routine & basic verbs","Starter pathway review","Personal information & questions","Articles, gender & plurals","Adjectives & descriptions","Regular present-tense verbs (-AR, -ER, -IR)","Essential irregular verbs: ser, estar, tener, ir & hacer","Negation & simple sentences","Days, dates & schedules","Town, locations & directions","Shopping, prices & quantities","Daily routines, frequency & free time","A1 review & checkpoint","Weather & seasons","Home & household","Clothes & what you wear","Body parts & basic health","Jobs & professions","Education, school & studies"]},
+ {level:"A2",key:"ss-a2-done",total:23,folder:"a2",titles:["Past experiences: regular verbs","Past habits & descriptions","Work & studies","Travel & accommodation","Opinions & future plans","Social life & invitations","Health & medical visits","Review & A2 starter checkpoint","Directions & places in town","Present perfect (recent experiences)","Comparisons: más, menos, tan","Advice & obligation: deber, tener que, hay que","Describing people & places","Preferences & giving reasons","Making plans & arrangements","Travel experiences & problems","Technology & communication","Everyday problems & solutions","A2 grammar & communication review","Integrated A2 practice & checkpoint","Home, neighbourhood & local services","Public services, forms & appointments","Connectors & sequencing events"]},
+ {level:"B1",key:"ss-b1-done",total:24,folder:"b1",titles:["Narrating past events naturally","Building coherent stories","Experiences and achievements","Life changes and milestones","Expressing opinions with reasons","Agreeing and disagreeing diplomatically","Supporting an argument","Clarifying and reformulating","Future predictions and promises","Hypothetical situations and polite requests","Plans, intentions and possible outcomes","Making decisions and weighing options","Work experience and responsibilities","Education, skills and learning goals","Applications and professional self-presentation","Social issues and everyday change","Explaining causes and consequences","Proposing solutions and negotiating","Advice and expressing necessity","Complaints and service problems","Common subjunctive in context","Relative clauses and adding useful detail","Reported information and retelling","Integrated B1 communication"]},
+ {level:"B2",key:"ss-b2-done",total:24,folder:"b2",titles:["Managing narrative perspective","Complex past-time relationships","Reconstructing events and conflicting accounts","Personal, historical and professional narratives","Building strong arguments","Debate, agreement and disagreement","Persuasion, claims and evidence","Counterarguments and balanced opinions","Subjunctive in complex opinions, evaluation and influence","Indicative and subjunctive: contrasts and shifts in meaning","Conditional structures, hypotheses and counterfactuals","Complex relative, subordinate and concessive clauses","Meetings, presentations and collaboration","Reports, proposals and formal correspondence","Academic discussion and source-based writing","Workplace conflict, feedback and negotiation","Understanding news, interviews and public debate","Social change, technology and ethical questions","Culture, identity and intercultural perspectives","Summarising and comparing multiple sources","Register, tone, politeness and pragmatic choices","Idiomatic language, collocations and lexical patterns","Managing misunderstandings and difficult conversations","Integrated B2 communication: defend, synthesise and negotiate"]},
+ {level:"C1",key:"ss-c1-done",total:24,folder:"c1",titles:["Expressing stance, certainty, distance and nuance","Cohesion, information structure and sophisticated connectors","Emphasis, focus, word order and rhetorical effect","Complex spoken discourse and extended explanations","Advanced presentations and audience adaptation","Academic argument, critical response and discussion","Research summaries, reports and formal proposals","Professional negotiation, leadership and mediation","Analysing implicit meaning, assumptions and bias","Evaluating complex arguments and evidence","Interpreting interviews, lectures and specialised talks","Synthesising long and contrasting sources","Formal, neutral, informal and specialised registers","Idioms, collocations, connotation and lexical precision","Politeness, irony, humour and indirect communication","Regional variation in Spain and the wider Spanish-speaking world","Advanced mood and tense choices in discourse","Complex clause structures and stylistic compression","Impersonal, passive and distancing strategies","Reformulation, qualification and rhetorical subtlety","Chairing and facilitating complex discussion","Explaining specialised concepts to different audiences","Resolving intercultural misunderstandings","Integrated C1 communication: analyse, synthesise and persuade"]},
+ {level:"C2",key:"ss-c2-done",total:24,folder:"c2",titles:["Precision, ambiguity and subtle distinctions","Implication, inference, presupposition and allusion","Idiom, metaphor, humour and wordplay","Adapting voice, style and rhetorical impact","Synthesising multiple long spoken and written sources","Reconstructing arguments and identifying hidden assumptions","Evaluating specialised and unfamiliar material","Producing concise, faithful and nuanced summaries","Persuasive rhetoric and sophisticated argument","Writing nuanced essays, reviews and critical commentary","High-level professional and academic correspondence","Editing for precision, rhythm, coherence and audience","Leading complex discussions and managing disagreement","Mediating between specialist and non-specialist audiences","Negotiation, diplomacy and conflict-sensitive language","Synthesising decisions and documenting collaborative outcomes","Advanced sociolinguistic variation and identity","Pragmatics, humour and culturally situated meaning","Intercultural interpretation and critical perspectives","Adapting language across regions, communities and contexts","Independent research and rigorous source evaluation","Producing extended, nuanced and audience-aware discourse","Integrated listening, reading, mediation and interaction","C2 capstone: defending a complex position with precision"]}
 ];
 function readProgressIds(key){
  try{const value=JSON.parse(localStorage.getItem(key)||"[]");return Array.isArray(value)?value.map(String):[]}catch(_){return[]}
 }
 function renderContinueLearning(){
  const card=document.getElementById("continueLearning");if(!card)return;
- let active=null;
- for(const pathway of progressLevels){
-  const done=new Set(readProgressIds(pathway.key).filter(id=>{const match=/^lesson-(\d{2})$/.exec(id);return match&&Number(match[1])<=pathway.total;}));
-  if(done.size)active={...pathway,done};
- }
- if(!active)return;
- const highest=active.done.size?Math.max(...Array.from(active.done,id=>Number(id.slice(-2)))):0;
- let next=highest<active.total?highest+1:0;
- if(!next){
-  for(let number=1;number<=active.total;number++){
-   if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+ card.hidden=true;
+ const states=progressLevels.map(pathway=>{
+  const done=new Set(readProgressIds(pathway.key).filter(id=>{
+   const match=/^lesson-(\\d{2})$/.exec(id);
+   return match&&Number(match[1])>=1&&Number(match[1])<=pathway.total;
+  }));
+  return {...pathway,done};
+ });
+ let last=null;
+ try{
+  const saved=JSON.parse(localStorage.getItem("ss-last-lesson")||"null");
+  if(saved&&typeof saved==="object"&&typeof saved.level==="string"&&Number.isInteger(saved.lesson))last=saved;
+ }catch(_){}
+ const lastPathway=last&&states.find(pathway=>pathway.level===last.level&&last.lesson>=1&&last.lesson<=pathway.total);
+ let active=null,next=0;
+ if(lastPathway){
+  active=lastPathway;
+  const currentId="lesson-"+String(last.lesson).padStart(2,"0");
+  if(!active.done.has(currentId)){
+   next=last.lesson;
+  }else{
+   for(let number=last.lesson+1;number<=active.total;number++){
+    if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+   }
+   if(!next){
+    for(let number=1;number<=active.total;number++){
+     if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+    }
+   }
   }
  }
+ if(!active){
+  active=states.find(pathway=>pathway.done.size>0&&pathway.done.size<pathway.total)||states.find(pathway=>pathway.done.size>0)||null;
+  if(active){
+   for(let number=1;number<=active.total;number++){
+    if(!active.done.has("lesson-"+String(number).padStart(2,"0"))){next=number;break}
+   }
+  }
+ }
+ if(!active)return;
  const message=document.getElementById("continueMessage");
  const link=document.getElementById("continueLink");
  const strings=copy[language]||copy.roman;
  if(next){
-  message.textContent=strings.continueProgress.replace("{done}",String(active.done.size)).replace("{total}",String(active.total));
+  const storedTitle=lastPathway&&active.level===lastPathway.level&&next===last.lesson&&typeof last.title==="string"?last.title:"";
+  const title=storedTitle||active.titles[next-1]||("Lesson "+next);
+  message.textContent=strings.continueProgress
+   .replace("{level}",active.level)
+   .replace("{lesson}",String(next))
+   .replace("{title}",title)
+   .replace("{done}",String(active.done.size))
+   .replace("{total}",String(active.total));
   link.href=active.folder+"/lesson-"+String(next).padStart(2,"0")+".html";
-  link.setAttribute("aria-label",active.level+" lesson "+String(next).padStart(2,"0"));
+  link.setAttribute("aria-label",active.level+" Lesson "+next+": "+title);
  }else{
   message.textContent=strings.continueDone.replace("{level}",active.level);
   link.href=active.folder+"/index.html";
