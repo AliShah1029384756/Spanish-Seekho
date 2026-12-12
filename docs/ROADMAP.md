@@ -395,3 +395,10 @@ Source scans confirmed all six course links, no remaining internal QA notes, 91 
 
 
 **Follow-up enhancement in the same homepage batch:** A conditional **Continue learning** card now appears only when an existing core-lesson progress key contains a recognised completed lesson. It reads (without writing or migrating) the existing `ss-a1-done` through `ss-c2-done` arrays, selects the highest level with saved progress, and links to the lesson after the highest-numbered completed lesson (or the first incomplete lesson if the core sequence is already complete). First-time visitors with no saved lesson progress do not see the card. End-of-level keys and all learner data remain untouched. All six key names were cross-checked against their level index pages. Homepage language mapping now covers 91 labelled strings including this resume card.
+
+
+## UX/UI audit repair track — 12 December 2026
+
+The owner-provided UX/UI and functional audit is now being implemented as a separate evidence-led repair track. Its first critical defect, **SS-01 Word Explorer syntax**, was fixed in commit `5e397cf5c00a878b1f49c9dcaa2f19feb8ab4842`; the committed JavaScript passed a parse check. Live Word Explorer behavior and Pages deployment remain unverified. No application-shell cache version change was made in this isolated tool-script repair.
+
+**Next:** SS-02, after inspecting the real practice mode anchors and startup logic. Continue with SS-03 progress marks and the other P1 findings in the audit's priority order. Keep source correction, automated/runtime testing, deployment and live verification as separate evidence states. The UX audit is not a reason to redesign the product or rewrite lessons wholesale.
