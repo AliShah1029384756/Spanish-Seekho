@@ -1332,3 +1332,7 @@ The separate owner-provided file `Spanish Seekho UX UI and functional audit.md` 
 ### Live deployment gate — SS-01 / SS-02
 
 A public fetch after the code commits returned the live `sw.js` cache name `spanish-seekho-v113`, whereas repository `main` contains v114. This means the live deployment is not yet confirmed to include the repairs (or a stale edge response remains). The public homepage and practice page are reachable, but a static fetch does not exercise clicks, browser JavaScript, external dictionary services or service-worker activation. Metered browser interaction could not start because its wallet balance is negative. Keep SS-01 and SS-02 open for live verification; do not claim deployment success.
+
+### Live deployment verification follow-up
+
+A cache-busted public fetch now returns `spanish-seekho-v114`, and the live homepage's `.practice-grid a` markup contains the four expected destinations (`#flash`, `#matching`, `#listening`, `#sentence`). This supersedes the earlier stale v113 fetch for deployment status: the updated service-worker and homepage are now publicly served. The fetch does not execute browser interactions. Keep SS-02's activity-panel launch test and SS-01's real Word Explorer search/runtime test pending.
