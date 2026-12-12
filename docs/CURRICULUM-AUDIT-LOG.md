@@ -933,3 +933,5 @@ No browser automation wallet or paid testing service was used. The current web r
 - Removed whole-page RTL flipping. Spanish and Roman Urdu learning content should retain left-to-right flow; Urdu passages keep their own explicit `lang="ur"` / `dir="rtl"` markup.
 - Reworded the language picker to be honest that it does not translate existing lesson content. Full translation of all lesson copy remains a separate, larger localization project; it is not claimed as complete.
 - Source-level JavaScript parse and targeted string/behavior checks passed. Browser and physical Android verification remain pending.
+
+- Follow-up source check confirmed lesson Urdu pronunciation is marked with the `.urdu-text` class rather than pre-existing language attributes. The shared shell now explicitly applies `lang="ur"` and `dir="rtl"` to those passages while preserving left-to-right page flow. JavaScript syntax check passed.
