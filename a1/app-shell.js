@@ -97,6 +97,8 @@
     document.body.append(nav);
     document.getElementById("navLanguage").addEventListener("click", openPicker);
   }
+  // Apply the saved preference after the mobile navigation has been created.
+  applyLanguage();
 
   let spanishVoice = null;
   let voicesReady = false;
