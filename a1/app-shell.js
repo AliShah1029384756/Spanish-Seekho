@@ -65,6 +65,7 @@
       const key = el.dataset.shellCopy;
       if (copy[key]) el.textContent = copy[key];
     });
+    if (typeof window.ssRefreshLessonSteps === "function") window.ssRefreshLessonSteps(language);
   }
 
   function openPicker() {
@@ -327,4 +328,82 @@
     const state = nextCard.querySelector(".unit-state");
     if (state) state.textContent = "Agla lesson →";
   }
+})();
+
+
+// Add a small, sticky lesson-position bar without moving or rewriting lesson content.
+(() => {
+  if (!/\/(?:a1|a2|b1|b2|c1|c2)\/lesson-\d+\.html$/i.test(location.pathname)) return;
+  if (document.querySelector(".lesson-stepbar")) return;
+
+  const main = document.querySelector(".lesson-wrap") || document.querySelector("main");
+  if (!main) return;
+  const top = main.querySelector(".lesson-top");
+  const boxes = Array.from(main.querySelectorAll(".learning-box"));
+  const learnTarget = boxes.find(box => box.querySelector(".phrase-list, .phrase")) || boxes[0];
+  const audioButton = main.querySelector("button[data-say]");
+  const listenTarget = audioButton ? (audioButton.closest(".phrase") || audioButton) : null;
+  const quizNode = main.querySelector("#quiz, .quiz-area, #finishQuiz");
+  const quizTarget = quizNode ? (quizNode.closest(".learning-box") || quizNode.closest("section") || quizNode) : null;
+  if (!learnTarget || !quizTarget) return;
+
+  const targetId = (element, id) => {
+    if (!element.id) element.id = id;
+    return element.id;
+  };
+  const steps = [
+    { key: "learn", target: learnTarget, id: targetId(learnTarget, "ss-step-learn") }
+  ];
+  if (listenTarget) steps.push({ key: "listen", target: listenTarget, id: targetId(listenTarget, "ss-step-listen") });
+  if (quizTarget !== learnTarget && (!listenTarget || quizTarget !== listenTarget)) {
+    steps.push({ key: "quiz", target: quizTarget, id: targetId(quizTarget, "ss-step-quiz") });
+  }
+  if (steps.length < 2) return;
+
+  const nav = document.createElement("nav");
+  nav.className = "lesson-stepbar";
+  nav.setAttribute("aria-label", "Lesson steps");
+  const links = {};
+  steps.forEach((step, index) => {
+    const link = document.createElement("a");
+    link.href = "#" + step.id;
+    link.dataset.step = step.key;
+    const number = document.createElement("span");
+    number.textContent = String(index + 1);
+    const label = document.createElement("b");
+    link.append(number, label);
+    nav.append(link);
+    links[step.key] = { link, label };
+  });
+  if (top) top.insertAdjacentElement("afterend", nav);
+  else main.prepend(nav);
+
+  const labels = {
+    roman: { learn: "Seekhein", listen: "Sunein", quiz: "Quiz" },
+    urdu: { learn: "سیکھیں", listen: "سنیں", quiz: "کوئز" },
+    english: { learn: "Learn", listen: "Listen", quiz: "Quiz" }
+  };
+  window.ssRefreshLessonSteps = function (language) {
+    const words = labels[language] || labels.roman;
+    steps.forEach(step => {
+      if (links[step.key]) links[step.key].label.textContent = words[step.key];
+    });
+  };
+  window.ssRefreshLessonSteps(localStorage.getItem("ss-language") || "roman");
+
+  function updateActiveStep() {
+    const threshold = Math.min(window.innerHeight * 0.42, 320);
+    let active = steps[0].key;
+    steps.forEach(step => {
+      if (step.target.getBoundingClientRect().top <= threshold) active = step.key;
+    });
+    steps.forEach(step => {
+      const link = links[step.key].link;
+      if (step.key === active) link.setAttribute("aria-current", "step");
+      else link.removeAttribute("aria-current");
+    });
+  }
+  window.addEventListener("scroll", updateActiveStep, { passive: true });
+  window.addEventListener("resize", updateActiveStep);
+  updateActiveStep();
 })();
