@@ -1439,3 +1439,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Repair:** added a four-link desktop/tablet nav (Home, Learn, Practice, Progress) to the homepage and shared course/lesson shell. The existing language control remains in the header as the fifth navigation action. Practice on A2–C2 retains its explicit A1-only label. Mobile continues to use the existing fixed five-item bottom bar.
 - **Source verification:** homepage and shared-shell scripts parse; synthetic path checks confirm A1 practice uses `practice.html`, A2 practice uses `../a1/practice.html`, and A2 Progress routes to `../index.html#progress`; responsive CSS shows desktop nav above 760 px and hides it on mobile. Cache v130 is present. Tablet visual layout remains pending.
 - **Status:** source implementation committed on repair branch; not deployed or live-verified.
+
+
+### SS-15 — P2 — Improve small-text contrast and touch target sizes
+
+- **Source finding:** several secondary labels were faint or below 12 px; header/audio controls were smaller than a comfortable 44 px touch target.
+- **Repair:** darkened the shared muted text token; increased trust, pronunciation, footer, stats and mobile-nav text sizes; darkened the trust-line accent; set language controls, audio buttons, quick-search chips, back/text links and bottom-nav items to at least 44 px high (54 px for bottom-nav items).
+- **Scope:** this is a targeted shared-style improvement, not a claim that every text node on every page is now 12 px or that all contrast pairs have been formally certified.
+- **Source verification:** CSS declarations are present; cache advanced one version. Full contrast audit, layout screenshots, keyboard and physical touch checks remain pending.
+- **Status:** source implementation committed on repair branch; not deployed or live-verified.
