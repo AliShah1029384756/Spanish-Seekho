@@ -181,3 +181,14 @@ button,a{-webkit-tap-highlight-color:transparent}
 .progress-next>b{font-size:14px;color:var(--ink)}
 .progress-next p{font-size:13px;line-height:1.6;color:var(--muted);margin:7px 0 12px}
 .progress-next a{display:flex;align-items:center;justify-content:center;min-height:46px;text-decoration:none}
+
+
+/* SS-18: show lesson position and let learners jump between Learn, Listen and Quiz. */
+.lesson-stepbar{position:sticky;top:0;z-index:18;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0 16px;padding:7px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.96);box-shadow:0 5px 18px #203d320b;backdrop-filter:blur(12px)}
+.lesson-stepbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:40px;padding:6px 8px;border-radius:10px;color:var(--muted);text-decoration:none;font-size:12px;font-weight:700}
+.lesson-stepbar a span{display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#f0f2ed;color:var(--ink);font-size:11px}
+.lesson-stepbar a[aria-current="step"]{background:#edf4ee;color:var(--green)}
+.lesson-stepbar a[aria-current="step"] span{background:var(--green);color:#fff}
+.lesson-stepbar a:focus-visible{outline:3px solid #c4a574;outline-offset:2px}
+#ss-step-learn,#ss-step-listen,#ss-step-quiz{scroll-margin-top:138px}
+@media(max-width:760px){.lesson-stepbar{top:62px;margin-top:8px}.lesson-stepbar a{gap:5px;min-height:42px;font-size:11px;padding:5px 4px}}
