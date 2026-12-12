@@ -2,8 +2,8 @@
   const labels = { roman: "Roman Urdu", urdu: "اردو", english: "English" };
   const valid = ["roman", "urdu", "english"];
   const shellCopy = {
-    roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" },
-    urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", progress: "پیش رفت", language: "زبان" },
+    roman: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", practiceA1: "Practice · A1", progress: "Progress", language: "Language" },
+    urdu: { heading: "مطالعے کی ترجیح", sub: "اس وقت اسباق رومن اردو کے ساتھ ہسپانوی اور انگریزی معاونت میں ہیں۔ یہ ترتیب اسباق کا ترجمہ نہیں کرتی۔", close: "بند کریں", home: "گھر", learn: "سیکھیں", practice: "مشق", practiceA1: "مشق · A1", progress: "پیش رفت", language: "زبان" },
     english: { heading: "Reading preference", sub: "Lesson text is currently shown in Roman Urdu with Spanish and English support. This setting does not translate lesson content.", close: "Close", home: "Home", learn: "Learn", practice: "Practice", progress: "Progress", language: "Language" }
   };
   let language = localStorage.getItem("ss-language") || "roman";
@@ -91,7 +91,7 @@
     nav.innerHTML =
       '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small data-shell-copy="home">Home</small></a>' +
       '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small data-shell-copy="learn">Learn</small></a>' +
-      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="practice">Practice</small></a>' +
+      '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="' + (inLaterLevel ? "practiceA1" : "practice") + '">Practice</small></a>' +
       '<a href="' + homeHref + '#progress"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
       '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small data-shell-copy="language">Language</small></button>';
     document.body.append(nav);
