@@ -86,3 +86,11 @@ html[dir="rtl"] .unit-state{text-align:left}
     border-color:var(--color-brand);background:var(--color-brand-soft)
   }
 }
+
+/* Learner-facing completion and next-step states on level indexes. */
+.unit-card.completed{background:#edf6ee;border-color:#91b99a}
+.unit-card.completed .unit-number,.unit-card.completed .unit-state{color:#286b40}
+.unit-card.next-lesson{border-color:#c5a56d;box-shadow:0 0 0 2px rgba(197,165,109,.16)}
+.unit-card.next-lesson .unit-state{color:#805b1c}
+.unit-info .completion-status{display:block;margin-top:5px;color:#286b40;font-weight:700}
+.unit-info .next-lesson-status{display:block;margin-top:5px;color:#805b1c;font-weight:700}
