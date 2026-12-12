@@ -1551,3 +1551,12 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Preservation:** Lesson 07 URL, six-question quiz, 4/6 pass threshold and `ss-a1-done` completion key remain unchanged.
 - **Source verification:** pending syntax and synthetic deck/sentence tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
 - **Status:** source implementation prepared on repair branch; not deployed or live-verified.
+
+
+### SS-04 / SS-05 — A1 Lesson 08 checkpoint Roman Urdu and practice repair
+
+- **SS-04 repair:** Lesson 08 now declares `ur-Latn`; review headings, checkpoint instructions, quiz prompts, result messages and navigation are Roman Urdu-first. English meanings remain where useful.
+- **SS-05 repair:** Added a pre-checkpoint review link to `practice.html#lesson-08`. Twelve recap cards cover greetings, family, numbers/time, food and core verbs; all have Roman Urdu/Urdu meanings. Six recap sentence patterns added.
+- **Preservation:** Ten-question checkpoint, 7/10 completion threshold, `ss-a1-done` progress key and beginner-not-formal-CEFR disclaimer remain unchanged.
+- **Source verification:** pending syntax and synthetic deck/checkpoint tests. Cache advanced one version. Browser/audio/mobile/live checks remain pending.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
