@@ -198,6 +198,16 @@ function openLanguagePicker(){
  }
  applyLanguage();dialog.showModal();
 }
+function addDesktopNavigation(){
+ const header=document.querySelector(".topbar");
+ if(!header||header.querySelector(".desktop-nav"))return;
+ const nav=document.createElement("nav");
+ nav.className="desktop-nav";
+ nav.setAttribute("aria-label","Main navigation");
+ nav.innerHTML='<a href="./" data-i18n="navHome">Home</a><a href="a1/index.html" data-i18n="navLearn">Learn</a><a href="#practice-tools" data-i18n="navPractice">Practice</a><a href="#progress" data-i18n="navProgress">Progress</a>';
+ const actions=header.querySelector(".top-actions");
+ header.insertBefore(nav,actions||null);
+}
 function addMobileNavigation(){
  if(document.querySelector(".mobile-nav"))return;
  const nav=document.createElement("nav");nav.className="mobile-nav";nav.setAttribute("aria-label","Main navigation");
@@ -249,5 +259,5 @@ if(retryButton)retryButton.addEventListener("click",()=>{
  shuffleQuickAnswers();
 });
 const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
-addMobileNavigation();applyLanguage();
+addMobileNavigation();addDesktopNavigation();applyLanguage();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
