@@ -1010,3 +1010,9 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - A1 Lesson 08's 10-question Starter Review checkpoint now supports Roman Urdu, Urdu and English questions, options, explanations, score and completion feedback. Review headings, instructions and key verb reminder are Roman Urdu-first.
 - Mocked checkpoint passed 10/10, saved via existing `ss-a1-done` and switched score feedback to Urdu; inline script parsed.
 - SS-04 remains open for A1 Lessons 09–25, practice meanings, A2, human copy review and real browser switching.
+## SS-04 A1 Lesson 09 localization update — 12 December 2026
+
+- Repository service-worker cache is now **v136** (supersedes v135).
+- A1 Lesson 09 personal-information and question-word quiz supports Roman Urdu, Urdu and English for questions, options, explanations, score and completion feedback; headings and labels are Roman Urdu-first.
+- Mocked six-question run passed 6/6, completion/save path ran, and result switched to Urdu; inline script parsed. Real browser rendering and language switching still need verification.
+- SS-04 remains open for A1 Lessons 10–25, practice meanings, A2, human copy review and real browser switching.
