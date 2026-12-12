@@ -926,3 +926,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-16:** corrected B2 index status copy: it now accurately says the listed 24 core lessons and four closing activities are available while live/browser QA remains pending; the non-accredited qualification disclosure remains. B1's plain-language QA caveat is retained; C1/C2 no longer show internal QA badges. Source check passed; live verification pending.
 
 **SS-22:** constrained the B2 assessment's four `.task-list` dropdowns to the available width, with a 14 px narrow-phone style. Source selector/markup check passed; actual 360 px viewport and device verification pending.
+
+**SS-18:** shared shell now adds a sticky three-step Learn/Listen/Quiz anchor bar to core lessons across A1–C2. It links to existing content sections, reusing audio and quiz elements without removing content or changing progress. Representative mapping and syntax tests pending; mobile/scroll/live verification remains open.
