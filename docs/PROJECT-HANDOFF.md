@@ -912,3 +912,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-10 verification:** `app.js` and `a1/app-shell.js` parse. Synthetic progress rendering confirmed six level cards, correct next-lesson links for seeded A1/B2 progress, deduplicated known-word count and homepage Quick Check status. Cache v125. Browser/mobile/live verification remains pending.
 
 **SS-11:** shared mobile navigation now clearly labels the A1 practice destination as “Practice · A1” on A2–C2 pages, with the Urdu equivalent. A1 label and route remain unchanged. Source syntax verified; physical-device and live verification pending.
+
+**SS-20:** Matching mode now uses the shared learner-facing name “Matching · Jor milayein” with a Roman Urdu instruction. Existing activity ID and behavior are unchanged; source check passed, browser/live verification pending.
