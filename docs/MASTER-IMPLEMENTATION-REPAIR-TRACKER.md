@@ -1328,3 +1328,7 @@ The separate owner-provided file `Spanish Seekho UX UI and functional audit.md` 
 - **Commits:** homepage `788b9492416fb1f32b4e87e5a5248f0fdc75fedf`; practice page `f11a95c875386acccf6f2e92422d244b0cf45296`; styles `0ea7e1090edbf30d150ce4a9271a404175b1041e`; service worker `257ab15be67127ea20c7ad8d3242bf05027233bf`.
 - **Verification:** re-fetched all four final files; confirmed all four destination hashes, matching mode dispatch and cache v114. The inline practice script compiled successfully. No mode's underlying game logic or saved progress was modified.
 - **Limitations:** no GitHub Actions push workflow run was returned; no live browser/touch test has yet been performed. Do not mark SS-02 release-verified until the deployed links open the correct activity and the new service-worker cache is observed.
+
+### Live deployment gate — SS-01 / SS-02
+
+A public fetch after the code commits returned the live `sw.js` cache name `spanish-seekho-v113`, whereas repository `main` contains v114. This means the live deployment is not yet confirmed to include the repairs (or a stale edge response remains). The public homepage and practice page are reachable, but a static fetch does not exercise clicks, browser JavaScript, external dictionary services or service-worker activation. Metered browser interaction could not start because its wallet balance is negative. Keep SS-01 and SS-02 open for live verification; do not claim deployment success.
