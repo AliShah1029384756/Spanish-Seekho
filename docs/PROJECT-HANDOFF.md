@@ -950,3 +950,9 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - Sentence building no longer marks an empty answer wrong; it prompts the learner to choose words. Wrong answers show the correct sentence; end-of-round summary shows score and 'Ghalat jumlay' with retry.
 - Existing `ss-practice-flash` key and lesson progress keys are unchanged; no new storage or paid APIs.
 - Source checks: practice inline JS parsed; CSS braces balanced; mocked Listening/Sentence summary handlers passed. Actual Android audio, tap-through, visual, and retry testing remain pending.
+## SS-18 lesson step bar update — 12 December 2026
+
+- Repository service-worker cache is now **v126** (supersedes v124/v125).
+- Shared lesson shell adds a sticky Learn / Listen / Quiz step bar to lesson pages when the existing page structure contains the required targets. It links to the current lesson's existing learning section, first audio phrase and quiz; scroll position highlights the active step.
+- Labels follow Roman Urdu, Urdu or English and refresh when the learner changes the lesson language. The bar is responsive, keyboard-focus visible and does not move/remove lesson content or alter progress keys.
+- Source checks: shared shell syntax passed, CSS braces balanced, mocked lesson DOM produced three step links and active Learn state. Real Android sticky/anchor/scroll/RTL testing remains pending.
