@@ -199,7 +199,21 @@ const DECK=[
 {es:"Un café con leche, por favor.",en:"A coffee with milk, please",lesson:"06",roman:"Doodh wali coffee de dein, please",urdu:"دودھ والی کافی دے دیں، براہِ کرم"},
 {es:"¿Tiene pan?",en:"Do you have bread?",lesson:"06",roman:"Kya aap ke paas bread hai?",urdu:"کیا آپ کے پاس ڈبل روٹی ہے؟"},
 {es:"Esto, por favor.",en:"This one, please",lesson:"06",roman:"Yeh de dein, please",urdu:"یہ دے دیں، براہِ کرم"},
-{es:"¿Cuánto es?",en:"How much is it?",lesson:"06",roman:"Kitne paise hue?",urdu:"کتنے پیسے ہوئے?"}
+{es:"¿Cuánto es?",en:"How much is it?",lesson:"06",roman:"Kitne paise hue?",urdu:"کتنے پیسے ہوئے?"},
+{es:"soy de Pakistán",en:"I am from Pakistan",lesson:"07",roman:"Main Pakistan se hoon",urdu:"میں پاکستان سے ہوں"},
+{es:"Estoy en casa.",en:"I am at home",lesson:"07",roman:"Main ghar par hoon",urdu:"میں گھر پر ہوں"},
+{es:"Estoy bien.",en:"I am fine",lesson:"07",roman:"Main theek hoon",urdu:"میں ٹھیک ہوں"},
+{es:"Tengo hambre.",en:"I am hungry",lesson:"07",roman:"Mujhe bhook lagi hai",urdu:"مجھے بھوک لگی ہے"},
+{es:"Tengo sed.",en:"I am thirsty",lesson:"07",roman:"Mujhe pyaas lagi hai",urdu:"مجھے پیاس لگی ہے"},
+{es:"Tengo veinte años.",en:"I am twenty years old",lesson:"07",roman:"Meri umar bees saal hai",urdu:"میری عمر بیس سال ہے"},
+{es:"Voy a la escuela.",en:"I am going to school",lesson:"07",roman:"Main school ja raha/rahi hoon",urdu:"میں اسکول جا رہا/رہی ہوں"},
+{es:"Voy a casa.",en:"I am going home",lesson:"07",roman:"Main ghar ja raha/rahi hoon",urdu:"میں گھر جا رہا/رہی ہوں"},
+{es:"Quiero ir al mercado.",en:"I want to go to the market",lesson:"07",roman:"Main bazaar jana chahta/chahti hoon",urdu:"میں بازار جانا چاہتا/چاہتی ہوں"},
+{es:"¿Quieres café?",en:"Do you want coffee?",lesson:"07",roman:"Kya aap coffee chahte hain?",urdu:"کیا آپ کافی چاہتے ہیں؟"},
+{es:"Me levanto a las siete.",en:"I get up at seven",lesson:"07",roman:"Main saat bajay uthta/uthti hoon",urdu:"میں سات بجے اٹھتا/اٹھتی ہوں"},
+{es:"Desayuno y voy a trabajar.",en:"I have breakfast and go to work",lesson:"07",roman:"Main nashta karta/karti hoon aur kaam par jata/jati hoon",urdu:"میں ناشتہ کرتا/کرتی ہوں اور کام پر جاتا/جاتی ہوں"},
+{es:"Como a las dos.",en:"I eat lunch at two",lesson:"07",roman:"Main do bajay khana khata/khati hoon",urdu:"میں دو بجے کھانا کھاتا/کھاتی ہوں"},
+{es:"Por la noche descanso.",en:"I rest at night",lesson:"07",roman:"Main raat ko aaram karta/karti hoon",urdu:"میں رات کو آرام کرتا/کرتی ہوں"}
 ];
 const lessonHashMatch = window.location.hash.match(/^#lesson-(\d{2})$/);
 const activeLesson = lessonHashMatch ? lessonHashMatch[1] : "";
@@ -258,7 +272,14 @@ const SENT=[
 {en:"I am wearing a blue T-shirt",p:["Llevo","una","camiseta","azul"]},
 {en:"My head hurts",p:["Me","duele","la","cabeza"]},
 {en:"I have a fever",p:["Tengo","fiebre"]},
-{en:"Open the window please",p:["Abre","la","ventana,","por","favor"]}
+{en:"Open the window please",p:["Abre","la","ventana,","por","favor"]},
+{en:"I am from Pakistan",p:["Soy","de","Pakistán."],lesson:"07"},
+{en:"I am at home",p:["Estoy","en","casa."],lesson:"07"},
+{en:"I am hungry",p:["Tengo","hambre."],lesson:"07"},
+{en:"I am going to school",p:["Voy","a","la","escuela."],lesson:"07"},
+{en:"I want to go to the market",p:["Quiero","ir","al","mercado."],lesson:"07"},
+{en:"I get up at seven",p:["Me","levanto","a","las","siete."],lesson:"07"},
+{en:"I have breakfast and go to work",p:["Desayuno","y","voy","a","trabajar."],lesson:"07"}
 ];
 const PRACTICE_SENT = activeLesson ? SENT.filter(item => item.lesson === activeLesson) : SENT;
 if(activeLesson==="02"&&!PRACTICE_SENT.length){
