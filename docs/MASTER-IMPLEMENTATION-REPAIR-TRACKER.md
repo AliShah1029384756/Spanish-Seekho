@@ -1358,3 +1358,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Source verification:** homepage JS and all six changed HTML pages parse; no unqualified `ث` remains in the inspected changed pages; cache v120 is present.
 - **Remaining work:** this is not a complete phonetic sign-off. A full A1/A2 pronunciation inventory and fluent-speaker review of all cues remain open. Roman Urdu/Urdu cues remain approximate, and audible TTS was not tested.
 - **Status:** targeted source corrections committed on the repair branch; broader SS-06 review and live/device verification pending.
+### SS-05 — P1 — A1 Lesson 1 learning-to-practice path (partial)
+
+- **Source finding:** the A1 index led with a generic A1 Practice button, while Lesson 1 had no direct route to practise the phrases just taught. The shared practice deck mixed vocabulary across the level.
+- **Repair:** the A1 index primary action now opens Lesson 1, with Practice Studio retained as a secondary link. Lesson 1 now offers a direct “Is lesson ki mashq” link. The practice page recognises `#lesson-01` and scopes Flashcards, Matching and Listening to eight Lesson 1 phrases, and Sentence Building to two Lesson 1 sentence patterns. The broader 60-item deck remains available when no lesson fragment is present; the full deck now has 64 items after adding the Lesson 1 phrases.
+- **Preservation:** no existing route or localStorage key changed; the practice page uses a URL fragment rather than a query string to avoid changing the request path for offline cache matching.
+- **Source verification:** practice, Lesson 1 and A1 index scripts parse; the scoped deck contains eight mapped Lesson 1 phrases and two Lesson 1 sentence patterns; index-to-lesson and lesson-to-practice links are present; cache v121 is set.
+- **Remaining work:** lesson-specific tagging and entry links for A1 Lessons 02–25 remain open. Real browser interaction, offline fragment navigation and live verification remain pending.
+- **Status:** first A1 learning-loop slice committed on the repair branch; SS-05 remains partially open.
