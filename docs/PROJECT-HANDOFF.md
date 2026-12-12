@@ -986,3 +986,9 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - A1 Lesson 04 family/countries quiz now supports Roman Urdu, Urdu and English for questions, options, explanations, score and completion. Static lesson headings and quiz instruction are Roman Urdu-first.
 - Mocked six-question run passed 6/6, saved through the existing `ss-a1-done` key and switched the result to Urdu; inline script parsed.
 - SS-04 remains open for A1 Lessons 05–25, complete practice meanings, index titles, A2, human copy review and real browser switching.
+## SS-04 A1 Lesson 05 localization update — 12 December 2026
+
+- Repository service-worker cache is now **v132** (supersedes v131).
+- A1 Lesson 05 everyday-objects/places quiz now supports Roman Urdu, Urdu and English for questions, options, explanations, score and completion. Static section headings and quiz instructions are Roman Urdu-first.
+- Mocked six-question run passed 6/6, saved via existing `ss-a1-done` and switched score feedback to Urdu; inline script parsed.
+- SS-04 remains open for A1 Lessons 06–25, full practice meanings, A2, human copy review and real browser switching.
