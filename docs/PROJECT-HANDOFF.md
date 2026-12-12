@@ -895,6 +895,9 @@ The owner supplied the complete 18-section **Spanish Seekho UX/UI and functional
 A controlled repair branch, `fix/word-explorer-syntax-2026-12-12`, is being used so `main` remains untouched until review/merge.
 
 - **SS-01:** repaired the `escapeHTML()` entity map in `tools/word-explorer.js`. JavaScript parse validation passed with `new Function()`. External dictionary services and browser runtime remain untested.
-- **SS-02:** homepage Practice Studio cards are being converted to direct semantic links for Flashcards, Matching, Listening and Sentence Building. `a1/practice.html` opens the requested activity from its URL fragment; shared CSS adds link hover/focus affordances. Cache version advances to v114.
+- **SS-02:** homepage Practice Studio cards are now direct semantic links for Flashcards, Matching, Listening and Sentence Building. `a1/practice.html` opens the requested activity from its URL fragment; shared CSS adds link hover/focus affordances. Cache version advanced to v115 after the next progress-display batch.
 
-The source changes are not a deployment claim. Browser interaction, cache update, live Pages and Android verification remain separate gates. Next: SS-03 visible lesson completion across all six level indexes, after cross-checking the existing progress keys and card structures.
+The source changes are not a deployment claim. Browser interaction, cache update, live Pages and Android verification remain separate gates. **SS-03:** all six level indexes now read their existing `ss-{level}-done` key and visually mark completed core lessons plus the first unfinished next lesson. The existing keys, routes and progress denominators are unchanged. Static parsing and source consistency checks passed for all six indexes. Browser/localStorage rendering tests and live deployment remain pending.
+**SS-02/SS-03 changed files:** `index.html`, `a1/practice.html`, `styles.css`, `a1/course.css`, `a1/index.html`, `a2/index.html`, `b1/index.html`, `b2/index.html`, `c1/index.html`, `c2/index.html`, `sw.js`, plus this handoff and the master repair tracker/roadmap.
+
+**Current verification boundary:** source-level checks passed. No claim is made that the branch is merged, deployed to GitHub Pages, or tested on a real Android device.
