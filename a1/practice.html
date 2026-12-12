@@ -45,7 +45,7 @@
 <section class="learning-box" id="flashPanel" hidden>
 <div class="score-pill" id="flashScore">1/0</div>
 <div class="flash-card" id="flashCard"><div class="es" id="flashFront">—</div><div class="meta" id="flashBack" hidden></div></div>
-<button type="button" class="listen-play" id="flashListen">▶ Listen</button>
+<button type="button" class="listen-play" id="flashListen">▶ Sunen</button>
 <div class="flash-actions">
 <button class="primary-btn" id="flashFlip" type="button">Palat dein</button>
 <button class="known-btn" id="flashKnown" type="button">Yeh mujhe aata hai</button>
@@ -58,7 +58,7 @@
 <section class="learning-box" id="matchPanel" hidden>
 <div class="score-pill" id="matchScore">0/6</div>
 <div class="match-grid" id="matchGrid"></div>
-<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Nayi baari</button><button id="matchHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="matchNew" type="button" hidden>Nayi baari</button><button id="matchHome" type="button">Tareeqay</button></div>
 <p id="matchDone" class="quiz-result" hidden></p>
 </section>
 <section class="learning-box" id="listenPanel" hidden>
@@ -67,14 +67,14 @@
 <div class="listen-opts" id="listenOpts"></div>
 <p class="practice-feedback" id="listenFeedback" aria-live="polite"></p>
 <div class="practice-summary" id="listenSummary" hidden><h3>Round complete!</h3><p id="listenSummaryScore"></p><p id="listenSummaryMissed"></p><button class="primary-btn" id="listenRetry" type="button">Dobara</button></div>
-<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Next</button><button id="listenHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="listenNext" type="button" hidden>Agla sawal</button><button id="listenHome" type="button">Modes</button></div>
 </section>
 <section class="learning-box" id="sentencePanel" hidden>
 <div class="score-pill" id="sentenceScore">0</div>
 <p class="muted" id="sentenceHint"></p>
 <div id="sentenceBank" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px"></div>
 <div id="sentenceBuilt" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;min-height:40px;padding:12px;border:1.5px dashed #e5e0d5;border-radius:12px"></div>
-<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Next</button><button id="sentenceHome" type="button">Modes</button></div>
+<div class="flash-actions"><button class="primary-btn" id="sentenceCheck" type="button">Check karein</button><button id="sentenceClear" type="button">Saaf karein</button><button id="sentenceNext" type="button" hidden>Agla jumla</button><button id="sentenceHome" type="button">Modes</button></div>
 <p id="sentenceFeedback" class="quiz-result" aria-live="polite"></p>
 <div class="practice-summary" id="sentenceSummary" hidden><h3>Round complete!</h3><p id="sentenceSummaryScore"></p><p id="sentenceSummaryMissed"></p><button class="primary-btn" id="sentenceRetry" type="button">Dobara</button></div>
 </section>
@@ -182,7 +182,7 @@ const flashDeck = selectedLesson ? DECK.filter(card => card.lesson === selectedL
 const FLASH_KEY="ss-practice-flash";
 function loadKnown(){try{return JSON.parse(localStorage.getItem(FLASH_KEY)||"[]")}catch(e){return[]}}
 function saveKnown(list){localStorage.setItem(FLASH_KEY,JSON.stringify(list))}
-function updateHomeNote(){const known=loadKnown().filter(word=>flashDeck.some(card=>card.es===word));const el=document.getElementById("flashProgressNote");const label=selectedLesson?("Lesson "+selectedLesson+" flashcards: "):"Flashcards: ";el.textContent=known.length?(label+known.length+" / "+flashDeck.length+" marked as known on this device."): (label+"0 / "+flashDeck.length+" marked as known. Tap “I know this” while practising.")}
+function updateHomeNote(){const known=loadKnown().filter(word=>flashDeck.some(card=>card.es===word));const el=document.getElementById("flashProgressNote");const label=selectedLesson?("Lesson "+selectedLesson+" ke cards: "):"Flashcards: ";el.textContent=known.length?(label+known.length+" / "+flashDeck.length+" alfaaz yaad mark kiye gaye."): (label+"0 / "+flashDeck.length+" alfaaz yaad mark kiye gaye. Mashq ke dauran “Yeh mujhe aata hai” dabayein.")}
 
 const home=document.getElementById("homePanel"),flashPanel=document.getElementById("flashPanel"),matchPanel=document.getElementById("matchPanel"),listenPanel=document.getElementById("listenPanel"),sentencePanel=document.getElementById("sentencePanel");
 function show(p){[home,flashPanel,matchPanel,listenPanel,sentencePanel].forEach(x=>x.hidden=x!==p);if(p===home)updateHomeNote()}
@@ -196,7 +196,7 @@ if(selectedLesson){
 function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
 
 let order=[],idx=0,flipped=false;
-function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=c.en;back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Known ✓":"I know this";document.getElementById("flashKnownNote").textContent=isKnown?"This card is marked known on this device.":""}
+function renderFlash(){const c=order[idx];document.getElementById("flashScore").textContent=(idx+1)+"/"+order.length;document.getElementById("flashFront").textContent=c.es;const back=document.getElementById("flashBack");back.textContent=c.en;back.hidden=!flipped;const known=loadKnown();const isKnown=known.includes(c.es);document.getElementById("flashKnown").textContent=isKnown?"Yaad hai ✓":"Yeh mujhe aata hai";document.getElementById("flashKnownNote").textContent=isKnown?"Yeh card isi device par yaad mark hai.":""}
 document.getElementById("startFlash").onclick=()=>{const known=loadKnown();const unknown=flashDeck.filter(c=>!known.includes(c.es));order=shuffle(unknown.length?unknown:flashDeck);idx=0;flipped=false;show(flashPanel);renderFlash()};
 document.getElementById("flashFlip").onclick=()=>{flipped=!flipped;renderFlash()};
 document.getElementById("flashCard").onclick=()=>{flipped=!flipped;renderFlash()};
@@ -262,7 +262,7 @@ function finishListen(){
  document.getElementById("listenOpts").hidden=true;
  document.getElementById("listenFeedback").hidden=true;
  document.getElementById("listenNext").hidden=true;
- document.getElementById("listenSummaryScore").textContent="Score: "+Lc+" / "+L.length;
+ document.getElementById("listenSummaryScore").textContent="Aap ka score: "+Lc+" / "+L.length;
  const unique=[...new Map(missedListen.map(word=>[word.es,word])).values()];
  document.getElementById("listenSummaryMissed").textContent=unique.length
   ?("Ghalat alfaaz: "+unique.map(word=>word.es+" — "+word.en).join("; "))
@@ -315,7 +315,7 @@ function finishSent(){
  document.getElementById("sentenceCheck").hidden=true;
  document.getElementById("sentenceClear").hidden=true;
  document.getElementById("sentenceNext").hidden=true;
- document.getElementById("sentenceSummaryScore").textContent="Score: "+Sc+" / "+S.length;
+ document.getElementById("sentenceSummaryScore").textContent="Aap ka score: "+Sc+" / "+S.length;
  const unique=[...new Map(missedSent.map(item=>[item.en,item])).values()];
  document.getElementById("sentenceSummaryMissed").textContent=unique.length
   ?("Ghalat jumlay: "+unique.map(item=>item.en+" → "+item.p.join(" ")).join("; "))
