@@ -92,7 +92,7 @@
       '<a href="' + homeHref + '"><span aria-hidden="true">\u2302</span><small data-shell-copy="home">Home</small></a>' +
       '<a class="' + (!isLesson && !isPractice ? "active" : "") + '" href="' + levelIndexPrefix + 'index.html"' + (!isLesson && !isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u25A4</span><small data-shell-copy="learn">Learn</small></a>' +
       '<a class="' + (isPractice ? "active" : "") + '" href="' + practiceHref + '"' + (isPractice ? ' aria-current="page"' : "") + '><span aria-hidden="true">\u2726</span><small data-shell-copy="practice">Practice</small></a>' +
-      '<a href="' + levelIndexPrefix + 'index.html#progressText"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
+      '<a href="' + homeHref + '#progress"><span aria-hidden="true">\u25D4</span><small data-shell-copy="progress">Progress</small></a>' +
       '<button type="button" id="navLanguage"><span aria-hidden="true">\u6587</span><small data-shell-copy="language">Language</small></button>';
     document.body.append(nav);
     document.getElementById("navLanguage").addEventListener("click", openPicker);
