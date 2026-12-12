@@ -918,3 +918,5 @@ The source changes are not a deployment claim. Browser interaction, cache update
 **SS-12:** Word Explorer header and footer now use the existing horizontal logo image instead of clipped text spans. CSS gives the image a visible size; the asset was already cached offline. Source check passed; visual/device/live verification pending.
 
 **SS-13:** homepage now rotates a five-word selection daily from a ten-word local pool; the featured word is tappable and uses the existing es-ES browser speech helper. No paid API or new storage key. `app.js` syntax and date-selection simulation passed (ten local words; five unique words selected; selection changes by day). Real audio and device/live verification remain open.
+
+**SS-14:** added desktop/tablet Home, Learn, Practice and Progress links to the homepage and shared course/lesson header; the existing language control completes the five navigation actions. Mobile bottom navigation remains unchanged. Source syntax/path checks passed; tablet visual and live verification pending.
