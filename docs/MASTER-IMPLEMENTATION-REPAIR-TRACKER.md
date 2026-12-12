@@ -1336,3 +1336,12 @@ A public fetch after the code commits returned the live `sw.js` cache name `span
 ### Live deployment verification follow-up
 
 A cache-busted public fetch now returns `spanish-seekho-v114`, and the live homepage's `.practice-grid a` markup contains the four expected destinations (`#flash`, `#matching`, `#listening`, `#sentence`). This supersedes the earlier stale v113 fetch for deployment status: the updated service-worker and homepage are now publicly served. The fetch does not execute browser interactions. Keep SS-02's activity-panel launch test and SS-01's real Word Explorer search/runtime test pending.
+
+### SS-03 — Completed lessons look the same as new ones
+
+- **Status:** Shared source implementation committed; parser, six-level simulation and CSS structure checks passed; real-browser verification pending.
+- **Files:** `a1/app-shell.js`, `styles.css`, `sw.js`.
+- **Change:** Shared shell detects A1–C2 index routes, reads the existing `ss-a1-done` through `ss-c2-done` arrays and decorates matching `.unit-card` links. Completed cards display `Mukammal ✓ · Dobara dekhein`; the first unfinished lesson is highlighted as `Agla lesson →`. It does not write, clear, rename or migrate any saved progress. Service-worker cache advanced from v114 to v115.
+- **Commits:** shared shell `47734bca03dde2ed705dde8faa2e3d18198c5b77`; styles `85ea41049744583b43e55ead98a63cb09af3f60b`; service worker `05afa0a813bb9c2026e23e59057cc25d5152ba45`.
+- **Verification:** shared script parsed successfully. A mock-DOM test was run for each of A1, A2, B1, B2, C1 and C2 with lessons 01 and 03 saved; both were marked complete and lesson 02 was marked next. CSS brace balance is zero; the service worker precache includes the changed shell and stylesheet.
+- **Limitations:** simulated DOM is not a substitute for browser/Android testing with actual user data. Verify long status labels, first-lesson behavior, progress arrays, responsive layout and cache activation before release sign-off.
