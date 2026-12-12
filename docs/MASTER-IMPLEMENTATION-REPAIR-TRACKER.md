@@ -1382,3 +1382,11 @@ Continue with SS-03 (visible completed-lesson states) after checking all six lev
 - **Source verification:** inline JavaScript parses; all six quiz items remain; the prior English quiz question strings are absent; Lesson 1 practice link remains present; cache v123 is set.
 - **Remaining work:** this is the A1 Lesson 1 pilot only. Review and convert A1 Lessons 02–25 incrementally, then A2. The language picker still does not translate lesson bodies; Urdu-script coverage, RTL and device checks remain separate.
 - **Status:** pilot source correction committed on the repair branch; SS-04 remains open.
+### SS-09 — P2 — Continue card follows the last opened lesson
+
+- **Source finding:** the homepage chose the highest lesson number across all levels, which could send a learner to a later level or skip ahead after completing non-sequential lessons.
+- **Repair:** the shared lesson shell records the most recently opened core lesson in the new `ss-last-lesson` key. Homepage Continue now reopens that lesson if it is unfinished; if it is complete, it selects the next unfinished lesson in that level, then falls back to the first unfinished lesson. Existing level completion keys and saved data are unchanged.
+- **Fallback:** if the new key is absent, malformed or unavailable, the existing progress-key scan remains in use.
+- **Localization:** Continue message now names the level and lesson in Roman Urdu, Urdu and English.
+- **Source verification:** pending syntax and synthetic selection tests. Cache advanced one version so offline users receive the shared-shell update.
+- **Status:** source implementation prepared on repair branch; not deployed or live-verified.
