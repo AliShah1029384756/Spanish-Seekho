@@ -613,3 +613,5 @@ A1 Lesson 08 checkpoint made Roman Urdu-first with a 12-card recap deck and six 
 A1 Lessons 01–08 source pass consolidated: all eight Roman Urdu pages and matching practice links; inline scripts parse; 97 localized unique cards and 35 sentence patterns. Physical mobile/audio/offline/live checks still pending.
 
 A1 course landing page now uses Roman Urdu-first headings and lesson labels; Lesson 1 remains the primary action. Static checks pending.
+
+A1 course directory follow-up translated lesson card titles and progress/action labels into Roman Urdu; Lesson 1 remains the first action.
