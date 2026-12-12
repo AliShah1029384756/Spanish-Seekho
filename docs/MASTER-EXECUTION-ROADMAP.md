@@ -597,4 +597,4 @@ A1 Lesson 03 Roman Urdu and lesson-specific practice slice implemented; syntax a
 
 A1 Lesson 04 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
 
-A1 Lesson 05 Roman Urdu and lesson-specific practice slice implemented; static/synthetic checks pending.
+A1 Lesson 05 Roman Urdu and lesson-specific practice slice implemented; syntax and synthetic deck/sentence checks pass.
