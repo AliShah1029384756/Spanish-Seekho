@@ -77,15 +77,19 @@
   applyLanguage();
 
   const desktopHeader = document.querySelector(".topbar");
+  const desktopPath = location.pathname;
+  const desktopInLaterLevel = /\/(?:a2|b1|b2|c1|c2)(\/|$)/.test(desktopPath);
+  const desktopPracticeHref = desktopInLaterLevel ? "../a1/practice.html" : "practice.html";
+  const desktopHomeHref = "../index.html";
   if (desktopHeader && !desktopHeader.querySelector(".desktop-nav")) {
     const desktopNav = document.createElement("nav");
     desktopNav.className = "desktop-nav";
     desktopNav.setAttribute("aria-label", "Main navigation");
     desktopNav.innerHTML =
-      '<a href="' + homeHref + '" data-shell-copy="home">Home</a>' +
-      '<a href="' + levelIndexPrefix + 'index.html" data-shell-copy="learn">Learn</a>' +
-      '<a href="' + practiceHref + '" data-shell-copy="' + (inLaterLevel ? "practiceA1" : "practice") + '">Practice</a>' +
-      '<a href="' + homeHref + '#progress" data-shell-copy="progress">Progress</a>';
+      '<a href="' + desktopHomeHref + '" data-shell-copy="home">Home</a>' +
+      '<a href="index.html" data-shell-copy="learn">Learn</a>' +
+      '<a href="' + desktopPracticeHref + '" data-shell-copy="' + (desktopInLaterLevel ? "practiceA1" : "practice") + '">Practice</a>' +
+      '<a href="' + desktopHomeHref + '#progress" data-shell-copy="progress">Progress</a>';
     const languageControl = desktopHeader.querySelector("#languageButton");
     desktopHeader.insertBefore(desktopNav, languageControl || null);
   }
