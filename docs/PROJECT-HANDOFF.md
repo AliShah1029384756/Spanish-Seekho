@@ -32,7 +32,7 @@ Important: the audit confirms files and visible topic/section structures, not fu
 - A2: core pathway lessons 01–23 plus separate end-of-level modules 25–28. All 24 core outcomes have strong internal mapping evidence. Closing pages have been deployed and their primary interactions smoke-tested; see tracker sections 4, 18.2 and 19.
 - B1: Core lessons 01–24 and separate closing modules 25–28 are implemented and have received a consolidated source-level curriculum/language/quiz review. Corrections include unit labels, one translation, Spanish phrasing, Module 27 listening evidence and B1 mobile navigation. The latest B1 content commit was built and deployed successfully in Pages run 45460248990 (run 578); live route/interaction QA remains pending. Earlier live 8/8 evidence is limited to B1-01, B1-02 and B1-07. B2 authoring may proceed in parallel by explicit owner decision dated 25 November 2026; B1 release QA remains pending and is not waived.
 - Spain Life: 6 modules.
-- Current service-worker cache version: `spanish-seekho-v79` (bumped after the Word Explorer definition-translation source update; runtime behaviour still requires QA); four A1 end-of-level pages, A2 lessons 21–23, A2 end-of-level modules 25–28, and B1 index, lessons 01–24 and closing modules 25–28 are in its precache list. This configures update caching; real offline behaviour remains untested.
+- Current service-worker cache version: `spanish-seekho-v142` (bumped after the Word Explorer definition-translation source update; runtime behaviour still requires QA); four A1 end-of-level pages, A2 lessons 21–23, A2 end-of-level modules 25–28, and B1 index, lessons 01–24 and closing modules 25–28 are in its precache list. This configures update caching; real offline behaviour remains untested.
 
 A1 and A2 are starter pathways, not claims of complete CEFR syllabi. B1 now has 24 core lessons and four closing activities at source level, but remains source-reviewed rather than release-verified. No official CEFR accreditation or certification is claimed. Inspect current files before assuming this snapshot is still current.
 
@@ -1049,3 +1049,16 @@ The owner-provided `Spanish Seekho UX UI and functional audit.md` is the active 
 - A1 Lesson 14 negative sentence / sentence order quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, score and completion feedback; title, section labels and instructions are Roman Urdu-first.
 - JavaScript syntax parsing passed and all eight questions/correct answers were checked against the lesson content. Interactive mock run, real browser rendering/language switching, RTL layout and human copy review remain pending.
 - SS-04 remains open for A1 Lessons 15–25, full practice meanings, A2, human copy review and real browser switching.
+
+
+## Active SS-04 localization handoff — 13 December 2026
+
+The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localization. This active workstream supersedes older “next task” snapshots above where they conflict; do not restart Phase 6.0 or redo completed work without checking the latest tracker entry.
+
+- A1 Lessons **01–15** quiz content is localized in Roman Urdu, Urdu and English. Lessons 01–14 were completed before this handoff; Lesson 15 was implemented in commit `aaf4888ebc26d4f6aa2d174ddbeb3076c811da84`.
+- Lesson 15 preserves its original eight questions, 6/8 threshold, lesson ID, `ss-a1-done` key and save call. Selected answers and finished results survive language switching through `ssRefreshLessonQuiz`.
+- Current service-worker cache: **v142**. Lesson 15 is already in the precache list; only the cache version required a bump. The v142 change is recorded in the master tracker.
+- For every next lesson: localize quiz questions/options/explanations/status/score/completion in all three languages; preserve question/answer identity and existing progress behaviour; run JS syntax and available mock tests; bump cache; update the master tracker and this handoff.
+- **Next implementation:** A1 Lesson 16, then continue sequentially through Lesson 25. After A1 lessons, finish A1 practice activities and continue A2 localization. Do not redo Lessons 01–15.
+- **QA limitation:** No real browser/device test has been completed for this Lesson 15 commit. Language-switch interaction, Urdu RTL, TTS, mobile layout, live Pages propagation and offline behaviour must remain labelled unverified until evidence exists.
+- Keep the original UX/UI audit findings **SS-01–SS-24** and the master implementation tracker as the source of truth. Record incremental changes there; do not replace or renumber the audit.
