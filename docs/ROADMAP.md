@@ -421,3 +421,6 @@ The owner-provided UX/UI and functional audit is now being implemented as a sepa
 Owner-authorized localization implementation has progressed through **A1 Lessons 01–15** for quiz questions, options, explanations and result/completion feedback in Roman Urdu, Urdu and English. Lesson 15 is committed as `aaf4888ebc26d4f6aa2d174ddbeb3076c811da84`; service-worker cache is **v142**. Existing lesson IDs, answer identity, pass threshold and progress-saving keys are preserved. This is incremental lesson-quiz localization, not full translation of every lesson paragraph or the entire site.
 
 **Next localization sequence:** A1 Lessons 16–20, then 21–25; complete the remaining A1 practice activities; then proceed through A2. Real browser/device, Urdu RTL, TTS, live deployment and offline QA must be reported separately and must not be inferred from source commits.
+
+
+**SS-04 Lesson 16 update:** A1 Lesson 16 town/directions quiz is now localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. Commit: `37f2fb38eb34fddad987317ef94cf9a4fdbc0ee6`; service-worker cache: **v143**. Existing progress key, lesson ID and 6/8 threshold are preserved. JS syntax and question-count checks passed; browser/RTL/TTS/mobile/live QA remain unverified. Next: Lesson 17.
