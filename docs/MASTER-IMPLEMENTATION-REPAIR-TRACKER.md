@@ -1675,3 +1675,14 @@ Repository main now contains service-worker cache **v140**. Public propagation a
 ### Deployment checkpoint — after SS-04 Lesson 14 localization
 
 Repository main now contains service-worker cache **v141**. Public propagation and real browser testing remain unverified.
+
+
+### SS-04 incremental update — A1 Lesson 15 quiz localization (13 December 2026)
+
+- **Status:** A1 Lessons 01–15 quiz content now supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 15 calendar/schedules quiz now localizes all eight questions, options, explanations, answer status, score and completion feedback in all three languages through the shared `ssRefreshLessonQuiz` hook. Language changes preserve selected answers and completed results. The Spain-specific date item distinguishes the common Spain form `el uno de febrero` from the also-understood `el primero de febrero`.
+- **Progress safety:** Preserved all eight questions, answer indices, 6/8 completion threshold, `ssSaveProgress("ss-a1-done","lesson-15")`, lesson URL, and existing navigation. No progress key or lesson ID was changed.
+- **Commit:** Lesson 15 localization `aaf4888ebc26d4f6aa2d174ddbeb3076c811da84`.
+- **Cache:** Service worker advanced from v141 to **v142**; Lesson 15 was already present in the precache list. Cache update commit: `8aee08ec2a1d2322658b217b77356043b7c8f13f`.
+- **Verification:** Source-level checks confirm eight question records with Roman Urdu/Urdu/English variants, shared language-refresh hook registration, preserved answer identity and progress-save call. Real browser interaction, RTL rendering, TTS, mobile layout and live deployment remain unverified until separately tested.
+- **Next:** Continue A1 Lessons 16–20, then 21–25; complete A1 practice activities and proceed to A2 localization. Keep the 24 original UX/UI audit findings SS-01–SS-24 as the source of truth; do not repeat completed fixes.
