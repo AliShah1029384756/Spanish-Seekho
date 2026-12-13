@@ -1686,3 +1686,14 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Cache:** Service worker advanced from v141 to **v142**; Lesson 15 was already present in the precache list. Cache update commit: `8aee08ec2a1d2322658b217b77356043b7c8f13f`.
 - **Verification:** Source-level checks confirm eight question records with Roman Urdu/Urdu/English variants, shared language-refresh hook registration, preserved answer identity and progress-save call. Real browser interaction, RTL rendering, TTS, mobile layout and live deployment remain unverified until separately tested.
 - **Next:** Continue A1 Lessons 16–20, then 21–25; complete A1 practice activities and proceed to A2 localization. Keep the 24 original UX/UI audit findings SS-01–SS-24 as the source of truth; do not repeat completed fixes.
+
+
+### SS-04 incremental update — A1 Lesson 16 quiz localization (13 December 2026)
+
+- **Status:** A1 Lessons 01–16 quiz content supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 16 town/directions quiz now localizes all eight questions, options, explanations, answer status, score and completion feedback in all three languages through the shared `ssRefreshLessonQuiz` hook. Language changes preserve selected answers and completed results.
+- **Progress safety:** Preserved all eight questions, correct-answer indices, 6/8 completion threshold, `ssSaveProgress("ss-a1-done","lesson-16")`, lesson URL and existing navigation.
+- **Commit:** Lesson 16 localization `37f2fb38eb34fddad987317ef94cf9a4fdbc0ee6`.
+- **Cache:** Service worker advanced from v142 to **v143** (commit `9e68e982f2aee6529e3bc5ac5449d8b6788371fa`). Lesson 16 was already in the precache list.
+- **Verification:** Inline quiz script passed JavaScript syntax parsing; eight question records confirmed. Full interactive mock, real browser interaction, Urdu RTL rendering, TTS, mobile layout and live deployment remain unverified.
+- **Next:** Continue A1 Lesson 17, then sequentially through Lesson 25; complete A1 practice meanings, then A2. Keep SS-01–SS-24 as the source of truth; do not redo completed fixes.
