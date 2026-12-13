@@ -1062,3 +1062,12 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - **Next implementation:** A1 Lesson 16, then continue sequentially through Lesson 25. After A1 lessons, finish A1 practice activities and continue A2 localization. Do not redo Lessons 01–15.
 - **QA limitation:** No real browser/device test has been completed for this Lesson 15 commit. Language-switch interaction, Urdu RTL, TTS, mobile layout, live Pages propagation and offline behaviour must remain labelled unverified until evidence exists.
 - Keep the original UX/UI audit findings **SS-01–SS-24** and the master implementation tracker as the source of truth. Record incremental changes there; do not replace or renumber the audit.
+
+
+## SS-04 A1 Lesson 16 quiz localization update — 13 December 2026
+
+- Repository service-worker cache is now **v143** (supersedes v142).
+- A1 Lesson 16 town/directions quiz now supports Roman Urdu, Urdu and English for all eight questions, options, explanations, status, score and completion feedback. The shared language refresh preserves selected answers and finished results.
+- Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-16")` progress behaviour remain unchanged. Lesson 16 was already precached.
+- Inline JavaScript syntax parsing passed and all eight question records were confirmed. Full interactive mock, real browser rendering/language switching, RTL layout, TTS, mobile layout and live deployment remain pending.
+- **Next:** A1 Lesson 17, continuing sequentially to Lesson 25; then A1 practice activities and A2 localization. Do not redo Lessons 01–16.
