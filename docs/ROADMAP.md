@@ -414,3 +414,10 @@ The owner-provided UX/UI and functional audit is now being implemented as a sepa
 **SS-06 update:** corrected A1 Lesson 06 `zumo/gracias` Urdu approximations to use `تھ` with a learner-facing approximation note, and fixed the stress cue for `propietario` in Spain Housing. Homepage/A1 Lesson 01 already show the silent-h pronunciation as OH-la / اولا. Inline scripts parse; cache is v116. Other A1/A2 Urdu /θ/ cues still require careful phrase-by-phrase review against the pronunciation policy; this is not a global sign-off.
 
 **Deployment follow-up:** public cache-busted fetch currently returns service-worker v115; repository main is at v116. SS-03 is now represented in the public cache version. SS-06's two pronunciation-page changes are not yet confirmed live; wait for v116 before live-page checks.
+
+
+## SS-04 localization progress — 13 December 2026
+
+Owner-authorized localization implementation has progressed through **A1 Lessons 01–15** for quiz questions, options, explanations and result/completion feedback in Roman Urdu, Urdu and English. Lesson 15 is committed as `aaf4888ebc26d4f6aa2d174ddbeb3076c811da84`; service-worker cache is **v142**. Existing lesson IDs, answer identity, pass threshold and progress-saving keys are preserved. This is incremental lesson-quiz localization, not full translation of every lesson paragraph or the entire site.
+
+**Next localization sequence:** A1 Lessons 16–20, then 21–25; complete the remaining A1 practice activities; then proceed through A2. Real browser/device, Urdu RTL, TTS, live deployment and offline QA must be reported separately and must not be inferred from source commits.
