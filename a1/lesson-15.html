@@ -70,19 +70,63 @@
 <div class="lesson-nav"><a href="lesson-14.html">← Previous lesson</a><a href="index.html">All A1 lessons</a><a href="lesson-16.html">Next lesson →</a></div>
 </main><footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation spellings are approximations. Audio depends on the Spanish voice available on your device. Lessons remain open in any order; quiz scores do not unlock or lock content.</small></footer>
 <script>
-const questions=[
-{q:"Which day is Monday in Spanish?",o:["martes","lunes","jueves"],a:1,why:"Lunes means Monday. Spanish weeks commonly begin with lunes."},
-{q:"Which month means September?",o:["septiembre","diciembre","febrero"],a:0,why:"Septiembre is September."},
-{q:"Choose the correct phrase for “in May”.",o:["a mayo","en mayo","el mayo"],a:1,why:"Use en with a month: en mayo."},
-{q:"In Spain, which is the more usual way to say “the 1st of February” as a calendar date?",o:["el uno de febrero","el primero de febrero","el primer febrero"],a:0,why:"In Spain, el uno de febrero is more usual for the first day of the month; el primero de febrero is common in much of Latin America. Both are valid regional forms."},
-{q:"What does “Trabajo los lunes” mean?",o:["I work this Monday only.","I work on Mondays.","I worked on Monday."],a:1,why:"Los + weekday expresses a repeated routine: on Mondays."},
-{q:"Which is the common date format in Spain?",o:["month/day/year","day/month/year","year/month/day only"],a:1,why:"Spain commonly writes dates day/month/year, for example 18/11/2026."},
-{q:"Complete: La clase es ___ las nueve.",o:["en","de","a"],a:2,why:"Use a las with a clock time: a las nueve."},
-{q:"What does “la semana que viene” mean?",o:["last week","next week","this morning"],a:1,why:"La semana que viene means next week."}
+const questionBank=[
+{a:1,english:{q:"Which day is Monday in Spanish?",o:["martes","lunes","jueves"],why:"Lunes means Monday. Spanish weeks commonly begin with lunes."},roman:{q:"Spanish mein Monday ko haftay ka kaunsa din kehte hain?",o:["martes","lunes","jueves"],why:"Lunes ka matlab Monday hai. Spanish mein haftay ka aaghaz aam tor par lunes se hota hai."},urdu:{q:"ہسپانوی میں پیر کو ہفتے کا کون سا دن کہتے ہیں؟",o:["martes","lunes","jueves"],why:"Lunes کا مطلب پیر ہے۔ ہسپانوی میں ہفتے کا آغاز عموماً lunes سے ہوتا ہے۔"}},
+{a:0,english:{q:"Which month means September?",o:["septiembre","diciembre","febrero"],why:"Septiembre means September."},roman:{q:"September ke liye Spanish month kaunsa hai?",o:["septiembre","diciembre","febrero"],why:"Septiembre ka matlab September hai."},urdu:{q:"September کے لیے ہسپانوی مہینہ کون سا ہے؟",o:["septiembre","diciembre","febrero"],why:"Septiembre کا مطلب ستمبر ہے۔"}},
+{a:1,english:{q:"Choose the correct phrase for “in May”.",o:["a mayo","en mayo","el mayo"],why:"Use en with a month: en mayo."},roman:{q:"“May mein” ke liye durust phrase chunein.",o:["a mayo","en mayo","el mayo"],why:"Month ke saath en use hota hai: en mayo."},urdu:{q:"“مئی میں” کے لیے درست فقرہ منتخب کریں۔",o:["a mayo","en mayo","el mayo"],why:"مہینے کے ساتھ en استعمال ہوتا ہے: en mayo۔"}},
+{a:0,english:{q:"In Spain, what is the more usual way to say the calendar date “1 February”?",o:["el uno de febrero","el primero de febrero","el primer febrero"],why:"In Spain, el uno de febrero is the usual calendar-date form. El primero de febrero is also understood and is more common in many Latin American varieties."},roman:{q:"Spain mein calendar date “1 February” kehne ka zyada aam tareeqa kaunsa hai?",o:["el uno de febrero","el primero de febrero","el primer febrero"],why:"Spain mein date ke liye el uno de febrero aam hai. El primero de febrero bhi samajh aata hai aur Latin America ki kai varieties mein zyada common hai."},urdu:{q:"اسپین میں کیلنڈر کی تاریخ “1 فروری” کہنے کا زیادہ عام طریقہ کون سا ہے؟",o:["el uno de febrero","el primero de febrero","el primer febrero"],why:"اسپین میں تاریخ کے لیے el uno de febrero عام ہے۔ el primero de febrero بھی سمجھا جاتا ہے اور لاطینی امریکہ کی کئی اقسام میں زیادہ رائج ہے۔"}},
+{a:1,english:{q:"What does “Trabajo los lunes” mean?",o:["I work this Monday only.","I work on Mondays.","I worked on Monday."],why:"Los + weekday expresses a repeated routine: on Mondays."},roman:{q:"“Trabajo los lunes” ka kya matlab hai?",o:["Main sirf is Monday ko kaam karta hun.","Main har Monday kaam karta hun.","Main ne Monday ko kaam kiya."],why:"Los + weekday baar baar hone wala routine batata hai: har Monday."},urdu:{q:"“Trabajo los lunes” کا کیا مطلب ہے؟",o:["میں صرف اس پیر کو کام کرتا ہوں۔","میں ہر پیر کو کام کرتا ہوں۔","میں نے پیر کو کام کیا۔"],why:"Los + ہفتے کا دن بار بار ہونے والے معمول کو ظاہر کرتا ہے: ہر پیر کو۔"}},
+{a:1,english:{q:"Which is the common date format in Spain?",o:["month/day/year","day/month/year","year/month/day only"],why:"Spain commonly writes dates day/month/year, for example 18/11/2026."},roman:{q:"Spain mein date likhne ka aam format kaunsa hai?",o:["month/day/year","day/month/year","sirf year/month/day"],why:"Spain mein aam tor par pehle din, phir month aur phir year likhte hain, jaise 18/11/2026."},urdu:{q:"اسپین میں تاریخ لکھنے کا عام طریقہ کون سا ہے؟",o:["month/day/year","day/month/year","صرف year/month/day"],why:"اسپین میں عموماً پہلے دن، پھر مہینہ اور آخر میں سال لکھتے ہیں، مثلاً 18/11/2026۔"}},
+{a:2,english:{q:"Complete: La clase es ___ las nueve.",o:["en","de","a"],why:"Use a las with a clock time: a las nueve."},roman:{q:"Jumla mukammal karein: La clase es ___ las nueve.",o:["en","de","a"],why:"Clock time ke saath a las use hota hai: a las nueve."},urdu:{q:"جملہ مکمل کریں: La clase es ___ las nueve۔",o:["en","de","a"],why:"گھڑی کے وقت کے ساتھ a las استعمال ہوتا ہے: a las nueve۔"}},
+{a:1,english:{q:"What does “la semana que viene” mean?",o:["last week","next week","this morning"],why:"La semana que viene means next week."},roman:{q:"“La semana que viene” ka kya matlab hai?",o:["Pichla hafta","Agla hafta","Aaj subah"],why:"La semana que viene ka matlab agla hafta hai."},urdu:{q:"“La semana que viene” کا کیا مطلب ہے؟",o:["گزشتہ ہفتہ","اگلا ہفتہ","آج صبح"],why:"La semana que viene کا مطلب اگلا ہفتہ ہے۔"}}
 ];
-questions.forEach(q=>{const c=q.o[q.a];for(let i=q.o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.o[i],q.o[j]]=[q.o[j],q.o[i]]}q.a=q.o.indexOf(c)});
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 8 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==8;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});document.getElementById("quizResult").textContent="Your score: "+score+" / 8. "+(score>=6?"Excellent work!":"Review the explanations and practise again.");document.getElementById("finishQuiz").dataset.done="yes";if(score>=6){if(window.ssSaveProgress("ss-a1-done","lesson-15")){document.getElementById("completeBox").hidden=false;}}});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"8 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 8. {message}",excellent:"Bohat khoob!",retry:"Wazahat dobara dekhein aur phir koshish karein.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Ab aap weekdays, months, dates aur simple appointments discuss kar sakte hain.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"8 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 8۔ {message}",excellent:"بہت خوب!",retry:"وضاحتیں دوبارہ دیکھیں اور پھر کوشش کریں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! اب آپ ہفتے کے دن، مہینے، تاریخیں اور سادہ اپائنٹمنٹس کے بارے میں بات کر سکتے ہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 8 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 8. {message}",excellent:"Excellent work!",retry:"Review the explanations and try again.",completeTitle:"Lesson completed!",completeText:"Well done! You can now discuss weekdays, months, dates and simple appointments.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questionBank.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':'')+(finished?' disabled':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questionBank.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",score>=6?currentQuizCopy.excellent:currentQuizCopy.retry);
+  if(!completeBox.hidden){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;}
+ }else quizResult.textContent="";
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questionBank.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questionBank.length)return;
+ finished=true;
+ renderQuiz();
+ const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ if(score>=6&&window.ssSaveProgress("ss-a1-done","lesson-15")){
+  completeBox.hidden=false;
+  completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;
+  completeBox.querySelector("p").textContent=currentQuizCopy.completeText;
+  completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;
+ }
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script></body></html>
