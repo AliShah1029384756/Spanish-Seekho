@@ -1731,3 +1731,13 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 
 
 **Lesson 19 follow-up validation:** Corrected the quiz option class composition so the selected answer and correct-answer styling can coexist after submission; the updated inline script passed JavaScript syntax parsing. Follow-up source commit: `7abf8ab70161633046a482eeb462d9859173b679`. This is a presentation-only correction; question content, 9/12 threshold and progress key are unchanged.
+
+
+### SS-04 incremental update — A1 Lesson 20 quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–20 quiz content supports Roman Urdu, Urdu and English; broader lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 20 weather/seasons quiz now localizes all eight questions, options, explanations, answer status, score and completion feedback in all three languages through `ssRefreshLessonQuiz`. Selected answers and completed results are preserved when the learner changes language.
+- **Progress safety:** Preserved all eight questions, correct-answer indices, 6/8 pass threshold, `ssSaveProgress("ss-a1-done","lesson-20")`, lesson URL and existing navigation. Lesson 20 was already precached.
+- **Commits:** Lesson `730ddfb1b20f6ade104082cc07c4fb3f8aef3113`; service-worker cache v147 `3d3118d6d0d0d56b0a226a4a7e93d07e4d8bf99a`.
+- **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual question records, language-refresh hook, 6/8 threshold and original progress-save call were confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
+- **Next:** Continue A1 Lessons 21–25; then complete A1 practice activities and proceed to A2. Do not redo Lessons 01–20.
