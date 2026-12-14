@@ -1759,3 +1759,13 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Progress safety:** Preserved eight questions, correct-answer identities, original 6/8 pass threshold, `ssSaveProgress("ss-a1-done","lesson-22")`, lesson URL and navigation. Lesson 22 was already precached.
 - **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual records and original progress-save/threshold markers confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
 - **Next:** Continue A1 Lessons 23–25; then complete A1 practice activities and proceed to A2. Do not redo Lessons 01–22.
+
+
+### SS-04 incremental update — A1 Lesson 23 quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–23 quiz content supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 23 body/health quiz localizes all eight questions, options, explanations, answer status, score, pass/fail and completion feedback in all three languages through `ssRefreshLessonQuiz`. Language switching preserves selected answers and the finished result.
+- **Progress safety:** Preserved eight questions, correct-answer identities, original 6/8 threshold, `ssSaveProgress("ss-a1-done","lesson-23")`, lesson URL and navigation. Lesson 23 was already precached; service-worker cache advanced from v149 to v150.
+- **Commits:** Lesson `ec32bda5eb823a384697185f019892f46918ab2b`; service-worker update `ce466de04165f26d71044e93117eb07c3193f528`.
+- **Verification:** Source structure and preservation markers checked. Browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
+- **Next:** Continue A1 Lessons 24–25; then complete A1 practice activities and proceed to A2. Do not redo Lessons 01–23.
