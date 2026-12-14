@@ -82,7 +82,7 @@ function renderQuiz(preferredLanguage){
  let lang=preferredLanguage||"roman";
  try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
  currentQuizCopy=quizCopy[lang]||quizCopy.roman;
- quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':'')+(finished?' disabled':'')+(finished&&j===item.a?' class="correct"':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':(finished&&j===item.a?' class="correct"':''))+(finished?' disabled':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
  quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
  finishButton.textContent=currentQuizCopy.finish;
  finishButton.disabled=finished||Object.keys(answers).length!==questions.length;
