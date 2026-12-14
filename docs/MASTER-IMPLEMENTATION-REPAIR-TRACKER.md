@@ -1728,3 +1728,6 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Commits:** Lesson `bc1d254ee723e2eb612c839c7b9a81ffb83f139a`; service-worker cache v146 `2e6f2fefeeb60519120acf97bdb54b16a13a07a3`.
 - **Verification:** Inline JavaScript syntax parsing passed; 12 tri-lingual question records, original threshold and progress-save call were confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
 - **Next:** Continue A1 Lesson 20, then Lessons 21–25; complete A1 practice activities, then proceed to A2. Do not redo Lessons 01–19.
+
+
+**Lesson 19 follow-up validation:** Corrected the quiz option class composition so the selected answer and correct-answer styling can coexist after submission; the updated inline script passed JavaScript syntax parsing. Follow-up source commit: `7abf8ab70161633046a482eeb462d9859173b679`. This is a presentation-only correction; question content, 9/12 threshold and progress key are unchanged.
