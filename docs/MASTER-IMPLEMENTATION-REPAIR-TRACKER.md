@@ -1718,3 +1718,13 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Commits:** Lesson `64d97d2de9301aad47e6176142cf4455c5144592`; service-worker cache v145 `969c148787f42317102d7b26a78e0526ac2b1953`.
 - **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual question records, refresh hook and existing progress-save call were confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
 - **Next:** Continue A1 Lesson 19, then Lessons 20–25; complete A1 practice activities, then proceed to A2. Do not redo Lessons 01–18.
+
+
+### SS-04 incremental update — A1 Lesson 19 checkpoint quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–19 quiz/checkpoint content supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 19's 12-question mixed A1 checkpoint now localizes every question, option, explanation, answer count, score/percentage, pass/fail message, retry note and completion message in all three languages through `ssRefreshLessonQuiz`. Language switching preserves selected answers and finished results.
+- **Progress safety:** Preserved all 12 questions, correct-answer identity, original 9/12 (75%) pass threshold, `ssSaveProgress("ss-a1-done","lesson-19")`, checkpoint completion behavior and navigation. Lesson 19 was already precached.
+- **Commits:** Lesson `bc1d254ee723e2eb612c839c7b9a81ffb83f139a`; service-worker cache v146 `2e6f2fefeeb60519120acf97bdb54b16a13a07a3`.
+- **Verification:** Inline JavaScript syntax parsing passed; 12 tri-lingual question records, original threshold and progress-save call were confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
+- **Next:** Continue A1 Lesson 20, then Lessons 21–25; complete A1 practice activities, then proceed to A2. Do not redo Lessons 01–19.
