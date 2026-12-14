@@ -436,3 +436,6 @@ Owner-authorized localization implementation has progressed through **A1 Lessons
 
 
 **Lesson 19 follow-up validation:** Corrected the quiz option class composition so the selected answer and correct-answer styling can coexist after submission; the updated inline script passed JavaScript syntax parsing. Follow-up source commit: `7abf8ab70161633046a482eeb462d9859173b679`. This is a presentation-only correction; question content, 9/12 threshold and progress key are unchanged.
+
+
+**SS-04 Lesson 20 update (14 December 2026):** A1 Lesson 20 weather/seasons quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. Commit: `730ddfb1b20f6ade104082cc07c4fb3f8aef3113`; service-worker cache: **v147** (commit `3d3118d6d0d0d56b0a226a4a7e93d07e4d8bf99a`). Original progress key and 6/8 pass threshold are preserved. JS syntax and question-count checks passed; browser/RTL/TTS/mobile/live/offline QA remain unverified. Next: Lesson 21.
