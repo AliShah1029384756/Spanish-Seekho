@@ -84,18 +84,60 @@
 <footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation guides are approximations. Lessons remain open in any order.</small></footer>
 <script>
 const questions=[
-{q:"How do you ask “What’s the weather like?”",o:["¿Qué hora es?","¿Qué tiempo hace?","¿Dónde estás?"],a:1,why:"¿Qué tiempo hace? is the standard question for the weather."},
-{q:"What does “Hace frío” mean?",o:["It’s hot.","It’s cold.","It’s raining."],a:1,why:"Hace frío = it is cold."},
-{q:"“Llueve” means…",o:["It’s sunny.","It’s raining.","It’s windy."],a:1,why:"Llueve = it is raining / it rains."},
-{q:"Which season is “el verano”?",o:["Winter","Summer","Spring"],a:1,why:"El verano = summer."},
-{q:"“Está nublado” means…",o:["It’s cloudy.","It’s snowing.","It’s hot."],a:0,why:"Está nublado describes cloudy weather."},
-{q:"Choose the correct phrase for “It’s sunny.”",o:["Hace sol.","Hace frío.","Hay solado."],a:0,why:"Hace sol is the natural expression for sunny weather."},
-{q:"What is “la primavera”?",o:["Autumn","Spring","Winter"],a:1,why:"La primavera = spring."},
-{q:"“Necesito un paraguas” means…",o:["I need a coat.","I need an umbrella.","I need sunglasses."],a:1,why:"Un paraguas = an umbrella."}
+{a:1,english:{q:"How do you ask “What’s the weather like?”",o:["¿Qué hora es?","¿Qué tiempo hace?","¿Dónde estás?"],why:"¿Qué tiempo hace? is the standard question for the weather."},roman:{q:"“Mausam kaisa hai?” Spanish mein kaise poochte hain?",o:["¿Qué hora es?","¿Qué tiempo hace?","¿Dónde estás?"],why:"¿Qué tiempo hace? mausam ke bare mein poochne ka aam Spanish sawal hai."},urdu:{q:"“موسم کیسا ہے؟” ہسپانوی میں کیسے پوچھتے ہیں؟",o:["¿Qué hora es?","¿Qué tiempo hace?","¿Dónde estás?"],why:"¿Qué tiempo hace? موسم کے بارے میں پوچھنے کا عام ہسپانوی سوال ہے۔"}},
+{a:1,english:{q:"What does “Hace frío” mean?",o:["It’s hot.","It’s cold.","It’s raining."],why:"Hace frío means it is cold."},roman:{q:"“Hace frío” ka kya matlab hai?",o:["Garmi hai.","Thand hai.","Barish ho rahi hai."],why:"Hace frío ka matlab thand hai ya mausam thanda hai."},urdu:{q:"“Hace frío” کا کیا مطلب ہے؟",o:["گرمی ہے۔","سردی ہے۔","بارش ہو رہی ہے۔"],why:"Hace frío کا مطلب سردی ہے یا موسم ٹھنڈا ہے۔"}},
+{a:1,english:{q:"“Llueve” means…",o:["It’s sunny.","It’s raining.","It’s windy."],why:"Llueve means it is raining / it rains."},roman:{q:"“Llueve” ka kya matlab hai?",o:["Dhoop nikli hui hai.","Barish ho rahi hai.","Hawa chal rahi hai."],why:"Llueve ka matlab barish ho rahi hai hai."},urdu:{q:"“Llueve” کا کیا مطلب ہے؟",o:["دھوپ نکلی ہوئی ہے۔","بارش ہو رہی ہے۔","ہوا چل رہی ہے۔"],why:"Llueve کا مطلب بارش ہو رہی ہے۔"}},
+{a:1,english:{q:"Which season is “el verano”?",o:["Winter","Summer","Spring"],why:"El verano means summer."},roman:{q:"“El verano” kaunsa mausam hai?",o:["Sardi","Garmi","Bahar"],why:"El verano ka matlab garmiyon ka mausam hai."},urdu:{q:"“El verano” کون سا موسم ہے؟",o:["سرما","گرما","بہار"],why:"El verano کا مطلب گرمیوں کا موسم ہے۔"}},
+{a:0,english:{q:"“Está nublado” means…",o:["It’s cloudy.","It’s snowing.","It’s hot."],why:"Está nublado describes cloudy weather."},roman:{q:"“Está nublado” ka kya matlab hai?",o:["Badal chhaye hue hain.","Baraf gir rahi hai.","Garmi hai."],why:"Está nublado badal chhaye hone ya abr aalood mausam ko bayan karta hai."},urdu:{q:"“Está nublado” کا کیا مطلب ہے؟",o:["بادل چھائے ہوئے ہیں۔","برف گر رہی ہے۔","گرمی ہے۔"],why:"Está nublado کا مطلب ہے کہ آسمان پر بادل چھائے ہوئے ہیں۔"}},
+{a:0,english:{q:"Choose the correct phrase for “It’s sunny.”",o:["Hace sol.","Hace frío.","Hay solado."],why:"Hace sol is the natural expression for sunny weather."},roman:{q:"“Dhoop nikli hui hai” ke liye durust jumla chunein.",o:["Hace sol.","Hace frío.","Hay solado."],why:"Dhoop ya sunny weather ke liye fitri Spanish expression Hace sol hai."},urdu:{q:"“دھوپ نکلی ہوئی ہے” کے لیے درست جملہ منتخب کریں۔",o:["Hace sol.","Hace frío.","Hay solado."],why:"دھوپ یا دھوپ والے موسم کے لیے فطری ہسپانوی فقرہ Hace sol ہے۔"}},
+{a:1,english:{q:"What is “la primavera”?",o:["Autumn","Spring","Winter"],why:"La primavera means spring."},roman:{q:"“La primavera” kaunsa mausam hai?",o:["Khizan","Bahar","Sardi"],why:"La primavera ka matlab bahar ka mausam hai."},urdu:{q:"“La primavera” کون سا موسم ہے؟",o:["خزاں","بہار","سرما"],why:"La primavera کا مطلب بہار کا موسم ہے۔"}},
+{a:1,english:{q:"“Necesito un paraguas” means…",o:["I need a coat.","I need an umbrella.","I need sunglasses."],why:"Un paraguas means an umbrella."},roman:{q:"“Necesito un paraguas” ka kya matlab hai?",o:["Mujhe coat chahiye.","Mujhe chhatri chahiye.","Mujhe dhoop ka chashma chahiye."],why:"Un paraguas ka matlab chhatri hai; necesito ka matlab mujhe zaroorat hai."},urdu:{q:"“Necesito un paraguas” کا کیا مطلب ہے؟",o:["مجھے کوٹ چاہیے۔","مجھے چھتری چاہیے۔","مجھے دھوپ کا چشمہ چاہیے۔"],why:"Un paraguas کا مطلب چھتری ہے؛ necesito کا مطلب مجھے ضرورت ہے۔"}}
 ];
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 8 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==8;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});const passed=score>=6;document.getElementById("quizResult").textContent="Your score: "+score+" / 8. "+(passed?"Lesson completed — well done!":"Review the explanations and try again.");document.getElementById("finishQuiz").dataset.done="yes";if(passed){if(window.ssSaveProgress("ss-a1-done","lesson-20")){document.getElementById("completeBox").hidden=false;}document.getElementById("retryNote").textContent="Progress is saved on this device.";}else{document.getElementById("retryNote").textContent="Page reload karke dobara attempt kar sakte hain.";}});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"8 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 8. {message}",passed:"Lesson mukammal — bohat khoob!",failed:"Wazahat dekhein aur dobara koshish karein.",retryPassed:"Aap ki progress is device par save ho gayi hai.",retryFailed:"Page reload karke dobara attempt kar sakte hain.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Ab aap mausam, darja-e-hararat, barish aur mausamon ke bare mein Spanish mein baat kar sakte hain.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"8 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 8۔ {message}",passed:"سبق مکمل — بہت خوب!",failed:"وضاحتیں دیکھیں اور دوبارہ کوشش کریں۔",retryPassed:"آپ کی پیش رفت اس ڈیوائس پر محفوظ ہو گئی ہے۔",retryFailed:"صفحہ ری لوڈ کر کے دوبارہ کوشش کر سکتے ہیں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! اب آپ موسم، درجہ حرارت، بارش اور موسموں کے بارے میں ہسپانوی میں بات کر سکتے ہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 8 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 8. {message}",passed:"Lesson completed — well done!",failed:"Review the explanations and try again.",retryPassed:"Your progress is saved on this device.",retryFailed:"Reload the page to try again.",completeTitle:"Lesson completed!",completeText:"Well done! You can now talk about weather, temperature, rain and seasons in Spanish.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),retryNote=document.getElementById("retryNote"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,passed=false,currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':(finished&&j===item.a?' class="correct"':''))+(finished?' disabled':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questions.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",passed?currentQuizCopy.passed:currentQuizCopy.failed);
+  retryNote.textContent=passed?currentQuizCopy.retryPassed:currentQuizCopy.retryFailed;
+  if(passed){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;}
+ }else{quizResult.textContent="";retryNote.textContent="";}
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questions.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questions.length)return;
+ finished=true;
+ const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ passed=score>=6;
+ if(passed&&window.ssSaveProgress("ss-a1-done","lesson-20"))completeBox.hidden=false;
+ renderQuiz();
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script>
 </body></html>
