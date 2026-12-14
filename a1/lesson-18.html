@@ -62,19 +62,69 @@
 <div class="pronunciation-tip"><b>Key phrase pronunciation (Roman Urdu)</b><p><span class="es">Me levanto a las siete.</span> — me le-BAN-to a las SYE-te<br><span class="es">Me ducho.</span> — me DOO-cho<br><span class="es">Desayuno a las ocho.</span> — de-sa-YOO-no a las O-cho</p><small>Approximate learner cues; use Listen for natural rhythm and connected speech.</small></div>
 </main><footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation spellings are approximations. Audio depends on the Spanish voice available on your device. Lessons remain open in any order; quiz scores do not unlock or lock content.</small></footer>
 <script>
-const questions=[
-{q:"How do you say “I get up at seven”?",o:["Me levanto a las siete.","Me levanta a las siete.","Levanto me siete."],a:0,why:"Me levanto is the first-person form used for “I get up”."},
-{q:"What does “por la noche” mean?",o:["in the morning","at night","in the afternoon"],a:1,why:"Por la noche means at night; por la mañana is in the morning."},
-{q:"Which word means “sometimes”?",o:["siempre","nunca","a veces"],a:2,why:"A veces means sometimes."},
-{q:"Which option places the frequency adverb before the verb in a neutral sentence?",o:["Estudio normalmente yo","Normalmente estudio","Estudio nunca"],a:1,why:"Normalmente before the conjugated verb is the neutral order requested here."},
-{q:"Which sentence means “I like reading”?",o:["Me gusto leer.","Me gusta leer.","Me gustan leer."],a:1,why:"Use me gusta with an infinitive activity such as leer."},
-{q:"Choose the correct phrase for “I like films”.",o:["Me gustan las películas.","Me gusta las películas.","Me gusto películas."],a:0,why:"Use gustan with a plural noun: las películas."},
-{q:"What does “Vuelvo a casa” mean?",o:["I leave home.","I return home.","I clean the house."],a:1,why:"Volver means to return; vuelvo is its first-person present form."},
-{q:"Which phrase means “I never work on Sundays”?",o:["Siempre trabajo los domingos.","Nunca trabajo los domingos.","A veces trabajo los domingos."],a:1,why:"Nunca means never. In this simple sentence, no extra no is needed."}
+const questionBank=[
+{a:0,english:{q:"How do you say “I get up at seven”?",o:["Me levanto a las siete.","Me levanta a las siete.","Levanto me siete."],why:"Me levanto is the first-person form used for “I get up”."},roman:{q:"“Main saat bajay uthta/uthti hun” Spanish mein kaise kahenge?",o:["Me levanto a las siete.","Me levanta a las siete.","Levanto me siete."],why:"Me levanto, “main uthta/uthti hun” ke liye first-person form hai."},urdu:{q:"“میں سات بجے اٹھتا/اٹھتی ہوں” ہسپانوی میں کیسے کہیں گے؟",o:["Me levanto a las siete.","Me levanta a las siete.","Levanto me siete."],why:"Me levanto کا مطلب “میں اٹھتا/اٹھتی ہوں” ہے؛ یہ first-person form ہے۔"}},
+{a:1,english:{q:"What does “por la noche” mean?",o:["in the morning","at night","in the afternoon"],why:"Por la noche means at night; por la mañana is in the morning."},roman:{q:"“Por la noche” ka kya matlab hai?",o:["subah ke waqt","raat ke waqt","dopehar ke waqt"],why:"Por la noche ka matlab raat ke waqt hai; por la mañana ka matlab subah ke waqt hai."},urdu:{q:"“Por la noche” کا کیا مطلب ہے؟",o:["صبح کے وقت","رات کے وقت","دوپہر کے وقت"],why:"Por la noche کا مطلب رات کے وقت ہے؛ por la mañana کا مطلب صبح کے وقت ہے۔"}},
+{a:2,english:{q:"Which word means “sometimes”?",o:["siempre","nunca","a veces"],why:"A veces means sometimes."},roman:{q:"“Kabhi kabhi” ke liye kaunsa Spanish lafz hai?",o:["siempre","nunca","a veces"],why:"A veces ka matlab kabhi kabhi hai."},urdu:{q:"“کبھی کبھی” کے لیے کون سا ہسپانوی لفظ ہے؟",o:["siempre","nunca","a veces"],why:"A veces کا مطلب کبھی کبھی ہے۔"}},
+{a:1,english:{q:"Which option places the frequency adverb before the verb in a neutral sentence?",o:["Estudio normalmente yo","Normalmente estudio","Estudio nunca"],why:"Normalmente before the conjugated verb is the neutral order requested here."},roman:{q:"Frequency word ko verb se pehle rakhne wala durust jumla chunein.",o:["Estudio normalmente yo","Normalmente estudio","Estudio nunca"],why:"Neutral order mein normalmente conjugated verb se pehle aata hai: Normalmente estudio."},urdu:{q:"وہ درست جملہ منتخب کریں جس میں frequency word فعل سے پہلے آئے۔",o:["Estudio normalmente yo","Normalmente estudio","Estudio nunca"],why:"عام ترتیب میں normalmente فعل سے پہلے آتا ہے: Normalmente estudio۔"}},
+{a:1,english:{q:"Which sentence means “I like reading”?",o:["Me gusto leer.","Me gusta leer.","Me gustan leer."],why:"Use me gusta with an infinitive activity such as leer."},roman:{q:"“Mujhe parhna pasand hai” ka durust Spanish jumla kaunsa hai?",o:["Me gusto leer.","Me gusta leer.","Me gustan leer."],why:"Leer jaisi infinitive activity ke saath me gusta use hota hai."},urdu:{q:"“مجھے پڑھنا پسند ہے” کا درست ہسپانوی جملہ کون سا ہے؟",o:["Me gusto leer.","Me gusta leer.","Me gustan leer."],why:"Leer جیسی infinitive activity کے ساتھ me gusta استعمال ہوتا ہے۔"}},
+{a:0,english:{q:"Choose the correct phrase for “I like films”.",o:["Me gustan las películas.","Me gusta las películas.","Me gusto películas."],why:"Use gustan with a plural noun: las películas."},roman:{q:"“Mujhe filmein pasand hain” ke liye durust jumla chunein.",o:["Me gustan las películas.","Me gusta las películas.","Me gusto películas."],why:"Plural noun las películas ke saath gustan use hota hai."},urdu:{q:"“مجھے فلمیں پسند ہیں” کے لیے درست جملہ منتخب کریں۔",o:["Me gustan las películas.","Me gusta las películas.","Me gusto películas."],why:"جمع اسم las películas کے ساتھ gustan استعمال ہوتا ہے۔"}},
+{a:1,english:{q:"What does “Vuelvo a casa” mean?",o:["I leave home.","I return home.","I clean the house."],why:"Volver means to return; vuelvo is its first-person present form."},roman:{q:"“Vuelvo a casa” ka kya matlab hai?",o:["Main ghar se nikalta/nikalti hun.","Main ghar wapas aata/aati hun.","Main ghar saaf karta/karti hun."],why:"Volver ka matlab wapas aana hai; vuelvo is ki first-person present form hai."},urdu:{q:"“Vuelvo a casa” کا کیا مطلب ہے؟",o:["میں گھر سے نکلتا/نکلتی ہوں۔","میں گھر واپس آتا/آتی ہوں۔","میں گھر صاف کرتا/کرتی ہوں۔"],why:"Volver کا مطلب واپس آنا ہے؛ vuelvo اس کی first-person present form ہے۔"}},
+{a:1,english:{q:"Which phrase means “I never work on Sundays”?",o:["Siempre trabajo los domingos.","Nunca trabajo los domingos.","A veces trabajo los domingos."],why:"Nunca means never. In this simple sentence, no extra no is needed."},roman:{q:"“Main itwaar ko kabhi kaam nahi karta/karti” ke liye kaunsa jumla hai?",o:["Siempre trabajo los domingos.","Nunca trabajo los domingos.","A veces trabajo los domingos."],why:"Nunca ka matlab kabhi nahi hai. Is simple jumlay mein alag se no ki zaroorat nahi."},urdu:{q:"“میں اتوار کو کبھی کام نہیں کرتا/کرتی” کے لیے کون سا جملہ ہے؟",o:["Siempre trabajo los domingos.","Nunca trabajo los domingos.","A veces trabajo los domingos."],why:"Nunca کا مطلب کبھی نہیں ہے۔ اس سادہ جملے میں الگ سے no لگانے کی ضرورت نہیں۔"}}
 ];
-questions.forEach(q=>{const c=q.o[q.a];for(let i=q.o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[q.o[i],q.o[j]]=[q.o[j],q.o[i]]}q.a=q.o.indexOf(c)});
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 8 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==8;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});document.getElementById("quizResult").textContent="Your score: "+score+" / 8. "+(score>=6?"Excellent work!":"Review the explanations and practise again.");document.getElementById("finishQuiz").dataset.done="yes";if(score>=6){if(window.ssSaveProgress("ss-a1-done","lesson-18")){document.getElementById("completeBox").hidden=false;}}});
+questionBank.forEach(question=>{
+ const correct=question.a,order=question.english.o.map((_,index)=>index);
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ ["english","roman","urdu"].forEach(language=>{question[language].o=order.map(index=>question[language].o[index]);});
+ question.a=order.indexOf(correct);
+});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"8 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 8. {message}",excellent:"Bohat khoob!",retry:"Wazahat dobara dekhein aur phir koshish karein.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Ab aap apna daily routine, frequency aur hobbies Spanish mein bata sakte hain.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"8 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 8۔ {message}",excellent:"بہت خوب!",retry:"وضاحتیں دوبارہ دیکھیں اور پھر کوشش کریں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! اب آپ اپنا روزمرہ معمول، کاموں کی تکرار اور مشاغل ہسپانوی میں بیان کر سکتے ہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 8 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 8. {message}",excellent:"Excellent work!",retry:"Review the explanations and try again.",completeTitle:"Lesson completed!",completeText:"Well done! You can now describe your daily routine, frequency and hobbies in Spanish.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questionBank.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':'')+(finished?' disabled':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questionBank.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",score>=6?currentQuizCopy.excellent:currentQuizCopy.retry);
+  if(!completeBox.hidden){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;}
+ }else quizResult.textContent="";
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questionBank.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questionBank.length)return;
+ finished=true;
+ renderQuiz();
+ const score=questionBank.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ if(score>=6&&window.ssSaveProgress("ss-a1-done","lesson-18")){
+  completeBox.hidden=false;
+  completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;
+  completeBox.querySelector("p").textContent=currentQuizCopy.completeText;
+  completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;
+ }
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script></body></html>
