@@ -1098,3 +1098,6 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - Original 9/12 (75%) threshold, `ssSaveProgress("ss-a1-done","lesson-19")` and checkpoint completion behavior remain unchanged. Lesson 19 was already in the precache list.
 - Inline JavaScript syntax parsing passed; 12 tri-lingual records and original progress behavior were confirmed. Real browser language switching, RTL, TTS, mobile layout, live deployment and offline QA remain pending.
 - **Next:** A1 Lesson 20, then Lessons 21–25; after A1 practice, proceed to A2. Do not redo Lessons 01–19.
+
+
+**Lesson 19 follow-up validation:** Corrected the quiz option class composition so the selected answer and correct-answer styling can coexist after submission; the updated inline script passed JavaScript syntax parsing. Follow-up source commit: `7abf8ab70161633046a482eeb462d9859173b679`. This is a presentation-only correction; question content, 9/12 threshold and progress key are unchanged.
