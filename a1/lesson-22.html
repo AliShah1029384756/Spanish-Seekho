@@ -81,18 +81,60 @@
 <footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation guides are approximations. Lessons remain open in any order.</small></footer>
 <script>
 const questions=[
-{q:"What does “la camiseta” mean?",o:["The jacket","The T-shirt","The coat"],a:1,why:"La camiseta = the T-shirt."},
-{q:"“Los zapatos” are…",o:["the shoes","the socks","the trousers"],a:0,why:"Los zapatos = the shoes."},
-{q:"Which colour is “rojo”?",o:["Blue","Red","Green"],a:1,why:"Rojo / roja = red."},
-{q:"How do you say “I am wearing a blue T-shirt”?",o:["Llevo una camiseta azul.","Pongo una camiseta azul.","Tengo una camiseta azul."],a:0,why:"Llevar is used for what you are wearing."},
-{q:"What does “¿Qué llevas?” mean?",o:["What do you want?","What are you wearing?","Where are you going?"],a:1,why:"¿Qué llevas? asks what someone is wearing."},
-{q:"“Me queda bien” means…",o:["It is expensive.","It fits me well.","It is too small."],a:1,why:"Me queda bien = it fits me well."},
-{q:"Which word means “the coat”?",o:["el abrigo","la falda","la camisa"],a:0,why:"El abrigo = the coat."},
-{q:"“¿Tiene una talla más grande?” means…",o:["Do you have a bigger size?","Do you have a cheaper one?","Do you have another colour?"],a:0,why:"Talla = size; más grande = bigger."}
+{a:1,english:{q:"What does “la camiseta” mean?",o:["The jacket","The T-shirt","The coat"],why:"La camiseta means the T-shirt."},roman:{q:"“La camiseta” ka kya matlab hai?",o:["Jacket","T-shirt","Coat"],why:"La camiseta ka matlab T-shirt hai."},urdu:{q:"“La camiseta” کا کیا مطلب ہے؟",o:["جیکٹ","ٹی شرٹ","کوٹ"],why:"La camiseta کا مطلب ٹی شرٹ ہے۔"}},
+{a:0,english:{q:"“Los zapatos” are…",o:["the shoes","the socks","the trousers"],why:"Los zapatos means the shoes."},roman:{q:"“Los zapatos” kya hain?",o:["Jootay","Mozay","Shalwar / trousers"],why:"Los zapatos ka matlab jootay hain."},urdu:{q:"“Los zapatos” کیا ہیں؟",o:["جوتے","موزے","پتلون"],why:"Los zapatos کا مطلب جوتے ہیں۔"}},
+{a:1,english:{q:"Which colour is “rojo”?",o:["Blue","Red","Green"],why:"Rojo / roja means red."},roman:{q:"“Rojo” konsa rang hai?",o:["Neela","Laal","Hara"],why:"Rojo / roja ka matlab laal hai."},urdu:{q:"“Rojo” کون سا رنگ ہے؟",o:["نیلا","لال","سبز"],why:"Rojo / roja کا مطلب لال ہے۔"}},
+{a:0,english:{q:"How do you say “I am wearing a blue T-shirt”?",o:["Llevo una camiseta azul.","Pongo una camiseta azul.","Tengo una camiseta azul."],why:"Llevar describes what you are wearing."},roman:{q:"“Main neeli T-shirt pehne hue hoon” Spanish mein kaise kahenge?",o:["Llevo una camiseta azul.","Pongo una camiseta azul.","Tengo una camiseta azul."],why:"Llevar us libaas ke liye use hota hai jo aap pehne hue hain."},urdu:{q:"“میں نے نیلی ٹی شرٹ پہنی ہوئی ہے” ہسپانوی میں کیسے کہیں گے؟",o:["Llevo una camiseta azul.","Pongo una camiseta azul.","Tengo una camiseta azul."],why:"Llevar اس لباس کے لیے استعمال ہوتا ہے جو آپ نے پہنا ہوا ہو۔"}},
+{a:1,english:{q:"What does “¿Qué llevas?” mean?",o:["What do you want?","What are you wearing?","Where are you going?"],why:"¿Qué llevas? asks what someone is wearing."},roman:{q:"“¿Qué llevas?” ka kya matlab hai?",o:["Tum kya chahte ho?","Tum ne kya pehna hua hai?","Tum kahan ja rahe ho?"],why:"¿Qué llevas? ka matlab hai: tum ne kya pehna hua hai?"},urdu:{q:"“¿Qué llevas?” کا کیا مطلب ہے؟",o:["تم کیا چاہتے ہو؟","تم نے کیا پہنا ہوا ہے؟","تم کہاں جا رہے ہو؟"],why:"¿Qué llevas? کا مطلب ہے: تم نے کیا پہنا ہوا ہے؟"}},
+{a:1,english:{q:"“Me queda bien” means…",o:["It is expensive.","It fits me well.","It is too small."],why:"Me queda bien means it fits me well."},roman:{q:"“Me queda bien” ka kya matlab hai?",o:["Yeh mehnga hai.","Yeh mujhe theek fit aata hai.","Yeh bohot chhota hai."],why:"Me queda bien ka matlab hai yeh mujhe theek fit aata hai."},urdu:{q:"“Me queda bien” کا کیا مطلب ہے؟",o:["یہ مہنگا ہے۔","یہ مجھے ٹھیک آتا ہے۔","یہ بہت چھوٹا ہے۔"],why:"Me queda bien کا مطلب ہے: یہ مجھے ٹھیک آتا ہے۔"}},
+{a:0,english:{q:"Which word means “the coat”?",o:["el abrigo","la falda","la camisa"],why:"El abrigo means the coat."},roman:{q:"“Coat” ke liye Spanish lafz konsa hai?",o:["el abrigo","la falda","la camisa"],why:"El abrigo ka matlab coat hai."},urdu:{q:"“کوٹ” کے لیے ہسپانوی لفظ کون سا ہے؟",o:["el abrigo","la falda","la camisa"],why:"El abrigo کا مطلب کوٹ ہے۔"}},
+{a:0,english:{q:"“¿Tiene una talla más grande?” means…",o:["Do you have a bigger size?","Do you have a cheaper one?","Do you have another colour?"],why:"Talla means size; más grande means bigger."},roman:{q:"“¿Tiene una talla más grande?” ka kya matlab hai?",o:["Kya aap ke paas bara size hai?","Kya aap ke paas sasta wala hai?","Kya aap ke paas doosra rang hai?"],why:"Talla ka matlab size aur más grande ka matlab bara hai."},urdu:{q:"“¿Tiene una talla más grande?” کا کیا مطلب ہے؟",o:["کیا آپ کے پاس بڑا سائز ہے؟","کیا آپ کے پاس سستا والا ہے؟","کیا آپ کے پاس دوسرا رنگ ہے؟"],why:"Talla کا مطلب سائز اور más grande کا مطلب بڑا ہے۔"}}
 ];
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 8 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==8;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});const passed=score>=6;document.getElementById("quizResult").textContent="Your score: "+score+" / 8. "+(passed?"Lesson completed — well done!":"Review the explanations and try again.");document.getElementById("finishQuiz").dataset.done="yes";if(passed){if(window.ssSaveProgress("ss-a1-done","lesson-22")){document.getElementById("completeBox").hidden=false;}document.getElementById("retryNote").textContent="Progress is saved on this device.";}else{document.getElementById("retryNote").textContent="Page reload karke dobara attempt kar sakte hain.";}});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"8 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 8. {message}",passed:"Lesson mukammal — bohat khoob!",failed:"Wazahat dekhein aur dobara koshish karein.",retryPassed:"Aap ki progress is device par save ho gayi hai.",retryFailed:"Page reload karke dobara attempt kar sakte hain.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Ab aap kapron, rangon aur shopping ke jumlon ko Spanish mein istemal kar sakte hain.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"8 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 8۔ {message}",passed:"سبق مکمل — بہت خوب!",failed:"وضاحتیں دیکھیں اور دوبارہ کوشش کریں۔",retryPassed:"آپ کی پیش رفت اس ڈیوائس پر محفوظ ہو گئی ہے۔",retryFailed:"صفحہ ری لوڈ کر کے دوبارہ کوشش کر سکتے ہیں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! اب آپ کپڑوں، رنگوں اور خریداری کے جملوں کو ہسپانوی میں استعمال کر سکتے ہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 8 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 8. {message}",passed:"Lesson completed — well done!",failed:"Review the explanations and try again.",retryPassed:"Your progress is saved on this device.",retryFailed:"Reload the page to try again.",completeTitle:"Lesson completed!",completeText:"Well done! You can now use Spanish words for clothes, colours and shopping phrases.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),retryNote=document.getElementById("retryNote"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,passed=false,currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>{const selected=answers[i]===j,correct=finished&&j===item.a;return '<button type="button" data-q="'+i+'" data-a="'+j+'"'+(selected||correct?' class="'+(selected?'selected ':'')+(correct?'correct':'')+'"':'')+(selected?' aria-pressed="true"':'')+(finished?' disabled':'')+'>'+option+'</button>'}).join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questions.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",passed?currentQuizCopy.passed:currentQuizCopy.failed);
+  retryNote.textContent=passed?currentQuizCopy.retryPassed:currentQuizCopy.retryFailed;
+  if(passed){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;completeBox.hidden=false;}
+ }else{quizResult.textContent="";retryNote.textContent="";}
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questions.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questions.length)return;
+ finished=true;
+ const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ passed=score>=6;
+ if(passed)window.ssSaveProgress("ss-a1-done","lesson-22");
+ renderQuiz();
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script>
 </body></html>
