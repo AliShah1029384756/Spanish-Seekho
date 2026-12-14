@@ -81,18 +81,60 @@
 <footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>Pronunciation guides are approximations. Lessons remain open in any order.</small></footer>
 <script>
 const questions=[
-{q:"What does “la cocina” mean?",o:["The bedroom","The kitchen","The bathroom"],a:1,why:"La cocina = the kitchen."},
-{q:"In Spain, a common word for “flat / apartment” is…",o:["el piso","la cama","el sofá"],a:0,why:"El piso is very common in Spain for a flat."},
-{q:"“El dormitorio” is…",o:["the living room","the bedroom","the hallway"],a:1,why:"El dormitorio = the bedroom."},
-{q:"What is “la nevera”?",o:["The fridge","The window","The door"],a:0,why:"La nevera (or el frigorífico) = the fridge."},
-{q:"How do you say “I am at home”?",o:["Estoy en casa.","Voy a casa.","Vivo casa."],a:0,why:"Estoy en casa = I am at home."},
-{q:"“¿Dónde está el baño?” means…",o:["Where is the kitchen?","Where is the bathroom?","Where is the key?"],a:1,why:"El baño = the bathroom."},
-{q:"What does “la llave” mean?",o:["The table","The key","The chair"],a:1,why:"La llave = the key."},
-{q:"“Vivo en un piso pequeño” means…",o:["I live in a small flat.","I work in a small office.","I have a big house."],a:0,why:"Vivo en un piso pequeño = I live in a small flat."}
+{a:1,english:{q:"What does “la cocina” mean?",o:["The bedroom","The kitchen","The bathroom"],why:"La cocina means the kitchen."},roman:{q:"“La cocina” ka kya matlab hai?",o:["Bedroom","Kitchen","Bathroom"],why:"La cocina ka matlab kitchen hai."},urdu:{q:"“La cocina” کا کیا مطلب ہے؟",o:["سونے کا کمرہ","باورچی خانہ","غسل خانہ"],why:"La cocina کا مطلب باورچی خانہ ہے۔"}},
+{a:0,english:{q:"In Spain, a common word for “flat / apartment” is…",o:["el piso","la cama","el sofá"],why:"El piso is very common in Spain for a flat."},roman:{q:"Spain mein flat ya apartment ke liye aam lafz kya hai?",o:["el piso","la cama","el sofá"],why:"Spain mein flat ke liye el piso bohot aam lafz hai."},urdu:{q:"اسپین میں فلیٹ یا اپارٹمنٹ کے لیے عام لفظ کون سا ہے؟",o:["el piso","la cama","el sofá"],why:"اسپین میں فلیٹ کے لیے el piso بہت عام لفظ ہے۔"}},
+{a:1,english:{q:"“El dormitorio” is…",o:["the living room","the bedroom","the hallway"],why:"El dormitorio means the bedroom."},roman:{q:"“El dormitorio” kya hota hai?",o:["Living room","Bedroom","Hallway"],why:"El dormitorio ka matlab bedroom hai."},urdu:{q:"“El dormitorio” کیا ہوتا ہے؟",o:["بیٹھک","سونے کا کمرہ","راہ داری"],why:"El dormitorio کا مطلب سونے کا کمرہ ہے۔"}},
+{a:0,english:{q:"What is “la nevera”?",o:["The fridge","The window","The door"],why:"La nevera (or el frigorífico) means the fridge."},roman:{q:"“La nevera” kya hoti hai?",o:["Fridge","Khirkhi","Darwaza"],why:"La nevera ya el frigorífico ka matlab fridge hai."},urdu:{q:"“La nevera” کیا ہوتی ہے؟",o:["فریج","کھڑکی","دروازہ"],why:"La nevera یا el frigorífico کا مطلب فریج ہے۔"}},
+{a:0,english:{q:"How do you say “I am at home”?",o:["Estoy en casa.","Voy a casa.","Vivo casa."],why:"Estoy en casa means I am at home."},roman:{q:"“Main ghar par hoon” Spanish mein kaise kehte hain?",o:["Estoy en casa.","Voy a casa.","Vivo casa."],why:"Estoy en casa ka matlab hai main ghar par hoon."},urdu:{q:"“میں گھر پر ہوں” ہسپانوی میں کیسے کہتے ہیں؟",o:["Estoy en casa.","Voy a casa.","Vivo casa."],why:"Estoy en casa کا مطلب ہے: میں گھر پر ہوں۔"}},
+{a:1,english:{q:"“¿Dónde está el baño?” means…",o:["Where is the kitchen?","Where is the bathroom?","Where is the key?"],why:"El baño means the bathroom."},roman:{q:"“¿Dónde está el baño?” ka kya matlab hai?",o:["Kitchen kahan hai?","Bathroom kahan hai?","Chabi kahan hai?"],why:"El baño ka matlab bathroom hai."},urdu:{q:"“¿Dónde está el baño?” کا کیا مطلب ہے؟",o:["باورچی خانہ کہاں ہے؟","غسل خانہ کہاں ہے؟","چابی کہاں ہے؟"],why:"El baño کا مطلب غسل خانہ ہے۔"}},
+{a:1,english:{q:"What does “la llave” mean?",o:["The table","The key","The chair"],why:"La llave means the key."},roman:{q:"“La llave” ka kya matlab hai?",o:["Table","Chabi","Kursi"],why:"La llave ka matlab chabi hai."},urdu:{q:"“La llave” کا کیا مطلب ہے؟",o:["میز","چابی","کرسی"],why:"La llave کا مطلب چابی ہے۔"}},
+{a:0,english:{q:"“Vivo en un piso pequeño” means…",o:["I live in a small flat.","I work in a small office.","I have a big house."],why:"Vivo en un piso pequeño means I live in a small flat."},roman:{q:"“Vivo en un piso pequeño” ka kya matlab hai?",o:["Main chhote flat mein rehta/rehti hoon.","Main chhote office mein kaam karta/karti hoon.","Mera bara ghar hai."],why:"Vivo en un piso pequeño ka matlab hai main chhote flat mein rehta/rehti hoon."},urdu:{q:"“Vivo en un piso pequeño” کا کیا مطلب ہے؟",o:["میں ایک چھوٹے فلیٹ میں رہتا/رہتی ہوں۔","میں ایک چھوٹے دفتر میں کام کرتا/کرتی ہوں۔","میرا ایک بڑا گھر ہے۔"],why:"Vivo en un piso pequeño کا مطلب ہے: میں ایک چھوٹے فلیٹ میں رہتا/رہتی ہوں۔"}}
 ];
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 8 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==8;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});const passed=score>=6;document.getElementById("quizResult").textContent="Your score: "+score+" / 8. "+(passed?"Lesson completed — well done!":"Review the explanations and try again.");document.getElementById("finishQuiz").dataset.done="yes";if(passed){if(window.ssSaveProgress("ss-a1-done","lesson-21")){document.getElementById("completeBox").hidden=false;}document.getElementById("retryNote").textContent="Progress is saved on this device.";}else{document.getElementById("retryNote").textContent="Page reload karke dobara attempt kar sakte hain.";}});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"8 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 8. {message}",passed:"Lesson mukammal — bohat khoob!",failed:"Wazahat dekhein aur dobara koshish karein.",retryPassed:"Aap ki progress is device par save ho gayi hai.",retryFailed:"Page reload karke dobara attempt kar sakte hain.",completeTitle:"Lesson mukammal!",completeText:"Shabash! Ab aap ghar ke rooms, furniture aur household vocabulary Spanish mein use kar sakte hain.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"8 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 8۔ {message}",passed:"سبق مکمل — بہت خوب!",failed:"وضاحتیں دیکھیں اور دوبارہ کوشش کریں۔",retryPassed:"آپ کی پیش رفت اس ڈیوائس پر محفوظ ہو گئی ہے۔",retryFailed:"صفحہ ری لوڈ کر کے دوبارہ کوشش کر سکتے ہیں۔",completeTitle:"سبق مکمل!",completeText:"شاباش! اب آپ گھر کے کمروں، فرنیچر اور گھریلو اشیا کے الفاظ ہسپانوی میں استعمال کر سکتے ہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 8 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 8. {message}",passed:"Lesson completed — well done!",failed:"Review the explanations and try again.",retryPassed:"Your progress is saved on this device.",retryFailed:"Reload the page to try again.",completeTitle:"Lesson completed!",completeText:"Well done! You can now use Spanish words for rooms, furniture and everyday household items.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),retryNote=document.getElementById("retryNote"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,passed=false,currentQuizCopy=quizCopy.roman;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':(finished&&j===item.a?' class="correct"':''))+(finished?' disabled':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questions.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{message}",passed?currentQuizCopy.passed:currentQuizCopy.failed);
+  retryNote.textContent=passed?currentQuizCopy.retryPassed:currentQuizCopy.retryFailed;
+  if(passed){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;}
+ }else{quizResult.textContent="";retryNote.textContent="";}
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questions.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questions.length)return;
+ finished=true;
+ const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ passed=score>=6;
+ if(passed&&window.ssSaveProgress("ss-a1-done","lesson-21"))completeBox.hidden=false;
+ renderQuiz();
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script>
 </body></html>
