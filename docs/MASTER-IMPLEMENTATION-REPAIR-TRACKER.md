@@ -1708,3 +1708,13 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Cache:** Service worker advanced from v143 to **v144** (commit `4d6155256ba6cf548da1f85cfc630f0a4dc26e9a`). Lesson 17 was already in the precache list.
 - **Verification:** Inline quiz script passed JavaScript syntax parsing; eight question records confirmed. Real browser interaction, RTL rendering, TTS, mobile layout and live deployment remain unverified.
 - **Next:** Continue A1 Lesson 18, then sequentially through Lesson 25; complete A1 practice meanings, then A2. Keep SS-01–SS-24 as the source of truth; do not redo completed fixes.
+
+
+### SS-04 incremental update — A1 Lesson 18 quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–18 quiz content supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 18 daily-routine, frequency and hobbies quiz now localizes all eight questions, options, explanations, status, score and completion feedback in all three languages through `ssRefreshLessonQuiz`. Language refresh preserves selected answers and completed results; randomized option order remains consistent across languages.
+- **Progress safety:** Preserved all eight questions, correct-answer identity, 6/8 threshold, `ssSaveProgress("ss-a1-done","lesson-18")`, lesson URL and existing navigation. Lesson 18 was already precached.
+- **Commits:** Lesson `64d97d2de9301aad47e6176142cf4455c5144592`; service-worker cache v145 `969c148787f42317102d7b26a78e0526ac2b1953`.
+- **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual question records, refresh hook and existing progress-save call were confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
+- **Next:** Continue A1 Lesson 19, then Lessons 20–25; complete A1 practice activities, then proceed to A2. Do not redo Lessons 01–18.
