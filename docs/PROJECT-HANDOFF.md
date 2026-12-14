@@ -1119,3 +1119,12 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-21")` progress behaviour remain unchanged. Lesson 21 was already precached.
 - Inline JavaScript syntax parsing passed; eight tri-lingual records and progress/language hooks were confirmed. Real browser rendering/language switching, RTL, TTS, mobile layout, live deployment and offline QA remain unverified.
 - **Next:** A1 Lessons 22–25, then A1 practice activities and A2 localization. Do not redo Lessons 01–21.
+
+
+## SS-04 A1 Lesson 22 quiz localization update — 14 December 2026
+
+- Repository service-worker cache advanced to **v149** (supersedes v148).
+- A1 Lesson 22 clothes/colours/shopping quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, status, score and completion feedback. Language refresh preserves selected answers and finished results.
+- Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-22")` progress behaviour remain unchanged. Lesson 22 was already precached.
+- Inline JavaScript syntax parsing passed; eight tri-lingual records and progress/language hooks were confirmed. Real browser rendering/language switching, RTL, TTS, mobile layout, live deployment and offline QA remain unverified.
+- **Next:** A1 Lessons 23–25, then A1 practice activities and A2 localization. Do not redo Lessons 01–22.
