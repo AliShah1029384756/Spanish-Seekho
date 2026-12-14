@@ -433,3 +433,6 @@ Owner-authorized localization implementation has progressed through **A1 Lessons
 
 
 **SS-04 Lesson 19 update (14 December 2026):** Lesson 19's 12-question mixed A1 checkpoint is localized in Roman Urdu, Urdu and English, including options, explanations, answer count, score/percentage, pass/fail feedback and completion panel. Commit: `bc1d254ee723e2eb612c839c7b9a81ffb83f139a`; service-worker cache: **v146** (commit `2e6f2fefeeb60519120acf97bdb54b16a13a07a3`). Original 9/12 pass mark and progress key are preserved. JS syntax and 12-question checks passed; browser/RTL/TTS/mobile/live/offline QA remain unverified. Next: Lesson 20.
+
+
+**Lesson 19 follow-up validation:** Corrected the quiz option class composition so the selected answer and correct-answer styling can coexist after submission; the updated inline script passed JavaScript syntax parsing. Follow-up source commit: `7abf8ab70161633046a482eeb462d9859173b679`. This is a presentation-only correction; question content, 9/12 threshold and progress key are unchanged.
