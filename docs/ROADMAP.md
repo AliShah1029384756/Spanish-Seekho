@@ -445,3 +445,6 @@ Owner-authorized localization implementation has progressed through **A1 Lessons
 
 
 **SS-04 Lesson 22 update (14 December 2026):** A1 Lesson 22 clothes/colours/shopping quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. The language refresh preserves selected answers and completed results. Existing 6/8 pass threshold and `ssSaveProgress("ss-a1-done","lesson-22")` are preserved. Inline JavaScript syntax and question-count checks passed; browser/RTL/TTS/mobile/live/offline QA remain unverified. Service-worker cache advanced to **v149**. Next: Lessons 23–25, then A1 practice and A2.
+
+
+**SS-04 Lesson 23 update (14 December 2026):** A1 Lesson 23 body/health quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. Lesson commit: `ec32bda5eb823a384697185f019892f46918ab2b`; service-worker cache advanced to **v150**. Original 6/8 pass threshold and `ssSaveProgress("ss-a1-done","lesson-23")` are preserved. Language switching retains selected answers and completed results. Source structure and preservation markers checked; browser/RTL/TTS/mobile/live/offline QA remain unverified. Next: Lessons 24–25, then A1 practice and A2.
