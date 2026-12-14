@@ -1080,3 +1080,12 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-17")` progress behaviour remain unchanged. Lesson 17 was already precached.
 - Inline JavaScript syntax parsing passed and all eight question records were confirmed. Real browser rendering/language switching, RTL layout, TTS, mobile layout and live deployment remain pending.
 - **Next:** A1 Lesson 18, continuing sequentially to Lesson 25; then A1 practice activities and A2 localization. Do not redo Lessons 01–17.
+
+
+## SS-04 A1 Lesson 18 quiz localization update — 14 December 2026
+
+- Repository service-worker cache is now **v145** (supersedes v144).
+- A1 Lesson 18 daily-routine/frequency/hobbies quiz supports Roman Urdu, Urdu and English for all eight questions, options, explanations, status, score and completion feedback. Option order remains randomized consistently across languages; language refresh preserves selections and completed results.
+- Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-18")` progress behaviour remain unchanged. Lesson 18 was already precached.
+- Inline JavaScript syntax parsing passed; eight tri-lingual question records and progress/language hooks were confirmed. Real browser rendering/language switching, RTL layout, TTS, mobile layout, live deployment and offline QA remain pending.
+- **Next:** A1 Lesson 19, continuing through Lesson 25; then A1 practice activities and A2 localization. Do not redo Lessons 01–18.
