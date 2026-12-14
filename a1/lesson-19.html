@@ -58,22 +58,64 @@
 <footer><a class="brand" href="../index.html"><span class="brand-mark">¡</span><span>spanish<span class="brand-accent">seekho</span></span></a><p>Making Spanish Learning Accessible to Every Pakistani.</p><small>This is a learning checkpoint, not an official language examination or certification. Pronunciation guides are approximations.</small></footer>
 <script>
 const questions=[
-{q:"How do you say “My name is Sara”?",o:["Me llamo Sara.","Yo soy llamar Sara.","Me gusta Sara."],a:0,why:"Me llamo + name is the standard way to introduce yourself."},
-{q:"What does “¿Cómo estás?” mean?",o:["What is your name?","How are you?","Where are you from?"],a:1,why:"¿Cómo estás? asks how someone is (informal)."},
-{q:"Choose the correct time: “It is half past two.”",o:["Son las dos y media.","Es la dos y media.","Son las media dos."],a:0,why:"Son las + hour + y media is the usual pattern for half past."},
-{q:"Which is the correct “I speak” form of hablar?",o:["hablo","hablas","habla"],a:0,why:"Yo form of regular -ar verbs ends in -o: hablo."},
-{q:"“Me levanto a las siete” means…",o:["I get up at seven.","I go to bed at seven.","I eat at seven."],a:0,why:"Levantarse → me levanto = I get up."},
-{q:"Which word means “sometimes”?",o:["siempre","nunca","a veces"],a:2,why:"A veces = sometimes."},
-{q:"How do you ask the price of something?",o:["¿Cuánto cuesta?","¿Dónde está?","¿Qué hora es?"],a:0,why:"¿Cuánto cuesta? asks how much something costs."},
-{q:"“La farmacia está al lado del banco” means…",o:["The pharmacy is far from the bank.","The pharmacy is next to the bank.","The pharmacy is inside the bank."],a:1,why:"Al lado de = next to."},
-{q:"Choose the correct sentence for “I like films”.",o:["Me gusta las películas.","Me gustan las películas.","Me gusto las películas."],a:1,why:"Use gustan with a plural noun: las películas."},
-{q:"Which verb form completes: “Yo ___ español todos los días.” (estudiar)",o:["estudio","estudias","estudia"],a:0,why:"Yo form of estudiar is estudio."},
-{q:"What does “Nunca trabajo los domingos” mean?",o:["I always work on Sundays.","I never work on Sundays.","I sometimes work on Sundays."],a:1,why:"Nunca = never."},
-{q:"Choose a natural way to say “I return home”.",o:["Vuelvo a casa.","Voy de casa.","Estoy casa."],a:0,why:"Volver → vuelvo = I return / I come back."}
+{a:0,english:{q:"How do you say “My name is Sara”?",o:["Me llamo Sara.","Yo soy llamar Sara.","Me gusta Sara."],why:"Me llamo + name is the standard way to introduce yourself."},roman:{q:"“Mera naam Sara hai” Spanish mein kaise kahenge?",o:["Me llamo Sara.","Yo soy llamar Sara.","Me gusta Sara."],why:"Me llamo + naam apna taaruf karwane ka aam aur durust tareeqa hai."},urdu:{q:"“میرا نام سارا ہے” ہسپانوی میں کیسے کہیں گے؟",o:["Me llamo Sara.","Yo soy llamar Sara.","Me gusta Sara."],why:"Me llamo کے بعد نام بتانا اپنا تعارف کروانے کا عام اور درست طریقہ ہے۔"}},
+{a:1,english:{q:"What does “¿Cómo estás?” mean?",o:["What is your name?","How are you?","Where are you from?"],why:"¿Cómo estás? asks how someone is (informal)."},roman:{q:"“¿Cómo estás?” ka kya matlab hai?",o:["Aap ka naam kya hai?","Aap kaise hain?","Aap kahan se hain?"],why:"¿Cómo estás? kisi se ghair rasmi andaaz mein haal poochne ke liye hai."},urdu:{q:"“¿Cómo estás?” کا کیا مطلب ہے؟",o:["آپ کا نام کیا ہے؟","آپ کیسے ہیں؟","آپ کہاں سے ہیں؟"],why:"¿Cómo estás? کسی سے غیر رسمی انداز میں خیریت پوچھنے کے لیے ہے۔"}},
+{a:0,english:{q:"Choose the correct time: “It is half past two.”",o:["Son las dos y media.","Es la dos y media.","Son las media dos."],why:"Son las + hour + y media is the usual pattern for half past."},roman:{q:"“Dhai bajay hain” ke liye durust jumla chunein.",o:["Son las dos y media.","Es la dos y media.","Son las media dos."],why:"Aadha ghanta batane ke liye aam structure Son las + waqt + y media hai."},urdu:{q:"“ڈھائی بجے ہیں” کے لیے درست جملہ منتخب کریں۔",o:["Son las dos y media.","Es la dos y media.","Son las media dos."],why:"آدھا گھنٹہ بتانے کے لیے عام ساخت Son las + وقت + y media ہے۔"}},
+{a:0,english:{q:"Which is the correct “I speak” form of hablar?",o:["hablo","hablas","habla"],why:"Yo form of regular -ar verbs ends in -o: hablo."},roman:{q:"Hablar ka “main bolta/bolti hun” wala durust form kaunsa hai?",o:["hablo","hablas","habla"],why:"Regular -ar verbs ki yo form ka aakhir -o hota hai: hablo."},urdu:{q:"Hablar کا “میں بولتا/بولتی ہوں” والا درست صیغہ کون سا ہے؟",o:["hablo","hablas","habla"],why:"عام -ar افعال کی yo form کا اختتام -o پر ہوتا ہے: hablo۔"}},
+{a:0,english:{q:"“Me levanto a las siete” means…",o:["I get up at seven.","I go to bed at seven.","I eat at seven."],why:"Levantarse → me levanto = I get up."},roman:{q:"“Me levanto a las siete” ka kya matlab hai?",o:["Main saat bajay uthta/uthti hun.","Main saat bajay sota/soti hun.","Main saat bajay khana khata/khati hun."],why:"Levantarse ka matlab uthna hai; me levanto ka matlab main uthta/uthti hun."},urdu:{q:"“Me levanto a las siete” کا کیا مطلب ہے؟",o:["میں سات بجے اٹھتا/اٹھتی ہوں۔","میں سات بجے سوتا/سوتی ہوں۔","میں سات بجے کھانا کھاتا/کھاتی ہوں۔"],why:"Levantarse کا مطلب اٹھنا ہے؛ me levanto کا مطلب میں اٹھتا/اٹھتی ہوں۔"}},
+{a:2,english:{q:"Which word means “sometimes”?",o:["siempre","nunca","a veces"],why:"A veces = sometimes."},roman:{q:"“Kabhi kabhi” ke liye kaunsa lafz hai?",o:["siempre","nunca","a veces"],why:"A veces ka matlab kabhi kabhi hai."},urdu:{q:"“کبھی کبھی” کے لیے کون سا لفظ ہے؟",o:["siempre","nunca","a veces"],why:"A veces کا مطلب کبھی کبھی ہے۔"}},
+{a:0,english:{q:"How do you ask the price of something?",o:["¿Cuánto cuesta?","¿Dónde está?","¿Qué hora es?"],why:"¿Cuánto cuesta? asks how much something costs."},roman:{q:"Kisi cheez ki qeemat kaise poochte hain?",o:["¿Cuánto cuesta?","¿Dónde está?","¿Qué hora es?"],why:"¿Cuánto cuesta? ka matlab hai: is ki qeemat kitni hai?"},urdu:{q:"کسی چیز کی قیمت کیسے پوچھتے ہیں؟",o:["¿Cuánto cuesta?","¿Dónde está?","¿Qué hora es?"],why:"¿Cuánto cuesta? کا مطلب ہے: اس کی قیمت کتنی ہے؟"}},
+{a:1,english:{q:"“La farmacia está al lado del banco” means…",o:["The pharmacy is far from the bank.","The pharmacy is next to the bank.","The pharmacy is inside the bank."],why:"Al lado de = next to."},roman:{q:"“La farmacia está al lado del banco” ka kya matlab hai?",o:["Pharmacy bank se door hai.","Pharmacy bank ke bilkul paas hai.","Pharmacy bank ke andar hai."],why:"Al lado de ka matlab bilkul paas ya bagal mein hai."},urdu:{q:"“La farmacia está al lado del banco” کا کیا مطلب ہے؟",o:["فارمیسی بینک سے دور ہے۔","فارمیسی بینک کے بالکل ساتھ ہے۔","فارمیسی بینک کے اندر ہے۔"],why:"Al lado de کا مطلب بالکل ساتھ یا برابر میں ہے۔"}},
+{a:1,english:{q:"Choose the correct sentence for “I like films”.",o:["Me gusta las películas.","Me gustan las películas.","Me gusto las películas."],why:"Use gustan with a plural noun: las películas."},roman:{q:"“Mujhe filmein pasand hain” ke liye durust jumla chunein.",o:["Me gusta las películas.","Me gustan las películas.","Me gusto las películas."],why:"Plural noun las películas ke saath gustan use hota hai."},urdu:{q:"“مجھے فلمیں پسند ہیں” کے لیے درست جملہ منتخب کریں۔",o:["Me gusta las películas.","Me gustan las películas.","Me gusto las películas."],why:"جمع اسم las películas کے ساتھ gustan استعمال ہوتا ہے۔"}},
+{a:0,english:{q:"Which verb form completes: “Yo ___ español todos los días.” (estudiar)",o:["estudio","estudias","estudia"],why:"Yo form of estudiar is estudio."},roman:{q:"Jumla mukammal karein: “Yo ___ español todos los días.” (estudiar)",o:["estudio","estudias","estudia"],why:"Estudiar ki yo form estudio hai."},urdu:{q:"جملہ مکمل کریں: “Yo ___ español todos los días.” (estudiar)",o:["estudio","estudias","estudia"],why:"Estudiar کی yo form estudio ہے۔"}},
+{a:1,english:{q:"What does “Nunca trabajo los domingos” mean?",o:["I always work on Sundays.","I never work on Sundays.","I sometimes work on Sundays."],why:"Nunca = never."},roman:{q:"“Nunca trabajo los domingos” ka kya matlab hai?",o:["Main itwaar ko hamesha kaam karta/karti hun.","Main itwaar ko kabhi kaam nahi karta/karti.","Main itwaar ko kabhi kabhi kaam karta/karti hun."],why:"Nunca ka matlab kabhi nahi hai."},urdu:{q:"“Nunca trabajo los domingos” کا کیا مطلب ہے؟",o:["میں اتوار کو ہمیشہ کام کرتا/کرتی ہوں۔","میں اتوار کو کبھی کام نہیں کرتا/کرتی۔","میں اتوار کو کبھی کبھار کام کرتا/کرتی ہوں۔"],why:"Nunca کا مطلب کبھی نہیں ہے۔"}},
+{a:0,english:{q:"Choose a natural way to say “I return home”.",o:["Vuelvo a casa.","Voy de casa.","Estoy casa."],why:"Volver → vuelvo = I return / I come back."},roman:{q:"“Main ghar wapas aata/aati hun” ka natural Spanish jumla chunein.",o:["Vuelvo a casa.","Voy de casa.","Estoy casa."],why:"Volver ka matlab wapas aana hai; vuelvo ka matlab main wapas aata/aati hun."},urdu:{q:"“میں گھر واپس آتا/آتی ہوں” کے لیے فطری ہسپانوی جملہ منتخب کریں۔",o:["Vuelvo a casa.","Voy de casa.","Estoy casa."],why:"Volver کا مطلب واپس آنا ہے؛ vuelvo کا مطلب میں واپس آتا/آتی ہوں۔"}}
 ];
-const quiz=document.getElementById("quiz");let answers={};
-quiz.innerHTML=questions.map((q,i)=>'<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((o,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'">'+o+'</button>').join("")+'</div><p class="quiz-explain" id="explain'+i+'"></p></article>').join("");
-quiz.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b||document.getElementById("finishQuiz").dataset.done)return;const q=+b.dataset.q;answers[q]=+b.dataset.a;quiz.querySelectorAll('[data-q="'+q+'"]').forEach(x=>x.classList.toggle("selected",x===b));document.getElementById("quizStatus").textContent=Object.keys(answers).length+" of 12 answered";document.getElementById("finishQuiz").disabled=Object.keys(answers).length!==12;});
-document.getElementById("finishQuiz").addEventListener("click",()=>{let score=0;questions.forEach((q,i)=>{const ok=answers[i]===q.a;if(ok)score++;const exp=document.getElementById("explain"+i);exp.textContent=(ok?"✓ ":"✗ ")+q.why;exp.classList.add(ok?"good":"needs-work");quiz.querySelectorAll('[data-q="'+i+'"]').forEach(b=>{b.disabled=true;if(+b.dataset.a===q.a)b.classList.add("correct")});});const passed=score>=9;document.getElementById("quizResult").textContent="Your score: "+score+" / 12 ("+Math.round(score/12*100)+"%). "+(passed?"Checkpoint passed — well done!":"Not passed yet. Review the explanations and revise the relevant lessons.");document.getElementById("finishQuiz").dataset.done="yes";if(passed){if(window.ssSaveProgress("ss-a1-done","lesson-19")){document.getElementById("completeBox").hidden=false;}document.getElementById("retryNote").textContent="Your checkpoint completion is saved on this device."; }else{document.getElementById("retryNote").textContent="Aap explanations review kar sakte hain. Dobara attempt ke liye page reload karein."; }});
+const quizCopy={
+roman:{finish:"Jawab check karein →",status:"12 mein se {count} jawab diye gaye",correct:"✓ Sahi jawab. ",wrong:"✗ Ghalat jawab. ",result:"Aap ka score: {score} / 12 ({percent}%). {message}",passed:"Checkpoint pass ho gaya — bohat khoob!",failed:"Abhi pass nahi hua. Wazahat dekhein aur mutaliqa lessons revise karein.",retryPassed:"Aap ki checkpoint completion is device par save ho gayi hai.",retryFailed:"Wazahat dobara dekhein. Dobara koshish ke liye page reload karein.",completeTitle:"A1 starter checkpoint pass!",completeText:"Shabash! Aap ne checkpoint ka passing score hasil kar liya. Ye Spanish Seekho ka internal milestone hai, official CEFR exam nahi.",completeLink:"A1 course par wapas →"},
+urdu:{finish:"جوابات چیک کریں →",status:"12 میں سے {count} جواب دیے گئے",correct:"✓ درست جواب۔ ",wrong:"✗ غلط جواب۔ ",result:"آپ کا اسکور: {score} / 12 ({percent}%)۔ {message}",passed:"چیک پوائنٹ پاس ہو گیا — بہت خوب!",failed:"ابھی پاس نہیں ہوا۔ وضاحتیں دیکھیں اور متعلقہ اسباق دہرائیں۔",retryPassed:"آپ کی چیک پوائنٹ تکمیل اس ڈیوائس پر محفوظ ہو گئی ہے۔",retryFailed:"وضاحتیں دوبارہ دیکھیں۔ دوبارہ کوشش کے لیے صفحہ ری لوڈ کریں۔",completeTitle:"A1 اسٹارٹر چیک پوائنٹ پاس!",completeText:"شاباش! آپ نے چیک پوائنٹ کا مطلوبہ اسکور حاصل کر لیا۔ یہ Spanish Seekho کا اندرونی سنگِ میل ہے، سرکاری CEFR امتحان نہیں۔",completeLink:"A1 کورس پر واپس →"},
+english:{finish:"Check my answers →",status:"{count} of 12 answered",correct:"✓ Correct. ",wrong:"✗ Not quite. ",result:"Your score: {score} / 12 ({percent}%). {message}",passed:"Checkpoint passed — well done!",failed:"Not passed yet. Review the explanations and revise the relevant lessons.",retryPassed:"Your checkpoint completion is saved on this device.",retryFailed:"Review the explanations. Reload the page to try again.",completeTitle:"A1 starter checkpoint passed!",completeText:"Well done! You reached the checkpoint pass mark. This is an internal Spanish Seekho milestone, not an official CEFR exam.",completeLink:"Back to A1 course →"}
+};
+const quiz=document.getElementById("quiz"),finishButton=document.getElementById("finishQuiz"),quizStatus=document.getElementById("quizStatus"),quizResult=document.getElementById("quizResult"),retryNote=document.getElementById("retryNote"),completeBox=document.getElementById("completeBox");
+let answers={},finished=false,currentQuizCopy=quizCopy.roman,passed=false;
+function renderQuiz(preferredLanguage){
+ let lang=preferredLanguage||"roman";
+ try{lang=preferredLanguage||localStorage.getItem("ss-language")||"roman"}catch(_){}
+ currentQuizCopy=quizCopy[lang]||quizCopy.roman;
+ quiz.innerHTML=questions.map((item,i)=>{const q=item[lang]||item.english;return '<article class="quiz-question"><b>'+(i+1)+'. '+q.q+'</b><div class="quiz-options">'+q.o.map((option,j)=>'<button type="button" data-q="'+i+'" data-a="'+j+'"'+(answers[i]===j?' class="selected" aria-pressed="true"':'')+(finished?' disabled':'')+(finished&&j===item.a?' class="correct"':'')+'>'+option+'</button>').join("")+'</div><p class="quiz-explain'+(finished?(answers[i]===item.a?" good":" needs-work"):"")+'" id="explain'+i+'">'+(finished?((answers[i]===item.a)?currentQuizCopy.correct:currentQuizCopy.wrong)+q.why:"")+'</p></article>'}).join("");
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.textContent=currentQuizCopy.finish;
+ finishButton.disabled=finished||Object.keys(answers).length!==questions.length;
+ finishButton.dataset.done=finished?"yes":"";
+ if(finished){
+  const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+  quizResult.textContent=currentQuizCopy.result.replace("{score}",String(score)).replace("{percent}",String(Math.round(score/questions.length*100))).replace("{message}",passed?currentQuizCopy.passed:currentQuizCopy.failed);
+  retryNote.textContent=passed?currentQuizCopy.retryPassed:currentQuizCopy.retryFailed;
+  if(passed){completeBox.querySelector("b").textContent=currentQuizCopy.completeTitle;completeBox.querySelector("p").textContent=currentQuizCopy.completeText;completeBox.querySelector("a").textContent=currentQuizCopy.completeLink;}
+ }else{quizResult.textContent="";retryNote.textContent="";}
+}
+quiz.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-q]");
+ if(!button||finished)return;
+ const question=Number(button.dataset.q);
+ answers[question]=Number(button.dataset.a);
+ quiz.querySelectorAll('[data-q="'+question+'"]').forEach(option=>{
+  const selected=Number(option.dataset.a)===answers[question];
+  option.classList.toggle("selected",selected);
+  if(selected)option.setAttribute("aria-pressed","true");else option.removeAttribute("aria-pressed");
+ });
+ quizStatus.textContent=currentQuizCopy.status.replace("{count}",String(Object.keys(answers).length));
+ finishButton.disabled=Object.keys(answers).length!==questions.length;
+});
+finishButton.addEventListener("click",()=>{
+ if(finished||Object.keys(answers).length!==questions.length)return;
+ finished=true;
+ const score=questions.reduce((sum,q,i)=>sum+(answers[i]===q.a?1:0),0);
+ passed=score>=9;
+ if(passed&&window.ssSaveProgress("ss-a1-done","lesson-19"))completeBox.hidden=false;
+ renderQuiz();
+});
+window.ssRefreshLessonQuiz=renderQuiz;
+renderQuiz();
 </script><script src="app-shell.js"></script>
 </body></html>
