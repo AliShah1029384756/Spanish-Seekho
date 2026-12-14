@@ -1697,3 +1697,14 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Cache:** Service worker advanced from v142 to **v143** (commit `9e68e982f2aee6529e3bc5ac5449d8b6788371fa`). Lesson 16 was already in the precache list.
 - **Verification:** Inline quiz script passed JavaScript syntax parsing; eight question records confirmed. Full interactive mock, real browser interaction, Urdu RTL rendering, TTS, mobile layout and live deployment remain unverified.
 - **Next:** Continue A1 Lesson 17, then sequentially through Lesson 25; complete A1 practice meanings, then A2. Keep SS-01–SS-24 as the source of truth; do not redo completed fixes.
+
+
+### SS-04 incremental update — A1 Lesson 17 quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–17 quiz content supports Roman Urdu, Urdu and English; wider lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 17 shopping/prices/quantities quiz now localizes all eight questions, options, explanations, answer status, score and completion feedback in all three languages through `ssRefreshLessonQuiz`. Option order is randomized consistently across all three languages; language switching preserves selected answers and completed results.
+- **Progress safety:** Preserved all eight questions, correct-answer identity, 6/8 completion threshold, `ssSaveProgress("ss-a1-done","lesson-17")`, lesson URL and existing navigation.
+- **Commit:** Lesson 17 localization `3cc632ba9bba4c7f458fad6183e3a99690f0688d`.
+- **Cache:** Service worker advanced from v143 to **v144** (commit `4d6155256ba6cf548da1f85cfc630f0a4dc26e9a`). Lesson 17 was already in the precache list.
+- **Verification:** Inline quiz script passed JavaScript syntax parsing; eight question records confirmed. Real browser interaction, RTL rendering, TTS, mobile layout and live deployment remain unverified.
+- **Next:** Continue A1 Lesson 18, then sequentially through Lesson 25; complete A1 practice meanings, then A2. Keep SS-01–SS-24 as the source of truth; do not redo completed fixes.
