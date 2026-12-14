@@ -439,3 +439,6 @@ Owner-authorized localization implementation has progressed through **A1 Lessons
 
 
 **SS-04 Lesson 20 update (14 December 2026):** A1 Lesson 20 weather/seasons quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. Commit: `730ddfb1b20f6ade104082cc07c4fb3f8aef3113`; service-worker cache: **v147** (commit `3d3118d6d0d0d56b0a226a4a7e93d07e4d8bf99a`). Original progress key and 6/8 pass threshold are preserved. JS syntax and question-count checks passed; browser/RTL/TTS/mobile/live/offline QA remain unverified. Next: Lesson 21.
+
+
+**SS-04 Lesson 21 update (14 December 2026):** A1 Lesson 21 home/household quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. The language refresh preserves selected answers and completed results. Existing 6/8 pass threshold and `ssSaveProgress("ss-a1-done","lesson-21")` are preserved. Inline JavaScript syntax and question-count checks passed; browser/RTL/TTS/mobile/live/offline QA remain unverified. Service-worker cache advanced to **v148**. Next: Lessons 22–25, then A1 practice and A2.
