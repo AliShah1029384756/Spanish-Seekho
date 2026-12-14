@@ -1750,3 +1750,12 @@ Repository main now contains service-worker cache **v141**. Public propagation a
 - **Progress safety:** Preserved eight questions, correct-answer identities, original 6/8 pass threshold, `ssSaveProgress("ss-a1-done","lesson-21")`, lesson URL and navigation. Lesson 21 was already precached.
 - **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual records and original progress-save/threshold markers confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
 - **Next:** Continue A1 Lessons 22–25; then complete A1 practice activities and proceed to A2. Do not redo Lessons 01–21.
+
+
+### SS-04 incremental update — A1 Lesson 22 quiz localization (14 December 2026)
+
+- **Status:** A1 Lessons 01–22 quiz content supports Roman Urdu, Urdu and English; broader lesson-body, practice and A2 localization remain open.
+- **Change:** Lesson 22 clothes/colours/shopping quiz localizes all eight questions, options, explanations, answer status, score, pass/fail and completion feedback in all three languages through `ssRefreshLessonQuiz`. Language refresh preserves selected answers and completed results.
+- **Progress safety:** Preserved eight questions, correct-answer identities, original 6/8 pass threshold, `ssSaveProgress("ss-a1-done","lesson-22")`, lesson URL and navigation. Lesson 22 was already precached.
+- **Verification:** Inline JavaScript syntax parsing passed; eight tri-lingual records and original progress-save/threshold markers confirmed. Real browser language switching, Urdu RTL, TTS, mobile layout, live Pages deployment and offline QA remain unverified.
+- **Next:** Continue A1 Lessons 23–25; then complete A1 practice activities and proceed to A2. Do not redo Lessons 01–22.
