@@ -1089,3 +1089,12 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-18")` progress behaviour remain unchanged. Lesson 18 was already precached.
 - Inline JavaScript syntax parsing passed; eight tri-lingual question records and progress/language hooks were confirmed. Real browser rendering/language switching, RTL layout, TTS, mobile layout, live deployment and offline QA remain pending.
 - **Next:** A1 Lesson 19, continuing through Lesson 25; then A1 practice activities and A2 localization. Do not redo Lessons 01–18.
+
+
+## SS-04 A1 Lesson 19 checkpoint localization update — 14 December 2026
+
+- Repository service-worker cache is now **v146** (supersedes v145).
+- Lesson 19's 12-question mixed A1 checkpoint supports Roman Urdu, Urdu and English for questions, options, explanations, answer status, score/percentage, pass/fail feedback, retry note and completion panel.
+- Original 9/12 (75%) threshold, `ssSaveProgress("ss-a1-done","lesson-19")` and checkpoint completion behavior remain unchanged. Lesson 19 was already in the precache list.
+- Inline JavaScript syntax parsing passed; 12 tri-lingual records and original progress behavior were confirmed. Real browser language switching, RTL, TTS, mobile layout, live deployment and offline QA remain pending.
+- **Next:** A1 Lesson 20, then Lessons 21–25; after A1 practice, proceed to A2. Do not redo Lessons 01–19.
