@@ -4,6 +4,13 @@
 
 Free, mobile-first Spanish learning for Pakistani learners. The learning experience is Roman Urdu-first, with English meanings and Urdu-script pronunciation approximations. The curriculum teaches standard Spanish from Spain (Castilian).
 
+
+## Portfolio
+
+- **Live learning app:** https://alishah1029384756.github.io/Spanish-Seekho/
+- **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
+- **GitHub portfolio:** https://github.com/AliShah1029384756/AliShah1029384756
+
 ## Live now
 
 ### A1 starter course (25 lessons)
