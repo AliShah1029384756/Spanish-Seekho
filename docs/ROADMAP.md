@@ -448,3 +448,10 @@ Owner-authorized localization implementation has progressed through **A1 Lessons
 
 
 **SS-04 Lesson 23 update (14 December 2026):** A1 Lesson 23 body/health quiz is localized in Roman Urdu, Urdu and English for all eight questions, options, explanations and result/completion feedback. Lesson commit: `ec32bda5eb823a384697185f019892f46918ab2b`; service-worker cache advanced to **v150**. Original 6/8 pass threshold and `ssSaveProgress("ss-a1-done","lesson-23")` are preserved. Language switching retains selected answers and completed results. Source structure and preservation markers checked; browser/RTL/TTS/mobile/live/offline QA remain unverified. Next: Lessons 24–25, then A1 practice and A2.
+
+
+## Completed brand integration — 19 December 2026
+
+- Applied the owner's uploaded Spanish Seekho logo across shared header/footer logo slots and updated legacy compact brand marks to the matching compass/book symbol.
+- Added the new PNG to the service-worker precache and incremented the cache version to v151. The existing symbol-only SVG remains the PWA launcher icon for legibility.
+- Source changes are committed; verify the deployed Pages build, mobile header/footer sizing, service-worker refresh and Android installation appearance before marking the visual QA gate complete.
