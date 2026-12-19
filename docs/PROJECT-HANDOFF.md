@@ -1137,3 +1137,12 @@ The current owner-authorized task is SS-04 Roman Urdu / Urdu / English localizat
 - Existing 6/8 threshold and `ssSaveProgress("ss-a1-done","lesson-23")` progress behaviour remain unchanged. Lesson 23 was already in the precache list.
 - Source structure and preservation markers were checked. Real browser language switching, RTL, TTS, mobile layout, live deployment and offline QA remain unverified.
 - **Next:** A1 Lessons 24–25, then A1 practice activities and A2 localization. Do not redo Lessons 01–23.
+
+
+## Brand asset integration — 19 December 2026
+
+- Integrated the owner's uploaded final logo at `assets/1797645856825.png` across shared header/footer logo slots using the shared stylesheet, so existing course pages inherit the update without rewriting lesson content.
+- Updated the compact legacy brand mark to use the matching book/compass symbol asset; retained the readable wordmark text beside it.
+- Added the uploaded PNG to the service-worker precache and incremented the cache to v151 so the new brand asset can be refreshed with the app shell.
+- The existing SVG app icon remains the compact symbol-only PWA icon; the full lockup PNG is used for website branding rather than shrinking its wordmark into an unreadable launcher icon.
+- Source integration committed; real Android install-icon rendering, browser cache refresh and live Pages deployment still require device/live verification.
