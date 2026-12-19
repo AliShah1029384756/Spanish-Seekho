@@ -192,3 +192,9 @@ button,a{-webkit-tap-highlight-color:transparent}
 .lesson-stepbar a:focus-visible{outline:3px solid #c4a574;outline-offset:2px}
 #ss-step-learn,#ss-step-listen,#ss-step-quiz{scroll-margin-top:138px}
 @media(max-width:760px){.lesson-stepbar{top:62px;margin-top:8px}.lesson-stepbar a{gap:5px;min-height:42px;font-size:11px;padding:5px 4px}}
+
+
+/* SS-BRAND-01 · Apply the owner's uploaded Spanish Seekho logo consistently. */
+.topbar .brand-logo{content:url("assets/1797645856825.png");width:58px!important;height:58px!important;max-height:none!important;object-fit:contain}
+footer .brand-logo{content:url("assets/1797645856825.png");width:86px!important;height:86px!important;max-height:none!important;object-fit:contain}
+.brand-mark{display:inline-block;width:40px!important;height:40px!important;flex:0 0 40px;background:transparent url("assets/logo-symbol.svg") center/contain no-repeat!important;color:transparent!important;font-size:0!important;border-radius:0!important}
