@@ -30,10 +30,15 @@
   // Use one shared logo asset across every course, lesson, practice and footer brand.
   function normalizeBrandLogos() {
     document.querySelectorAll(".brand").forEach(brand => {
-      if (brand.querySelector(".brand-logo")) return;
+      const existing = brand.querySelector(".brand-logo");
+      if (existing) {
+        existing.src = "../assets/1797645856825.png";
+        existing.alt = "Spanish Seekho";
+        return;
+      }
       const logo = document.createElement("img");
       logo.className = "brand-logo";
-      logo.src = "../assets/logo-horizontal.svg";
+      logo.src = "../assets/1797645856825.png";
       logo.alt = "Spanish Seekho";
       brand.setAttribute("aria-label", "Spanish Seekho home");
       brand.replaceChildren(logo);
