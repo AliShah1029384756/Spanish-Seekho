@@ -113,13 +113,6 @@ Spanish Seekho's approved long-term target is a 168-module programme across CEFR
 ## Portfolio Links
 
 - **Live learning app:** https://alishah1029384756.github.io/Spanish-Seekho/
-- **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
 - **Portfolio website:** https://alishah1029384756.github.io/AliShah1029384756/
-- **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
-- **All project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
-
-## Portfolio Links
-
-- **Live learning app:** https://alishah1029384756.github.io/Spanish-Seekho/
 - **Portfolio projects page:** https://alishah1029384756.github.io/AliShah1029384756/projects.html
 - **All project demos:** https://alishah1029384756.github.io/AliShah1029384756/demos/
