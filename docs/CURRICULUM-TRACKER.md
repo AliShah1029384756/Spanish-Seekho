@@ -1,7 +1,7 @@
 # Spanish Seekho — Curriculum Audit Tracker
 
-_Status: A1 Lessons 01–25 source-reviewed; A2 core pathway and closing modules implemented; B1 and C1 core lessons 01–24 plus separate closing modules 25–28 implemented/source-reviewed; C2 Lessons 01–12 implemented/source-checked; live route/interaction QA, qualified Spanish review and programme-wide device/accessibility QA remain pending._
-_Audit date: 26 November 2026_  
+_Status (route inventory verified 24 December 2026): A1 25 core + 4 closing pages; A2 23 core + 4 closing pages; B1, B2, C1 and C2 each 24 core + 4 closing pages. Source-level curriculum review coverage is uneven; live route/interaction QA, qualified Spanish review and programme-wide device/accessibility QA remain pending._
+_Audit date: 24 December 2026 (route inventory refresh; earlier content-review dates remain in the historical sections)_  
 _Baseline: `docs/CURRICULUM-MASTER-PLAN.md` (approved 168-module target)_
 
 > This tracker records what was found in the repository and how existing lessons appear to map to the approved curriculum. **“Existing” means a lesson file was found and its visible structure/topic was inspected; it does not mean the lesson has passed full Spanish, pedagogical, accessibility or device QA.** Do not mark a module complete until the relevant quality checks are evidenced.
@@ -985,3 +985,22 @@ The approved 24 core outcomes are not a required one-page-per-outcome URL count.
 - `a1/lesson-18.html`: added a connected five-sentence model linking daily routine and neighbourhood/surroundings, with `y` and `después` as simple connectors (module 24).
 - `a1/lesson-23.html`: added formal help/clarification phrases (`¿Puede ayudarme, por favor?`, `No entiendo`, `¿Puede repetirlo, por favor?`, `¿Puede hablar más despacio?`) with English and Roman Urdu pronunciation support (module 23).
 - These additions strengthen existing outcomes without creating new pages or changing lesson IDs, URLs or progress keys. Spanish naturalness and actual browser/TTS behavior still require later QA.
+
+
+## 20. Current route inventory — 24 December 2026
+
+A fresh recursive Git tree count confirms the following current default-branch HTML routes:
+
+| Level | Numbered core lesson pages | Closing activity pages | Level index | Total core + closing routes |
+|---|---:|---:|---:|---:|
+| A1 | 25 | 4 | 1 | 29 |
+| A2 | 23 | 4 | 1 | 27 |
+| B1 | 24 | 4 | 1 | 28 |
+| B2 | 24 | 4 | 1 | 28 |
+| C1 | 24 | 4 | 1 | 28 |
+| C2 | 24 | 4 | 1 | 28 |
+| **Total** | **144** | **24** | **6** | **168** |
+
+Additional HTML routes: one A1 practice page and six Spain Life scenario pages. Therefore the six level folders contain **181 HTML pages** and **183 total files**; the two non-HTML files are A1 app-shell assets. The Word Explorer page is outside the six level folders and is not included in this count.
+
+**Curriculum interpretation:** The 168 core/closing route total equals the approved programme total, but the per-level distribution is 29 A1 / 27 A2 / 28 each B1–C2 rather than 28 per level. Existing A1/A2 URLs and learner progress must be preserved. Map the legacy A1/A2 routes to the approved outcomes before claiming the approved curriculum is fully implemented. Route existence does not imply content correctness, expert review, CEFR accreditation or release QA.
