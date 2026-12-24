@@ -1,7 +1,7 @@
 # Spanish Seekho — CEFR Curriculum Master Plan
 
-_Status: Approved target; planned, not fully implemented._  
-_Last updated: 24 November 2026_
+_Status: Approved target; current tree contains 168 core/closing routes, but per-level distribution and outcome mapping are not yet reconciled or fully quality-assured._  
+_Last updated: 24 December 2026 (route inventory refresh)_
 
 ## 1. Mission
 
@@ -529,3 +529,7 @@ This is source-level work only. No browser/live-site test was performed. B2 rout
 ## B2 implementation register update — 25 November 2026
 
 B2 Lessons 01–20 are now implemented at source and integrated into the pathway. Lessons 01–04 cover Unit 01, 05–08 Unit 02, 09–12 Unit 03, 13–16 Unit 04, and 17–20 Unit 05. The homepage and B2 index expose 20 lessons; service-worker v85 precaches B2 01–20. Lessons 17–20 source checks passed for six teaching sections, 12 translated Spanish examples/audio controls, eight valid quiz questions and inline JavaScript syntax. Browser/live runtime QA remains pending; do not describe B2 as release-verified or CEFR-accredited. Next core range: B2 Lessons 21–24, Unit 06 — precision and flexible interaction. B1 owner QA remains pending and is not waived.
+
+## 10. Current route inventory note — 24 December 2026
+
+The current source tree contains 144 numbered core lesson pages and 24 separate closing activity pages (168 core/closing routes total). The level distribution is A1 25 + 4 closing, A2 23 + 4 closing, and B1–C2 24 + 4 closing each. This is 29 A1 routes, 27 A2 routes and 28 routes at each of B1–C2. The total count matches the 168-module programme target, but the A1/A2 distribution does not match 28 modules per level. Existing legacy routes must be mapped to the approved outcome sequence without breaking URLs or learner progress. A route count is not evidence of one-to-one curriculum coverage, qualified Spanish review, accessibility or release QA.
