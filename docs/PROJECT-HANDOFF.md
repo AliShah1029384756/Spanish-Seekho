@@ -1,10 +1,16 @@
 # Spanish Seekho Handoff
 
-_Updated: 11 December 2026_
+_Updated: 24 December 2026_
 
 ## Project specification
 
 `docs/PROJECT-SPECIFICATION.md` is the concise source of truth for product scope, functional/non-functional requirements, technical constraints, acceptance gates and multi-AI collaboration. Read it before planning or changing product behaviour. This handoff records the current working state; the specification records what the product is required to be.
+
+
+
+## Current route inventory (24 December 2026)
+
+A fresh default-branch tree count finds 144 numbered core lesson routes (A1 25, A2 23, B1–C2 24 each), 24 closing activity routes, six level indexes, one A1 practice page and six Spain Life pages: **181 HTML pages / 183 files** in the six level folders. Core + closing routes total 168, but the per-level distribution is 29 A1 / 27 A2 / 28 each B1–C2, not the approved 28 per level. See `CURRICULUM-TRACKER.md` section 20. Preserve legacy URLs and progress while mapping A1/A2 routes. These counts are not proof of full curriculum mapping or quality/release QA.
 
 ## Mission and product direction
 
@@ -30,9 +36,12 @@ Important: the audit confirms files and visible topic/section structures, not fu
 
 - A1: core lessons 01–25; separate end-of-level activities 25–28 now implemented; 60-item practice deck. These are source-verified additions, not yet browser/device QA approved.
 - A2: core pathway lessons 01–23 plus separate end-of-level modules 25–28. All 24 core outcomes have strong internal mapping evidence. Closing pages have been deployed and their primary interactions smoke-tested; see tracker sections 4, 18.2 and 19.
-- B1: Core lessons 01–24 and separate closing modules 25–28 are implemented and have received a consolidated source-level curriculum/language/quiz review. Corrections include unit labels, one translation, Spanish phrasing, Module 27 listening evidence and B1 mobile navigation. The latest B1 content commit was built and deployed successfully in Pages run 45460248990 (run 578); live route/interaction QA remains pending. Earlier live 8/8 evidence is limited to B1-01, B1-02 and B1-07. B2 authoring may proceed in parallel by explicit owner decision dated 25 November 2026; B1 release QA remains pending and is not waived.
+- B1: Core lessons 01–24 and four closing activities are present; source-level review is documented, but live route/interaction QA remains pending.
+- B2: Core lessons 01–24 and four closing activities are present in the current source tree; curriculum mapping, language review and release QA need a fresh status audit.
+- C1: Core lessons 01–24 and four closing activities are present in the current source tree; earlier tracker reviews cover selected ranges, not full programme QA.
+- C2: Core lessons 01–24 and four closing activities are present in the current source tree; the older 01–12 status line was stale and is superseded by the current route inventory. Source presence does not prove full content review.
 - Spain Life: 6 modules.
-- Current service-worker cache version: `spanish-seekho-v142` (bumped after the Word Explorer definition-translation source update; runtime behaviour still requires QA); four A1 end-of-level pages, A2 lessons 21–23, A2 end-of-level modules 25–28, and B1 index, lessons 01–24 and closing modules 25–28 are in its precache list. This configures update caching; real offline behaviour remains untested.
+- Current service-worker cache version: `spanish-seekho-v152` (bumped after the Word Explorer definition-translation source update; runtime behaviour still requires QA); four A1 end-of-level pages, A2 lessons 21–23, A2 end-of-level modules 25–28, and B1 index, lessons 01–24 and closing modules 25–28 are in its precache list. This configures update caching; real offline behaviour remains untested.
 
 A1 and A2 are starter pathways, not claims of complete CEFR syllabi. B1 now has 24 core lessons and four closing activities at source level, but remains source-reviewed rather than release-verified. No official CEFR accreditation or certification is claimed. Inspect current files before assuming this snapshot is still current.
 
