@@ -42,6 +42,8 @@ Free, mobile-first Spanish learning for Pakistani learners. The learning experie
 
 Open: [A1 course](https://alishah1029384756.github.io/Spanish-Seekho/a1/)
 
+Separate A1 closing activities are also available: [review](https://alishah1029384756.github.io/Spanish-Seekho/a1/a1-review.html), [practical project](https://alishah1029384756.github.io/Spanish-Seekho/a1/a1-project.html), [integrated skills assessment](https://alishah1029384756.github.io/Spanish-Seekho/a1/a1-assessment.html) and [readiness plan](https://alishah1029384756.github.io/Spanish-Seekho/a1/a1-readiness.html). These do not replace the 25 numbered core lesson pages.
+
 These twenty-five lessons are a beginner starter pathway, not a claim that the full CEFR A1 syllabus has been completed.
 
 #### A2 starter pathway (23 core lessons + 4 end-of-level activities)
@@ -51,10 +53,25 @@ Separate end-of-level activities are also available: cumulative review and gap r
 
 Open: [A2 course](https://alishah1029384756.github.io/Spanish-Seekho/a2/)
 
-### B1 intermediate pathway (first 11 lessons)
-B1 Lessons 01–11 are available: narrative storytelling, experiences and achievements, life changes, opinions and arguments, clarification, future predictions, conditional requests, and plans/possibilities. B1 is still an expanding pathway, not a complete CEFR B1 syllabus.
+### B1 intermediate pathway (24 core lessons + 4 closing activities)
+B1 core lesson routes 01–24 and separate review, practical project, integrated skills assessment and readiness pages are present in the source tree. The pathway covers narrative storytelling, experiences and achievements, life changes, opinions and arguments, clarification, future predictions, conditional requests and plans/possibilities. Source availability is not proof of complete CEFR B1 coverage or release QA.
 
 Open: [B1 course](https://alishah1029384756.github.io/Spanish-Seekho/b1/)
+
+### B2 upper-intermediate pathway (24 core lessons + 4 closing activities)
+B2 core lesson routes 01–24 and four separate closing activity pages are present in the source tree. Curriculum mapping, expert language review and release QA remain in progress.
+
+Open: [B2 course](https://alishah1029384756.github.io/Spanish-Seekho/b2/)
+
+### C1 advanced pathway (24 core lessons + 4 closing activities)
+C1 core lesson routes 01–24 and four separate closing activity pages are present in the source tree. These routes are not a claim of accredited or fully validated C1 proficiency training.
+
+Open: [C1 course](https://alishah1029384756.github.io/Spanish-Seekho/c1/)
+
+### C2 mastery pathway (24 core lessons + 4 closing activities)
+C2 core lesson routes 01–24 and four separate closing activity pages are present in the source tree. Expert language review, mapping and release QA remain necessary.
+
+Open: [C2 course](https://alishah1029384756.github.io/Spanish-Seekho/c2/)
 
 ## Online Word Explorer
 - Dedicated online Spanish dictionary and word-reference page.
@@ -100,7 +117,7 @@ Open `index.html` or serve the folder. Service worker needs HTTPS or localhost.
 GitHub Pages: Settings → Pages → Deploy from branch `main` / (root).
 
 ## Status
-The current source tree contains A1 core lessons 01–25 plus four closing activities; A2 core lessons 01–23 plus four closing activities; and B1, B2, C1 and C2 each with 24 core lessons plus four closing activities. These counts describe implemented routes, not official CEFR accreditation or a claim that every pathway has passed release QA. Four practice modes and six Spain Life modules are also implemented. Android/RTL, accessibility, TTS, browser interaction and offline/PWA verification remain incomplete.
+Source-tree route inventory (24 December 2026): 144 numbered core lesson pages (A1 25, A2 23, and 24 each for B1–C2), 24 closing activity pages, six level index pages, one A1 practice page and six Spain Life pages. This is **181 HTML pages** and **183 files** inside the six level folders (the two additional files are non-HTML app-shell assets). The 168 core/closing routes total 29 for A1, 27 for A2 and 28 for each B1–C2 level; this distribution differs from the approved target of 28 per level and requires curriculum reconciliation. Route counts do not prove one-to-one outcome mapping, full Spanish/pedagogical quality, official CEFR accreditation or release readiness. Four practice modes and six Spain Life modules are present. Android/RTL, accessibility, TTS, browser interaction and offline/PWA verification remain incomplete.
 
 ## License
 MIT — see [LICENSE](LICENSE).
@@ -108,7 +125,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## Curriculum standard
 
-Spanish Seekho's approved long-term target is a 168-module programme across CEFR A1–C2 (28 modules per level). This is our own curriculum structure, not a CEFR-prescribed lesson count. A2 core outcomes have internal mapping evidence; B1 is being expanded in order against the approved map. The full programme is not yet implemented. See the [Curriculum Master Plan](docs/CURRICULUM-MASTER-PLAN.md) for level outcomes, all 168 planned modules, assessment principles and implementation phases.
+Spanish Seekho's approved long-term target is a 168-module programme across CEFR A1–C2 (28 modules per level). This is our own curriculum structure, not a CEFR-prescribed lesson count. A2 core outcomes have internal mapping evidence. The repository now contains 168 core/closing route pages, but A1/A2 route distribution differs from the 28-per-level target and one-to-one outcome mapping and quality review are not complete. Do not claim the full programme is complete. See the [Curriculum Master Plan](docs/CURRICULUM-MASTER-PLAN.md) for level outcomes, all 168 planned modules, assessment principles and implementation phases.
 
 ## Portfolio Links
 
